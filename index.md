@@ -28,6 +28,10 @@ featured:
   <h1>Ilídio Costa</h1>
   <p class="titleblock__sub">Materials Engineer &middot; Additive Manufacturing &middot; Propulsion</p>
   <p class="titleblock__links"><a href="/resume/">Resume</a> &middot; <a href="/projects/">Projects</a> &middot; <a href="/contact/">Contact</a></p>
+  <ul class="profile-links">
+    <li><a href="/assets/pdfs/CV_Ilidio_Costa.pdf">CV</a></li>
+    {% for l in site.data.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}
+  </ul>
 </header>
 
 <figure class="banner">

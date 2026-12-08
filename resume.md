@@ -60,6 +60,10 @@ skills:
     items: ["Python", "NumPy", "Pandas", "Matplotlib", "pymatgen", "RocketCEA", "CoolProp", "Visual Basic"]
 
 publications:
+  - title: "Ferroionic Electrostatic Landscapes Enabling Wireless Energy Harvesting, Storage, and Sensing"
+    authors: "M. Helena Braga, Beatriz M. Gomes, António B. Vale, Beatriz A. Maia, Ilídio B. Costa, Filipa Braz, Jorge C. Ribeiro & João C. Ribeiro"
+    venue: "Advanced Electronic Materials · Journal article · Oct 2026"
+    url: "https://doi.org/10.1002/aelm.202500821"
   - title: "Characterization of Inconel 718 Powder and Specimens Produced by L-PBF in Different Orientations"
     authors: "Ilídio Costa, Diogo Mota, Mariana Maia, Afonso Nogueira, José M. Costa & Elsa W. Sequeiros"
     venue: "Euro PM2025 Proceedings · Conference paper · Sep 2025"
