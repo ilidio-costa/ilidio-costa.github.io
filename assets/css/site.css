@@ -57,8 +57,15 @@
 
 /* ---------- Home ---------- */
 .hero {
-  display: flex; align-items: center; gap: 2.5rem; flex-wrap: wrap;
-  padding: 3rem 0 2.5rem;
+  position: relative; overflow: hidden;
+  margin: 1.5rem auto 0; max-width: 1040px; border-radius: var(--radius);
+  background: #dfe6ee url('/assets/images/hero-bg.webp') center / cover no-repeat;
+}
+/* Light veil over the blurred photo keeps the text readable */
+.hero::before { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,.78); }
+.hero__inner {
+  position: relative; display: flex; align-items: center; gap: 2.5rem; flex-wrap: wrap;
+  padding: 3rem 2.5rem;
 }
 .hero__photo {
   width: 180px; height: 180px; border-radius: 50%; object-fit: cover;

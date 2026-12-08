@@ -24,6 +24,7 @@ featured:
 ---
 
 <section class="hero">
+  <div class="hero__inner">
   <img class="hero__photo" src="/assets/images/profile.png" alt="Portrait of Ilídio Costa">
   <div class="hero__text">
     <p class="eyebrow">Materials Engineer</p>
@@ -34,6 +35,7 @@ featured:
       <a class="button" href="/resume/">Resume</a>
       <a class="button button--ghost" href="/contact/">Get in touch</a>
     </p>
+  </div>
   </div>
 </section>
 
