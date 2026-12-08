@@ -23,7 +23,7 @@ toc_label: "Role Overview"
 MatΣR (Materials Energy Research) is a research group based at FEUP that studies various energy storage phenomena lead by Prof.ª Helena Braga. An enthusiatic research group pushung the bounderies of energy storage and physics.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/mater/mater_banner.png" alt="defending the dissertation" style="max-width: 100%; height: auto;">
+  <img src="/assets/images/mater/mater_banner.png" alt="MatΣR research group members at FEUP" style="max-width: 100%; height: auto;">
 </div>
 
 ## 2. Public Contribution
@@ -31,7 +31,7 @@ MatΣR (Materials Energy Research) is a research group based at FEUP that studie
 I have helped in the development of several projects and collaborated in scientific papers. Namely the project "ElectriElectrifying the Future with Wireless Technologies: Electrode-less Batteries" which I had the pleasure to present with my colleages at Galp's headquarters in Lisbon.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/mater/galp.jpg" alt="defending the dissertation" style="max-width: 90%; height: auto;">
+  <img src="/assets/images/mater/galp.jpg" alt="Project team after the final presentations at Galp headquarters in Lisbon" style="max-width: 90%; height: auto;">
 </div>
 
 ## 3. Take Aways
@@ -40,31 +40,3 @@ I have helped in the development of several projects and collaborated in scienti
 
 
 [< Back to Portfolio](/)
-
-<style>
-  /* 1. FORCE FULL WIDTH LAYOUT */
-  /* This breaks the default narrow column layout of the theme */
-  .page__content {
-    width: 100% !important;
-    max-width: 100% !important;
-    padding-right: 0 !important;
-    float: none !important;
-    margin-right: 0 !important;
-  }
-
-  /* 2. WIDEN THE PARENT CONTAINER */
-  /* This controls the overall max width of the page body */
-  .page__inner-wrap {
-    width: 95% !important; /* Uses 95% of your screen */
-    max-width: 95% !important;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  
-  /* 3. ENSURE TEXT IS READABLE */
-  /* Justify text for a clean, academic look */
-  p {
-    text-align: justify;
-    text-justify: inter-word;
-  }
-</style>

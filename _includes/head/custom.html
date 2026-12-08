@@ -1,0 +1,9 @@
+<!-- start custom head snippets -->
+{% if page.detail_page %}
+<link rel="stylesheet" href="{{ '/assets/css/detail-page.css' | relative_url }}">
+{% endif %}
+{% if page.mathjax and content contains '\(' or page.mathjax and content contains '\[' %}
+<!-- MathJax: only loaded on pages whose rendered content contains math. -->
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+{% endif %}
+<!-- end custom head snippets -->

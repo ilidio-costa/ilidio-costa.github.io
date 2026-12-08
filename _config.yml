@@ -38,3 +38,7 @@ defaults:
       toc: true                 # Table of Contents
       toc_sticky: true
       mathjax: true             # <--- CRITICAL FIX: Enables math on ALL pages automatically
+  - scope:
+      path: "pages"
+    values:
+      detail_page: true         # Loads assets/css/detail-page.css (see _includes/head/custom.html)
