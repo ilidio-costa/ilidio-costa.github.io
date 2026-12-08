@@ -14,7 +14,7 @@ mathjax: true
 Invictus is the first proeject of [Porto Space Team's](https://www.portospaceteam.pt/en) sounding rocket development aimed at participating in the European Rocketry Challenge ([EuRoC24](https://euroc.pt/)). The goal is to design, build, and launch a high-performance hybrid-propulsion rocket capable of reaching the 3 km altitude category of the competition. The propulsion system is an hybrid chemical rocket engine, with a self pressurized tank. Invictus reflects the commitment to engineering excellence, iteration, and pushing the limits of student rocketry in Portugal.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/invictus_thumb.png" style="max-width: 25%; height: auto;">
+  <img src="/assets/images/invictus_thumb.webp" style="max-width: 25%; height: auto;">
 </div>
 
 [Official website](https://www.portospaceteam.pt/en/projects/invictus)

@@ -16,7 +16,7 @@ Founded HyProSim to solve a critical resource bottleneck for the  [Porto Space T
 HyProSim arose from project INVICTUS, which encompasses the development of a high-performance hybrid-propulsion rocket with a apogee of 3 km aimed at participating in the European Rocketry Challenge (EuRoC). In 2024, Porto Space Team marde history as the first Portuguese student-led team to produce and validate a hybrid rocket engine and first to compete in Euroc with a Portuguese hybrid chemical engine.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/hyprosim.png" alt="defending the dissertation" style="max-width: 25%; height: auto;">
+  <img src="/assets/images/hyprosim.webp" alt="defending the dissertation" style="max-width: 25%; height: auto;">
 </div>
 
 Hybrid rocket engines are of significant relevance to the future of space exploration, particularly for Portugal. This technology offers a compelling combination of safety and controllability, making it ideal for launching small satellites, a rapidly expanding market segment. Furthermore, hybrid engines present a more sustainable alternative, aligning with Portugal’s environmental objectives. Currently there's efforts to publish a stable version of the project.
@@ -50,7 +50,7 @@ Transitioning from primary developer to project lead, I managed the roadmap for 
 - <b>Validation:</b> The simulator achieved high accuracy, with simulated chamber pressure and thrust curves closely matching experimental data trends.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/advisor-hyprosim.png" style="max-width: 95%; height: auto;">
+  <img src="/assets/images/advisor/advisor-hyprosim.webp" style="max-width: 95%; height: auto;">
 </div>
 
 ## 3. Key Takeaways

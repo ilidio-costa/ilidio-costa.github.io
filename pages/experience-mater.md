@@ -23,7 +23,7 @@ toc_label: "Role Overview"
 MatΣR (Materials Energy Research) is a research group based at FEUP that studies various energy storage phenomena lead by Prof.ª Helena Braga. An enthusiatic research group pushung the bounderies of energy storage and physics.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/mater/mater_banner.png" alt="defending the dissertation" style="max-width: 100%; height: auto;">
+  <img src="/assets/images/mater/mater_banner.webp" alt="defending the dissertation" style="max-width: 100%; height: auto;">
 </div>
 
 ## 2. Public Contribution

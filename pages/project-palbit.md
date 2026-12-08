@@ -14,7 +14,7 @@ mathjax: true
 The global machining market is shifting toward high-end materials and digitalization, demanding tools that are lighter, more efficient, and capable of higher cutting speeds. In collaboration with Palbit S.A. and FEUP, this project aimed to redesign a standard 8-cutting-face milling head to leverage the design freedom of Additive Manufacturing (specifically Laser Powder Bed Fusion).
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/palbit/palbit_banner.png" style="max-width: 90%; height: auto;">
+  <img src="/assets/images/palbit/palbit_banner.webp" style="max-width: 90%; height: auto;">
 </div>
 
 My primary role focused on the structural redesign using nTop. By moving away from traditional subtractive manufacturing constraints, we utilized topological optimization (SIMP) to create a tool that was not only lighter but also mechanically superior to the original solid steel component.

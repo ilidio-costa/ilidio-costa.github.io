@@ -4,7 +4,7 @@ title: "Home"
 author_profile: false
 
 experience_gallery:
-  - image_path: /assets/images/niti-thumb.jpg
+  - image_path: /assets/images/niti-thumb.webp
     title: "Research AM Engineer"
     excerpt: "**February 2025 - October 2025**<br> Master's Thesis: Parameter Optimisation for Laser Powder Bed Fusion of NiTi"
     url: "/pages/experience-niti/"
@@ -25,7 +25,7 @@ experience_gallery:
     btn_label: "View Role"
     btn_class: "btn--inverse"
 
-  - image_path: /assets/images/addcreative-thumb.png
+  - image_path: /assets/images/addcreative-thumb.webp
     title: "Material Engineer Intern"
     excerpt: "**(February 2023 - October 2023)**<br>Powder characterization of large scale PBF-LB"
     url: "/pages/experience-addcreative/"
@@ -92,7 +92,7 @@ publications_archive:
 ---
 
 <div style="
-    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/assets/images/banner.png');
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/assets/images/banner.webp');
     background-size: cover;
     background-position: center;
     border-radius: 8px;

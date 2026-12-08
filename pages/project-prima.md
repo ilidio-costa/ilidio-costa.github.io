@@ -24,7 +24,7 @@ This project involved the end-to-end set up of a Laser Powder Bed Fusion (L-PBF)
 My primary responsibility was the physical integration of the machine's internal components. This included the precise leveling of the build substrate and the calibration of the recoater mechanism to ensure uniform powder distribution. I monitored oxygen levels and inert gas flow to ensure material integrity during the fusion process. Additianlly I prepared the file in Materialise Magics
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/prima/oh_prima.png" style="max-width: 95%; height: auto;">
+  <img src="/assets/images/prima/oh_prima.webp" style="max-width: 95%; height: auto;">
 </div>
 
 ### Process Validation and First-Layer Analysis
@@ -50,7 +50,7 @@ Upon achieving process stability with standard calibration specimens, full compo
 </div>
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/prima/examples.jpg" style="max-width: 75%; height: auto;">
+  <img src="/assets/images/prima/examples.webp" style="max-width: 75%; height: auto;">
 </div>
 
 ## 3. Takeaways

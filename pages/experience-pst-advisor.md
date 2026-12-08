@@ -9,7 +9,7 @@ toc_label: "Role Overview"
 ---
 
 <div style="text-align: left">
-  <img src="/assets/images/pst-chem-thumb.png" style="height: 120px; width: auto;">
+  <img src="/assets/images/pst-chem-thumb.webp" style="height: 120px; width: auto;">
 </div>
 
 **Organization:** Porto Space Team | **Role:** Chemical Department Member | **Timeline:** October 2023 - October 2024
@@ -23,7 +23,7 @@ The [Porto Space Team](https://www.portospaceteam.pt/en) is an association made 
 Participated in the Chemical Department of INVICTUS Project, a self pressured hybrid chemical rocket with a estimateed apogee 3 km, which competed at [Euroc24](https://euroc.pt/). The Chemical Department was responsible for the delevopment of the fuel grain, ignition method and ablative liner.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/chem-banner.png" alt="defending the dissertation" style="max-width: 100%; height: auto;">
+  <img src="/assets/images/advisor/chem-banner.webp" alt="defending the dissertation" style="max-width: 100%; height: auto;">
 </div>
 
 
@@ -32,7 +32,7 @@ Participated in the Chemical Department of INVICTUS Project, a self pressured hy
 My contributions to the Chemical Department focused on translating theoretical propellant research into flight-ready fuel components for the INVICTUS rocket. This work involved optimizing the chemical properties and manufacturing processes of the fuel grain to ensure the system could withstand the high-pressure environment of a 3 km apogee launch.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/chem-overview.png" alt="defending the dissertation" style="max-width: 90%; height: auto;">
+  <img src="/assets/images/advisor/chem-overview.webp" alt="defending the dissertation" style="max-width: 90%; height: auto;">
 </div>
 
 <details>
@@ -46,11 +46,11 @@ My contributions to the Chemical Department focused on translating theoretical p
   </div>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain02.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/grain02.webp" alt="defending the dissertation" style="max-width: 75%; height: auto;">
   </div>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain03.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/grain03.webp" alt="defending the dissertation" style="max-width: 75%; height: auto;">
   </div>
 </details>
 
@@ -87,7 +87,7 @@ My contributions to the Chemical Department focused on translating theoretical p
 ---
 
 <div style="text-align: left">
-  <img src="/assets/images/pst-advisor-thumb.png" style="height: 120px; width: auto;">
+  <img src="/assets/images/pst-advisor-thumb.webp" style="height: 120px; width: auto;">
 </div>
 
 **Organization:** Porto Space Team | **Role:** Propulsion Department Leader | **Timeline:** October 2024 - October 2025
@@ -99,7 +99,7 @@ My contributions to the Chemical Department focused on translating theoretical p
 Following my time in the Chemical department, I stepped into a leadership role in the new Propulsion department, the fusion of the previeous Propulsion and Chemical Departments, to oversee the development of the hybrid propulsion motor for INVICTUS II, hybrid chemical propulsion rocket with a target 3 km apogee which contited at [Euroc25](https://euroc.pt/).
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/proplead-banner.png" style="max-width: 100%; height: auto;">
+  <img src="/assets/images/advisor/proplead-banner.webp" style="max-width: 100%; height: auto;">
 </div>
 
 ## 2. Technical Contributions & Research
@@ -107,7 +107,7 @@ Following my time in the Chemical department, I stepped into a leadership role i
 Leading the newly unified Propulsion department required a balance between organizational restructuring and technical innovation. My focus was on establishing a culture of data-driven decision-making, where every design iteration was validated through custom analytical models. By standardizing our documentation and recruitment processes, I aimed to bridge the gap between high-level project management and the granular fluid dynamics required for a successful hybrid launch.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/lead_chp2.png" style="max-width: 90%; height: auto;">
+  <img src="/assets/images/advisor/lead_chp2.webp" style="max-width: 90%; height: auto;">
 </div>
 
 <details style=" margin-bottom: 10px;">
@@ -154,7 +154,7 @@ Leading the newly unified Propulsion department required a balance between organ
 ---
 
 <div style="text-align: left">
-  <img src="/assets/images/pst-advisor-thumb.png" style="height: 120px; width: auto;">
+  <img src="/assets/images/pst-advisor-thumb.webp" style="height: 120px; width: auto;">
 </div>
 
 **Organization:** Porto Space Team | **Role:** Propulsion Department Leader | **Timeline:** October 2024 - October 2025
@@ -164,13 +164,13 @@ Leading the newly unified Propulsion department required a balance between organ
 Following my tenure as the Propulsion Department Leader, I transitioned into an advisory role to focus on my Mater's dissertaion, ensuring the technical continuity and long-term success of the INVICTUS II project. My focus shifted from direct management to high-level technical oversight, institutional knowledge transfer, and the academic mentorship of junior researchers. By bridging the gap between historical project context and future innovation, I helped the team prepare for the Euroc25.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/adv-banner.png" style="max-width: 100%; height: auto;">
+  <img src="/assets/images/advisor/adv-banner.webp" style="max-width: 100%; height: auto;">
 </div>
 
 With the progress made with simulation analysis of the static test, i founded Project HyProSim (Hybrid Propulsion Simulator), a Python-based engineering tool designed to model complex multi-physics hybrid engine performance and reduce reliance on costly physical testing. Which won the award of <b>Best Poster Presentation</b> at the 1º Space Education Summit conference in Porto.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/advisor-hyprosim.png" style="max-width: 100%; height: auto;">
+  <img src="/assets/images/advisor/advisor-hyprosim.webp" style="max-width: 100%; height: auto;">
 </div>
 
 
@@ -179,7 +179,7 @@ With the progress made with simulation analysis of the static test, i founded Pr
 My focus shifted from direct management to high-level technical oversight, institutional knowledge transfer, and the academic mentorship of junior researchers.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/adv_chp2.png" style="max-width: 90%; height: auto;">
+  <img src="/assets/images/advisor/adv_chp2.webp" style="max-width: 90%; height: auto;">
 </div>
 
 <details>
@@ -189,7 +189,7 @@ My focus shifted from direct management to high-level technical oversight, insti
   </p>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/adv_bachelor.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/adv_bachelor.webp" alt="defending the dissertation" style="max-width: 75%; height: auto;">
   </div>
 </details>
 
@@ -207,7 +207,7 @@ My focus shifted from direct management to high-level technical oversight, insti
   </p>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/hypro.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/hypro.webp" alt="defending the dissertation" style="max-width: 75%; height: auto;">
   </div>
 </details>
 
