@@ -23,46 +23,38 @@ featured:
     image: /assets/images/invictusii_thumb.png
 ---
 
-<section class="hero">
-  <div class="hero__inner">
-  <img class="hero__photo" src="/assets/images/profile.png" alt="Portrait of Ilídio Costa">
-  <div class="hero__text">
-    <p class="eyebrow">Materials Engineer</p>
-    <h1>Ilídio Costa</h1>
-    <p class="lead">I work where metallurgy meets additive manufacturing and propulsion: developing L-PBF process parameters, characterising powders and parts, and building rocket engines with the Porto Space Team.</p>
-    <p class="hero__actions">
-      <a class="button button--primary" href="/projects/">See my work</a>
-      <a class="button" href="/resume/">Resume</a>
-      <a class="button button--ghost" href="/contact/">Get in touch</a>
-    </p>
-  </div>
-  </div>
-</section>
+<header class="titleblock">
+  <img class="titleblock__photo" src="/assets/images/profile.png" alt="Portrait of Ilídio Costa">
+  <h1>Ilídio Costa</h1>
+  <p class="titleblock__sub">Materials Engineer &middot; Additive Manufacturing &middot; Propulsion</p>
+  <p class="titleblock__links"><a href="/resume/">Resume</a> &middot; <a href="/projects/">Projects</a> &middot; <a href="/contact/">Contact</a></p>
+</header>
 
-<section class="focus">
-  <div>
-    <h2>Additive Manufacturing</h2>
-    <p>L-PBF and DED process development for NiTi, Inconel 718 and stainless steels.</p>
-  </div>
-  <div>
-    <h2>Materials Characterisation</h2>
-    <p>SEM, EBSD, XRD and powder analysis to link process, microstructure and properties.</p>
-  </div>
-  <div>
-    <h2>Propulsion</h2>
-    <p>Hybrid rocket engine design and simulation tools, from chemistry to hot fire.</p>
-  </div>
+<figure class="banner">
+  <div class="banner__img"></div>
+  <figcaption><strong>Figure 1.</strong> Additively manufactured parts and the equipment behind them.</figcaption>
+</figure>
+
+<div class="abstract">
+  <h2>Abstract</h2>
+  <p>I work where metallurgy meets additive manufacturing and propulsion: developing laser powder bed fusion (L-PBF) process parameters, characterising powders and parts, and building hybrid rocket engines with the Porto Space Team. This page collects my <a href="/resume/">resume</a>, <a href="/projects/">case studies</a> and <a href="/contact/">contact details</a>.</p>
+  <p class="keywords"><strong>Keywords:</strong> additive manufacturing, L-PBF, metallurgy, materials characterisation, hybrid rocket propulsion</p>
+</div>
+
+<section class="section">
+  <h2>Research interests</h2>
+  <dl class="interests">
+    <dt>Additive manufacturing.</dt>
+    <dd>L-PBF and DED process development for NiTi, Inconel 718 and stainless steels.</dd>
+    <dt>Materials characterisation.</dt>
+    <dd>SEM, EBSD, XRD and powder analysis to link process, microstructure and properties.</dd>
+    <dt>Propulsion.</dt>
+    <dd>Hybrid rocket engine design and simulation tools, from chemistry to hot fire.</dd>
+  </dl>
 </section>
 
 <section class="section">
-  <div class="section__head">
-    <h2>Selected work</h2>
-    <a href="/projects/">All projects &rarr;</a>
-  </div>
+  <h2>Selected work</h2>
   {% include card-grid.html items=page.featured %}
-</section>
-
-<section class="cta">
-  <p>Ready to build something? I would love to hear from you.</p>
-  <a class="button button--primary" href="/contact/">Contact me</a>
+  <p class="more"><a href="/projects/">All projects &rarr;</a></p>
 </section>

@@ -6,16 +6,19 @@ author_profile: false
 toc: false
 ---
 
-<header class="page-head">
-  <div>
-    <h1>Contact</h1>
-    <p class="lead">Ready to build? The quickest way to reach me is by email or LinkedIn.</p>
-  </div>
+<header class="titleblock titleblock--left">
+  <h1>Contact</h1>
+  <p class="titleblock__sub">Ready to build? The quickest way to reach me is by email or LinkedIn.</p>
 </header>
 
-<ul class="contact-list">
-{% for l in site.data.links %}
-  <li><span class="contact-list__label">{{ l.label }}</span><a href="{{ l.url }}">{{ l.value }}</a></li>
-{% endfor %}
-  <li><span class="contact-list__label">CV</span><a href="/assets/pdfs/CV_Ilidio_Costa.pdf">CV_Ilidio_Costa.pdf</a></li>
-</ul>
+<section class="section">
+  <h2>Correspondence</h2>
+  <table class="booktabs">
+    <tbody>
+    {% for l in site.data.links %}
+      <tr><th scope="row">{{ l.label }}</th><td><a href="{{ l.url }}">{{ l.value }}</a></td></tr>
+    {% endfor %}
+      <tr><th scope="row">CV</th><td><a href="/assets/pdfs/CV_Ilidio_Costa.pdf">CV_Ilidio_Costa.pdf</a></td></tr>
+    </tbody>
+  </table>
+</section>
