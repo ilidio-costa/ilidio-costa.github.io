@@ -44,12 +44,12 @@ projects:
     tags: ["Propulsion", "Hybrid rocket"]
 ---
 
-<header class="titleblock titleblock--left">
+<header class="pagehead">
+  <p class="label">03 &nbsp;/&nbsp; Projects</p>
   <h1>Projects</h1>
-  <p class="titleblock__sub">Case studies from research, student rocketry and personal work. Professional roles are on the <a href="/resume/">resume</a>.</p>
+  <p class="pagehead__sub">Case studies from research, student rocketry and personal work. Professional roles are on the <a href="/resume/">resume</a>.</p>
 </header>
 
-<section class="section">
-  <h2>Case studies</h2>
+<section class="block">
   {% include card-grid.html items=page.projects %}
 </section>

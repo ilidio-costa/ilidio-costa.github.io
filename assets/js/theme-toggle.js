@@ -1,9 +1,9 @@
 /* Light/dark toggle. Adds a button to the masthead menu, remembers the choice,
-   and otherwise follows the operating-system setting. */
+   and otherwise defaults to dark. */
 (function () {
   var root = document.documentElement;
   var mq = window.matchMedia("(prefers-color-scheme: dark)");
-  function current() { return root.getAttribute("data-theme") || (mq.matches ? "dark" : "light"); }
+  function current() { return root.getAttribute("data-theme") || "dark"; }
 
   function init() {
     var menu = document.querySelector(".greedy-nav .visible-links");

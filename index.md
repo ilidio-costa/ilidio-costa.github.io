@@ -23,42 +23,71 @@ featured:
     image: /assets/images/invictusii_thumb.png
 ---
 
-<header class="titleblock">
-  <img class="titleblock__photo" src="/assets/images/profile.png" alt="Portrait of Ilídio Costa">
-  <h1>Ilídio Costa</h1>
-  <p class="titleblock__sub">Materials Engineer &middot; Additive Manufacturing &middot; Propulsion</p>
-  <p class="titleblock__links"><a href="/resume/">Resume</a> &middot; <a href="/projects/">Projects</a> &middot; <a href="/contact/">Contact</a></p>
-  <ul class="profile-links">
-    <li><a href="/assets/pdfs/CV_Ilidio_Costa.pdf">CV</a></li>
-    {% for l in site.data.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}
-  </ul>
-</header>
-
-<figure class="banner">
-  <div class="banner__img"></div>
-  <figcaption><strong>Figure 1.</strong> Additively manufactured parts and the equipment behind them.</figcaption>
-</figure>
-
-<div class="abstract">
-  <h2>Abstract</h2>
-  <p>I work where metallurgy meets additive manufacturing and propulsion: developing laser powder bed fusion (L-PBF) process parameters, characterising powders and parts, and building hybrid rocket engines with the Porto Space Team. This page collects my <a href="/resume/">resume</a>, <a href="/projects/">case studies</a> and <a href="/contact/">contact details</a>.</p>
-  <p class="keywords"><strong>Keywords:</strong> additive manufacturing, L-PBF, metallurgy, materials characterisation, hybrid rocket propulsion</p>
-</div>
-
-<section class="section">
-  <h2>Research interests</h2>
-  <dl class="interests">
-    <dt>Additive manufacturing.</dt>
-    <dd>L-PBF and DED process development for NiTi, Inconel 718 and stainless steels.</dd>
-    <dt>Materials characterisation.</dt>
-    <dd>SEM, EBSD, XRD and powder analysis to link process, microstructure and properties.</dd>
-    <dt>Propulsion.</dt>
-    <dd>Hybrid rocket engine design and simulation tools, from chemistry to hot fire.</dd>
-  </dl>
+<section class="hero">
+  <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-hotfire-poster.webp" aria-hidden="true">
+    <source src="/assets/video/hero-hotfire.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade"></div>
+  <div class="hero__inner">
+    <p class="label">Materials Engineer &nbsp;/&nbsp; Additive Manufacturing &nbsp;/&nbsp; Propulsion</p>
+    <h1>Ilídio Costa</h1>
+    <p class="hero__lead">I develop metal additive manufacturing processes and build hybrid rocket engines, linking process, microstructure and performance.</p>
+    <p class="hero__actions">
+      <a class="btn-solid" href="/projects/">View projects</a>
+      <a class="btn-line" href="/resume/">Resume</a>
+    </p>
+  </div>
+  <p class="hero__caption label">Hot-fire test &middot; Porto Space Team</p>
 </section>
 
-<section class="section">
-  <h2>Selected work</h2>
+<nav class="linkbar" aria-label="Profile links">
+  <a href="/assets/pdfs/CV_Ilidio_Costa.pdf">CV</a>
+  {% for l in site.data.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+</nav>
+
+<section class="block">
+  <p class="label label--idx">01 &nbsp;Focus areas</p>
+  <div class="caps">
+    <div class="cap">
+      <span class="cap__n">A</span>
+      <h3>Additive manufacturing</h3>
+      <p>L-PBF and DED process development for NiTi, Inconel 718 and stainless steels.</p>
+    </div>
+    <div class="cap">
+      <span class="cap__n">B</span>
+      <h3>Materials characterisation</h3>
+      <p>SEM, EBSD, XRD and powder analysis to link process, microstructure and properties.</p>
+    </div>
+    <div class="cap">
+      <span class="cap__n">C</span>
+      <h3>Propulsion</h3>
+      <p>Hybrid rocket engine design and simulation tools, from chemistry to hot fire.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="block__head">
+    <p class="label label--idx">02 &nbsp;Selected work</p>
+    <a class="arrowlink" href="/projects/">All projects</a>
+  </div>
   {% include card-grid.html items=page.featured %}
-  <p class="more"><a href="/projects/">All projects &rarr;</a></p>
+</section>
+
+<section class="split">
+  <video class="split__media" autoplay muted loop playsinline preload="none" poster="/assets/video/lpbf-laser-poster.webp" aria-hidden="true">
+    <source src="/assets/video/lpbf-laser.mp4" type="video/mp4">
+  </video>
+  <div class="split__text">
+    <p class="label label--idx">03 &nbsp;In the lab</p>
+    <h2>Laser powder bed fusion, up close</h2>
+    <p>Setting up and running an L-PBF machine, from the first layer to characterising the finished part.</p>
+    <a class="arrowlink" href="/pages/project-prima/">Prima Sharp 150 case study</a>
+  </div>
+</section>
+
+<section class="cta">
+  <p class="label">Contact</p>
+  <h2>Let&rsquo;s build something.</h2>
+  <p><a class="btn-solid" href="/contact/">Get in touch</a></p>
 </section>

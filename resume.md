@@ -82,54 +82,69 @@ publications:
     url: "https://doi.org/10.3390/ijms242115985"
 ---
 
-<header class="titleblock titleblock--left">
+<header class="pagehead">
+  <p class="label">02 &nbsp;/&nbsp; Resume</p>
   <h1>Resume</h1>
-  <p class="titleblock__sub">Education, experience, skills and publications</p>
-  <p class="titleblock__links"><a href="/assets/pdfs/CV_Ilidio_Costa.pdf">Download CV (PDF)</a></p>
+  <p class="pagehead__sub">Education, experience, skills and publications.</p>
+  <p><a class="btn-line" href="/assets/pdfs/CV_Ilidio_Costa.pdf">Download CV (PDF)</a></p>
 </header>
 
-<section class="section">
-  <h2>Experience</h2>
-  <dl class="cv">
+<section class="block">
+  <p class="label label--idx">Experience</p>
+  <ol class="rows">
   {% for job in page.experience %}
-    <dt>{{ job.dates }}</dt>
-    <dd>
-      <strong><a href="{{ job.url }}">{{ job.role }}</a></strong>, <em>{{ job.org }}</em>.<br>
-      {{ job.summary }}
-    </dd>
+    <li class="row">
+      <span class="row__when label">{{ job.dates }}</span>
+      <div class="row__main">
+        <h3><a href="{{ job.url }}">{{ job.role }}</a></h3>
+        <p class="row__org">{{ job.org }}</p>
+        <p>{{ job.summary }}</p>
+      </div>
+    </li>
   {% endfor %}
-  </dl>
+  </ol>
 </section>
 
-<section class="section">
-  <h2>Education</h2>
-  <dl class="cv">
+<section class="block">
+  <p class="label label--idx">Education</p>
+  <ol class="rows">
   {% for e in page.education %}
-    <dt>{{ e.when }}</dt>
-    <dd>
-      <strong>{{ e.degree }}</strong>, <em>{{ e.where }}</em>.
-      {% for p in e.points %}<br>{{ p }}{% endfor %}
-    </dd>
+    <li class="row">
+      <span class="row__when label">{{ e.when }}</span>
+      <div class="row__main">
+        <h3>{{ e.degree }}</h3>
+        <p class="row__org">{{ e.where }}</p>
+        {% for p in e.points %}<p>{{ p }}</p>{% endfor %}
+      </div>
+    </li>
   {% endfor %}
-  </dl>
+  </ol>
 </section>
 
-<section class="section">
-  <h2>Skills</h2>
-  <table class="booktabs">
-    <tbody>
-    {% for g in page.skills %}
-      <tr><th scope="row">{{ g.group }}</th><td>{{ g.items | join: ", " }}</td></tr>
-    {% endfor %}
-    </tbody>
-  </table>
+<section class="block">
+  <p class="label label--idx">Skills</p>
+  <div class="skillgrid">
+  {% for g in page.skills %}
+    <div class="skillgrid__group">
+      <h3 class="label">{{ g.group }}</h3>
+      <ul class="chips">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul>
+    </div>
+  {% endfor %}
+  </div>
 </section>
 
-<section class="section">
-  <h2>Publications</h2>
-  <ol class="refs">
+<section class="block">
+  <p class="label label--idx">Publications</p>
+  <ol class="rows">
   {% for p in page.publications %}
-    <li>{{ p.authors }}. &ldquo;{{ p.title }}.&rdquo; <em>{{ p.venue }}</em>. <a href="{{ p.url }}">{{ p.url | remove: "https://" }}</a></li>
+    <li class="row">
+      <span class="row__when label">{{ p.venue | split: " · " | last }}</span>
+      <div class="row__main">
+        <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+        <p class="row__org">{{ p.venue | split: " · " | first }} &middot; {{ p.venue | split: " · " | slice: 1 | first }}</p>
+        <p class="row__authors">{{ p.authors }}</p>
+      </div>
+    </li>
   {% endfor %}
   </ol>
 </section>

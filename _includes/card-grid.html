@@ -1,17 +1,18 @@
 {% comment %}
-  Project list. Usage: {% include card-grid.html items=page.projects %}
+  Project cards. Usage: {% include card-grid.html items=page.projects %}
   Each item: title, excerpt, url, image (optional), meta (optional), tags (optional list)
 {% endcomment %}
-<ol class="entries">
+<div class="cards">
 {% for item in include.items %}
-  <li class="entry">
-    {% if item.image %}<a class="entry__thumb" href="{{ item.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ item.image | relative_url }}" alt="" loading="lazy"></a>{% endif %}
-    <div class="entry__body">
-      <h3 class="entry__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
-      {% if item.meta %}<p class="entry__meta">{{ item.meta }}</p>{% endif %}
+  <a class="card" href="{{ item.url | relative_url }}">
+    <div class="card__media">{% if item.image %}<img src="{{ item.image | relative_url }}" alt="" loading="lazy">{% endif %}</div>
+    <div class="card__body">
+      <p class="label">{{ item.meta }}</p>
+      <h3>{{ item.title }}</h3>
       <p>{{ item.excerpt }}</p>
-      {% if item.tags %}<p class="entry__tags"><em>Keywords:</em> {{ item.tags | join: ", " | downcase }}</p>{% endif %}
+      {% if item.tags %}<ul class="chips chips--sm">{% for t in item.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+      <span class="arrowlink">View case study</span>
     </div>
-  </li>
+  </a>
 {% endfor %}
-</ol>
+</div>
