@@ -138,14 +138,14 @@ publications_archive:
     <span class="skill-pill">DED (Direct Energy Deposition)</span>
     <span class="skill-pill">FFF (Fused Filament Fabrication)</span>
     <span class="skill-pill">Welding Processes</span>
-    <span class="skill-pill">Machinning</span>
+    <span class="skill-pill">Machining</span>
     <span class="skill-pill">Casting</span>
     <span class="skill-pill">AM (Additive Manufacturing)</span>
     <span class="skill-pill">L-PBF (Laser Powder Bed Fusion)</span>
     <span class="skill-pill">DED (Direct Energy Deposition)</span>
     <span class="skill-pill">FFF (Fused Filament Fabrication)</span>
     <span class="skill-pill">Welding Processes</span>
-    <span class="skill-pill">Machinning</span>
+    <span class="skill-pill">Machining</span>
     <span class="skill-pill">Casting</span>
   </div>
 </div>
@@ -187,7 +187,7 @@ publications_archive:
     <span class="skill-pill">PowerMill (CAM)</span>
     <span class="skill-pill">Materialise Magics (CAM for AM)</span>
     <span class="skill-pill">FFF slicers (Cura, Bambu studio)</span>
-    <span class="skill-pill">Inage J | Fiji</span>
+    <span class="skill-pill">ImageJ | Fiji</span>
     <span class="skill-pill">TSM OIM (Analysis 5 & Data Collection 5)</span>
     <span class="skill-pill">Abaqus (FEA)</span>
     <span class="skill-pill">Github</span>
@@ -199,7 +199,7 @@ publications_archive:
     <span class="skill-pill">PowerMill (CAM)</span>
     <span class="skill-pill">Materialise Magics (CAM for AM)</span>
     <span class="skill-pill">FFF slicers (Cura, Bambu studio)</span>
-    <span class="skill-pill">Inage J | Fiji</span>
+    <span class="skill-pill">ImageJ | Fiji</span>
     <span class="skill-pill">TSM OIM (Analysis 5 & Data Collection 5)</span>
     <span class="skill-pill">Abaqus (FEA)</span>
     <span class="skill-pill">Github</span>
@@ -212,7 +212,7 @@ publications_archive:
     <span class="skill-pill highlight">Python</span>
     <span class="skill-pill highlight">Visual Basic</span>
     <span class="skill-pill highlight">Numpy</span>
-    <span class="skill-pill highlight">Matplolib</span>
+    <span class="skill-pill highlight">Matplotlib</span>
     <span class="skill-pill highlight">Pandas</span>
     <span class="skill-pill highlight">pymatgen</span>
     <span class="skill-pill highlight">RocketCEA</span>
@@ -220,7 +220,7 @@ publications_archive:
     <span class="skill-pill highlight">Python</span>
     <span class="skill-pill highlight">Visual Basic</span>
     <span class="skill-pill highlight">Numpy</span>
-    <span class="skill-pill highlight">Matplolib</span>
+    <span class="skill-pill highlight">Matplotlib</span>
     <span class="skill-pill highlight">Pandas</span>
     <span class="skill-pill highlight">pymatgen</span>
     <span class="skill-pill highlight">RocketCEA</span>
@@ -245,7 +245,7 @@ publications_archive:
 * Intensive 5-day training on Sintering, MIM, and HIP technologies.
 
 **BSc Materials Engineering** | *FEUP, Porto (2023)*
-* **Dissertation:** Characterization of AISI 316L powders used in L-BPF.
+* **Dissertation:** Characterization of AISI 316L powders used in L-PBF.
 
 <br>
 
@@ -439,7 +439,7 @@ function togglePublications() {
     btn.style.color = "#0077b5";
   } else {
     x.style.display = "none";
-    btn.innerHTML = "Show More Projects ▼";
+    btn.innerHTML = "Show More Publications ▼";
     btn.style.borderColor = "#555";
     btn.style.color = "#555";
   }
