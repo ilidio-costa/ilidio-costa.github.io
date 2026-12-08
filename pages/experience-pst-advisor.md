@@ -23,7 +23,7 @@ The [Porto Space Team](https://www.portospaceteam.pt/en) is an association made 
 Participated in the Chemical Department of INVICTUS Project, a self pressured hybrid chemical rocket with a estimateed apogee 3 km, which competed at [Euroc24](https://euroc.pt/). The Chemical Department was responsible for the delevopment of the fuel grain, ignition method and ablative liner.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/chem-banner.png" alt="defending the dissertation" style="max-width: 100%; height: auto;">
+  <img src="/assets/images/advisor/chem-banner.png" alt="Porto Space Team Chemical Department banner" style="max-width: 100%; height: auto;">
 </div>
 
 
@@ -32,7 +32,7 @@ Participated in the Chemical Department of INVICTUS Project, a self pressured hy
 My contributions to the Chemical Department focused on translating theoretical propellant research into flight-ready fuel components for the INVICTUS rocket. This work involved optimizing the chemical properties and manufacturing processes of the fuel grain to ensure the system could withstand the high-pressure environment of a 3 km apogee launch.
 
 <div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/chem-overview.png" alt="defending the dissertation" style="max-width: 90%; height: auto;">
+  <img src="/assets/images/advisor/chem-overview.png" alt="Overview of the Chemical Department contributions to INVICTUS" style="max-width: 90%; height: auto;">
 </div>
 
 <details>
@@ -42,15 +42,15 @@ My contributions to the Chemical Department focused on translating theoretical p
   </p>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain01.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/grain01.png" alt="Hybrid rocket fuel grain development, image 1" style="max-width: 75%; height: auto;">
   </div>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain02.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/grain02.png" alt="Hybrid rocket fuel grain development, image 2" style="max-width: 75%; height: auto;">
   </div>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain03.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/grain03.png" alt="Hybrid rocket fuel grain development, image 3" style="max-width: 75%; height: auto;">
   </div>
 </details>
 
@@ -189,7 +189,7 @@ My focus shifted from direct management to high-level technical oversight, insti
   </p>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/adv_bachelor.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/adv_bachelor.png" alt="Bachelor dissertation on topology optimization of the avionics bay support" style="max-width: 75%; height: auto;">
   </div>
 </details>
 
@@ -207,7 +207,7 @@ My focus shifted from direct management to high-level technical oversight, insti
   </p>
 
   <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/hypro.png" alt="defending the dissertation" style="max-width: 75%; height: auto;">
+    <img src="/assets/images/advisor/hypro.png" alt="HyProSim hybrid propulsion simulator" style="max-width: 75%; height: auto;">
   </div>
 </details>
 
@@ -237,31 +237,3 @@ My focus shifted from direct management to high-level technical oversight, insti
 
 
 [< Back to Portfolio](/)
-
-<style>
-  /* 1. FORCE FULL WIDTH LAYOUT */
-  /* This breaks the default narrow column layout of the theme */
-  .page__content {
-    width: 100% !important;
-    max-width: 100% !important;
-    padding-right: 0 !important;
-    float: none !important;
-    margin-right: 0 !important;
-  }
-
-  /* 2. WIDEN THE PARENT CONTAINER */
-  /* This controls the overall max width of the page body */
-  .page__inner-wrap {
-    width: 95% !important; /* Uses 95% of your screen */
-    max-width: 95% !important;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  
-  /* 3. ENSURE TEXT IS READABLE */
-  /* Justify text for a clean, academic look */
-  p {
-    text-align: justify;
-    text-justify: inter-word;
-  }
-</style>
