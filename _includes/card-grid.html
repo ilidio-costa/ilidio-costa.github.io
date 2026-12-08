@@ -1,0 +1,18 @@
+{% comment %}
+  Card grid. Usage: {% include card-grid.html items=page.projects %}
+  Each item: title, excerpt, url, image (optional), meta (optional), tags (optional list)
+{% endcomment %}
+<div class="card-grid">
+{% for item in include.items %}
+  <a class="card" href="{{ item.url | relative_url }}">
+    {% if item.image %}<div class="card__media"><img src="{{ item.image | relative_url }}" alt="" loading="lazy"></div>{% endif %}
+    <div class="card__body">
+      {% if item.meta %}<p class="card__meta">{{ item.meta }}</p>{% endif %}
+      <h3 class="card__title">{{ item.title }}</h3>
+      <p class="card__excerpt">{{ item.excerpt }}</p>
+      {% if item.tags %}<p class="card__tags">{% for t in item.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+      <span class="card__link">Read case study &rarr;</span>
+    </div>
+  </a>
+{% endfor %}
+</div>
