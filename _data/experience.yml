@@ -13,7 +13,8 @@
   dates: "Feb 2025 – Oct 2025"
   summary: "Master's thesis: Parameter Optimisation for Laser Powder Bed Fusion of NiTi."
   url: "/pages/experience-niti/"
-  logo: /assets/images/logos/feup-catec.webp
+  logo_dark: /assets/images/logos/feup-catec-white.webp
+  logo_light: /assets/images/logos/feup-catec-color.webp
 - role: "Engineering Journey & Leadership Progression"
   org: "Porto Space Team"
   dates: "Oct 2023 – Present"

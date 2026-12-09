@@ -310,6 +310,7 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
   .rows--logos .row { grid-template-columns: 1fr; }
   .row__logo { justify-content: flex-start; order: -1; margin-bottom: .4rem; }
   .row__logo img, .logo-ph { max-width: 9.5rem; }
+  .row__logo img.logo-d, .row__logo img.logo-l { max-width: 10rem; }
 }
 .case__photo--sm { margin-top: .8rem; }
 .case figcaption { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
@@ -317,7 +318,7 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .hero .label--role::before { content: ""; display: inline-block; width: .55rem; height: .55rem; background: var(--accent); border-radius: 50%; margin-right: .7rem; }
 
 /* Theme-aware transparent logos (white on dark, black on light) */
-.row__logo img.logo-d, .row__logo img.logo-l { background: transparent; padding: 0; max-height: 3.6rem; width: auto; max-width: 8rem; }
+.row__logo img.logo-d, .row__logo img.logo-l { background: transparent; padding: 0; max-height: 3.6rem; width: auto; max-width: 12rem; }
 .row__logo img.logo-l { display: none; }
 :root[data-theme="light"] .row__logo img.logo-d { display: none; }
 :root[data-theme="light"] .row__logo img.logo-l { display: block; }
