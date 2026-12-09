@@ -20,16 +20,19 @@
   dates: "Oct 2023 – Present"
   summary: "Aerospace engineering, from chemical research to hybrid propulsion leadership."
   url: "/pages/experience-pst-advisor/"
-  logo: /assets/images/logos/porto-space-team.webp
+  logo_dark: /assets/images/logos/porto-space-team-white.webp
+  logo_light: /assets/images/logos/porto-space-team-color.webp
 - role: "Student Researcher"
   org: "MatΣR"
   dates: "Aug 2023 – Aug 2024"
   summary: "Battery and energy storage research."
   url: "/pages/experience-mater/"
-  logo: /assets/images/logos/mater.webp
+  logo_dark: /assets/images/logos/mater-white.webp
+  logo_light: /assets/images/logos/mater-color.webp
 - role: "Material Engineer Intern"
   org: "Addcreative"
   dates: "Feb 2023 – Oct 2023"
   summary: "Powder characterisation for large-scale PBF-LB."
   url: "/pages/experience-addcreative/"
-  logo: /assets/images/logos/addcreative.webp
+  logo_dark: /assets/images/logos/addcreative-white.webp
+  logo_light: /assets/images/logos/addcreative-color.webp
