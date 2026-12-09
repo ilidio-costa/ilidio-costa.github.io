@@ -24,20 +24,20 @@ featured:
 ---
 
 <section class="hero">
-  <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-hotfire-poster.webp" aria-hidden="true">
-    <source src="/assets/video/hero-hotfire.mp4" type="video/mp4">
+  <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/video/hero-lpbf-poster.webp" aria-hidden="true">
+    <source src="/assets/video/hero-lpbf.mp4" type="video/mp4">
   </video>
   <div class="hero__shade"></div>
   <div class="hero__inner">
-    <p class="label">Materials Engineer &nbsp;/&nbsp; Additive Manufacturing &nbsp;/&nbsp; Propulsion</p>
+    <p class="label">Additive Manufacturing Engineer &nbsp;/&nbsp; Metallurgy &nbsp;/&nbsp; Materials</p>
     <h1>Ilídio Costa</h1>
-    <p class="hero__lead">I develop metal additive manufacturing processes and build hybrid rocket engines, linking process, microstructure and performance.</p>
+    <p class="hero__lead">I develop metal additive manufacturing processes, from L-PBF parameter optimisation to powder and part characterisation, linking process, microstructure and performance.</p>
     <p class="hero__actions">
       <a class="btn-solid" href="/projects/">View projects</a>
       <a class="btn-line" href="/resume/">Resume</a>
     </p>
   </div>
-  <p class="hero__caption label">Hot-fire test &middot; Porto Space Team</p>
+  <p class="hero__caption label">Laser powder bed fusion &middot; live build</p>
 </section>
 
 <nav class="linkbar" aria-label="Profile links">
@@ -51,7 +51,7 @@ featured:
     <div class="cap">
       <span class="cap__n">A</span>
       <h3>Additive manufacturing</h3>
-      <p>L-PBF and DED process development for NiTi, Inconel 718 and stainless steels.</p>
+      <p>L-PBF and DED process development for NiTi, Inconel 718 and stainless steels, from parameters to finished parts.</p>
     </div>
     <div class="cap">
       <span class="cap__n">B</span>
@@ -60,8 +60,8 @@ featured:
     </div>
     <div class="cap">
       <span class="cap__n">C</span>
-      <h3>Propulsion</h3>
-      <p>Hybrid rocket engine design and simulation tools, from chemistry to hot fire.</p>
+      <h3>Aerospace propulsion</h3>
+      <p>Hybrid rocket engines and simulation tools with the Porto Space Team.</p>
     </div>
   </div>
 </section>
@@ -75,13 +75,11 @@ featured:
 </section>
 
 <section class="split">
-  <video class="split__media" autoplay muted loop playsinline preload="none" poster="/assets/video/lpbf-laser-poster.webp" aria-hidden="true">
-    <source src="/assets/video/lpbf-laser.mp4" type="video/mp4">
-  </video>
+  <img class="split__media" src="/assets/video/printed-parts.webp" alt="Metal test parts printed by laser powder bed fusion: stepped blocks and lattice structures" loading="lazy">
   <div class="split__text">
     <p class="label label--idx">03 &nbsp;In the lab</p>
-    <h2>Laser powder bed fusion, up close</h2>
-    <p>Setting up and running an L-PBF machine, from the first layer to characterising the finished part.</p>
+    <h2>From powder to part</h2>
+    <p>Setting up and running an L-PBF machine, printing test geometries and characterising the results.</p>
     <a class="arrowlink" href="/pages/project-prima/">Prima Sharp 150 case study</a>
   </div>
 </section>

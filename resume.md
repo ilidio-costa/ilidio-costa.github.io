@@ -6,6 +6,10 @@ author_profile: false
 toc: false
 
 experience:
+  - role: "Additive Manufacturing Intern"
+    org: "MAIT"
+    dates: "Present"
+    summary: "Additive manufacturing internship."
   - role: "Research AM Engineer"
     org: "FEUP & CATEC"
     dates: "Feb 2025 – Oct 2025"
@@ -96,7 +100,7 @@ publications:
     <li class="row">
       <span class="row__when label">{{ job.dates }}</span>
       <div class="row__main">
-        <h3><a href="{{ job.url }}">{{ job.role }}</a></h3>
+        <h3>{% if job.url %}<a href="{{ job.url }}">{{ job.role }}</a>{% else %}{{ job.role }}{% endif %}</h3>
         <p class="row__org">{{ job.org }}</p>
         <p>{{ job.summary }}</p>
       </div>

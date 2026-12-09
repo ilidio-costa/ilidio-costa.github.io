@@ -162,7 +162,7 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 
 /* ---------- Split (video) section ---------- */
 .split { display: grid; grid-template-columns: 1.2fr 1fr; margin-top: 4rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.split__media { width: 100%; height: 100%; min-height: 340px; object-fit: cover; display: block; }
+.split__media { width: 100%; height: 100%; min-height: 340px; object-fit: cover; object-position: center 40%; display: block; }
 .split__text { padding: 3rem clamp(1.25rem, 5vw, 4rem); display: flex; flex-direction: column; justify-content: center; background: var(--panel); }
 .split__text h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 1rem; border: 0; padding: 0; }
 .split__text p { color: var(--muted); }
@@ -218,7 +218,7 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero__video, .split__media { display: none; }
-  .hero { background: #000 url("/assets/video/hero-hotfire-poster.webp") center / cover; }
+  .hero { background: #000 url("/assets/video/hero-lpbf-poster.webp") center / cover; }
 }
 
 /* ---------- Full-bleed bands and centring fixes ---------- */
