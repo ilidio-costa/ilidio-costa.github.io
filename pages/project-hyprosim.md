@@ -44,11 +44,14 @@ mathjax: false
 
 ## Result
 
+The framework is described in a paper for the 5th Symposium on Space Educational Activities (Munich, April 2026): three libraries (HyProp, HyThermo, HyLosses) for thermodynamic properties, Gibbs-minimisation chamber equilibrium and feed-line pressure losses.
+
+
 In 2024 the team became the first Portuguese student team to produce and validate a hybrid engine and compete in EuRoC with one. HyProSim won **Best Poster** at the 1st Space Education Summit in Porto.
 
 <a href="/assets/pdfs/1stSpaceEducationSummit.pdf"><img class="case__photo" style="max-width:34rem;margin-left:auto;margin-right:auto" src="/assets/images/hyprosim-poster.webp" alt="HyProSim poster, Best Poster at the 1st Space Education Summit" loading="lazy"></a>
 <p class="case__note">The award-winning poster. Tap to open the PDF.</p>
 
-<p class="case__links"><a class="btn-line" href="/assets/pdfs/hyprosim_intro.pdf">Introduction (PDF)</a> <a class="btn-line" href="/assets/pdfs/1stSpaceEducationSummit.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
+<p class="case__links"><a class="btn-solid" href="/assets/pdfs/papers/hyprosim-lino-costa-gameiro-ssea2026.pdf">Paper (PDF)</a> <a class="btn-line" href="/assets/pdfs/hyprosim_intro.pdf">Introduction (PDF)</a> <a class="btn-line" href="/assets/pdfs/1stSpaceEducationSummit.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
 </div>
