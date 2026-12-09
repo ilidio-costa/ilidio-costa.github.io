@@ -274,3 +274,4 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .figs img { display: block; width: 100%; height: auto; }
 .figs figcaption { padding: .8rem 1rem 1rem; font-size: .88rem; color: var(--muted); text-align: left; }
 .figs figcaption b { color: var(--ink); }
+.figs--photos img { aspect-ratio: 4 / 3; object-fit: cover; }

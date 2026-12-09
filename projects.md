@@ -30,6 +30,12 @@ projects:
     url: "/pages/project-palbit/"
     image: /assets/images/feup-thumb.png
     tags: ["TopOpt", "L-PBF", "FEA"]
+  - title: "Local Reinforcement of High-Cr White Cast Iron"
+    meta: "Research article · FEUP"
+    excerpt: "In-situ TiC and TiB2 reinforcement of a wear-resistant cast iron, characterised by SEM, EBSD and hardness testing."
+    url: "/pages/project-hcrwci/"
+    image: /assets/images/hcrwci/thumb.webp
+    tags: ["Metallurgy", "Casting", "SEM/EBSD"]
   - title: "Prima Sharp 150"
     meta: "Academic project"
     excerpt: "Setting up a laser powder bed fusion system."
