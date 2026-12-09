@@ -44,7 +44,7 @@ mathjax: false
 
 ## Result
 
-The framework is described in a paper for the 5th Symposium on Space Educational Activities (Munich, April 2026): three libraries (HyProp, HyThermo, HyLosses) for thermodynamic properties, Gibbs-minimisation chamber equilibrium and feed-line pressure losses.
+The framework is described in a paper for the 5th Symposium on Space Educational Activities (Munich, April 2026, <a href="https://doi.org/10.14459/2026md1857588">DOI</a>): three libraries (HyProp, HyThermo, HyLosses) for thermodynamic properties, Gibbs-minimisation chamber equilibrium and feed-line pressure losses.
 
 
 In 2024 the team became the first Portuguese student team to produce and validate a hybrid engine and compete in EuRoC with one. HyProSim won **Best Poster** at the 1st Space Education Summit in Porto.
