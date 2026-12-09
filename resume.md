@@ -9,7 +9,7 @@ experience:
   - role: "Additive Manufacturing Intern"
     org: "The Exploration Company"
     dates: "Present"
-    summary: "Additive manufacturing internship in the MAIT (manufacturing, assembly, integration and test) department."
+    summary: "Additive manufacturing internship in the MAIT department."
   - role: "Research AM Engineer"
     org: "FEUP & CATEC"
     dates: "Feb 2025 – Oct 2025"
