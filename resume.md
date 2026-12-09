@@ -7,9 +7,9 @@ toc: false
 
 experience:
   - role: "Additive Manufacturing Intern"
-    org: "MAIT"
+    org: "The Exploration Company"
     dates: "Present"
-    summary: "Additive manufacturing internship."
+    summary: "Additive manufacturing internship in the MAIT (manufacturing, assembly, integration and test) department."
   - role: "Research AM Engineer"
     org: "FEUP & CATEC"
     dates: "Feb 2025 – Oct 2025"
