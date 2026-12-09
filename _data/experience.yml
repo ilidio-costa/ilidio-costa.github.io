@@ -1,12 +1,13 @@
 # Shared by Home and Resume. Newest first.
 # Optional: url (detail page), current: true (highlighted), logo (image in assets/images/logos/)
-# or logo_text (shown as a text placeholder until a logo file exists)
+# or logo_dark + logo_light (transparent logos for dark / light theme), or logo_text (text placeholder)
 - role: "MAIT Additive Manufacturing Intern"
   org: "The Exploration Company"
   dates: "Present"
   summary: "Additive manufacturing internship at a space company."
   current: true
-  logo_text: "The Exploration Company"
+  logo_dark: /assets/images/logos/exploration-company-white.webp
+  logo_light: /assets/images/logos/exploration-company-black.webp
 - role: "Research AM Engineer"
   org: "FEUP & CATEC"
   dates: "Feb 2025 – Oct 2025"

@@ -9,7 +9,7 @@
       <p>{{ job.summary }}</p>
     </div>
     <div class="row__logo">
-      {% if job.logo %}<img src="{{ job.logo | relative_url }}" alt="{{ job.org }} logo" loading="lazy">{% elsif job.logo_text %}<span class="logo-ph">{{ job.logo_text }}</span>{% endif %}
+      {% if job.logo_dark %}<img class="logo-d" src="{{ job.logo_dark | relative_url }}" alt="{{ job.org }} logo" loading="lazy"><img class="logo-l" src="{{ job.logo_light | relative_url }}" alt="" aria-hidden="true" loading="lazy">{% elsif job.logo %}<img src="{{ job.logo | relative_url }}" alt="{{ job.org }} logo" loading="lazy">{% elsif job.logo_text %}<span class="logo-ph">{{ job.logo_text }}</span>{% endif %}
     </div>
   </li>
 {% endfor %}
