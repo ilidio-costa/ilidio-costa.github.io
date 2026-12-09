@@ -54,7 +54,7 @@ NiTi can recover its shape and flex like a spring (superelasticity). That makes 
   <li><span class="label">05</span><h3>Heat treatment</h3><p>Solution treatment under inert gas, then re-examination of precipitates.</p></li>
 </ol>
 
-<p>Particle-size analysis code: <a href="https://github.com/ilidio-costa/Particle_Size_Distribution_00">Particle_Size_Distribution_00</a> on GitHub.</p>
+<p>Related code: the <a href="/pages/project-rietveld-niti/">NiTi XRD Rietveld refinement pipeline</a>; particle-size analysis code: <a href="https://github.com/ilidio-costa/Particle_Size_Distribution_00">Particle_Size_Distribution_00</a> on GitHub.</p>
 
 ## Result
 

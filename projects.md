@@ -12,6 +12,12 @@ projects:
     url: "/pages/project-PMoLPBFPM/"
     image: /assets/images/Logo_LPBF.png
     tags: ["L-PBF", "Python", "Simulation"]
+  - title: "NiTi XRD Rietveld Refinement Pipeline"
+    meta: "Personal project"
+    excerpt: "Automated Python Rietveld refinement of B2 and B19' phases in NiTi, with a GUI and PDF reports."
+    url: "/pages/project-rietveld-niti/"
+    image: /assets/images/rietveld-logo.webp
+    tags: ["XRD", "NiTi", "Python"]
   - title: "INVICTUS II"
     meta: "Porto Space Team"
     excerpt: "Hybrid chemical sounding rocket, externally pressurised via a pressure vessel."
