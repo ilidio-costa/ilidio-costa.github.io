@@ -1,47 +1,51 @@
 ---
 layout: splash
-title: "Topological Optimization of Milling Head"
+title: "Topology Optimisation of an Additively Manufactured Milling Head"
 permalink: /pages/project-palbit/
-toc: true
-toc_label: "Role Overview"
-mathjax: true
+toc: false
+mathjax: false
 ---
 
-**Project:** Topological Optimization of a Milling Head for Additive Manufacturing | **Tools:** nTop, TopOp, FEA  | **Authors:** Ilídio Brito Costa, Bruno Rafael Cunha, João Marouvo, Daniel Figueiredo, Bruno Miguel Guimarães, Manuel Fernando Vieira & José Manuel Costa
+<div class="case" markdown="1">
 
-## 1. Introduction
+<p class="label">Project &nbsp;/&nbsp; Palbit &amp; FEUP &nbsp;/&nbsp; Published in Metals</p>
 
-The global machining market is shifting toward high-end materials and digitalization, demanding tools that are lighter, more efficient, and capable of higher cutting speeds. In collaboration with Palbit S.A. and FEUP, this project aimed to redesign a standard 8-cutting-face milling head to leverage the design freedom of Additive Manufacturing (specifically Laser Powder Bed Fusion).
+# Topology optimisation of a milling head
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/palbit/palbit_banner.png" style="max-width: 90%; height: auto;">
+<p class="case__lead">Redesigning an eight-insert milling head for laser powder bed fusion: lighter, and stiffer than the solid steel original.</p>
+
+<div class="stats">
+  <div><strong>&minus;10%</strong><span>weight</span></div>
+  <div><strong>151 &micro;m</strong><span>max displacement (was 160)</span></div>
+  <div><strong>13.5 kN</strong><span>validation load</span></div>
+  <div><strong>45&deg;</strong><span>min overhang angle</span></div>
 </div>
 
-My primary role focused on the structural redesign using nTop. By moving away from traditional subtractive manufacturing constraints, we utilized topological optimization (SIMP) to create a tool that was not only lighter but also mechanically superior to the original solid steel component.
+<img class="case__photo" src="/assets/images/palbit/palbit_banner.png" alt="Topology optimised milling head" loading="lazy">
+<p class="case__note">With Palbit S.A. Authors: Ilídio Brito Costa, Bruno Rafael Cunha, João Marouvo, Daniel Figueiredo, Bruno Miguel Guimarães, Manuel Fernando Vieira and José Manuel Costa. I carried out the structural redesign in nTop.</p>
 
-## 2. Technical Experience
+## The challenge
 
-Topological Optimization in nTop To ensure computational efficiency and geometric symmetry, I defined the design space by isolating a 1/8th section of the milling head (representing one insert seat). This segment was optimized and then patterned to reconstruct the full component.
+<ul class="chips">
+  <li><b>Lighter tools:</b> machining demands higher cutting speeds and efficiency</li>
+  <li><b>Printable:</b> overhangs and powder removal must suit L-PBF</li>
+  <li><b>Stiff enough:</b> a hollowed tool must survive real cutting forces</li>
+</ul>
 
-- <b>Design Constraints:</b> I configured the optimization logic to strictly adhere to LPBF manufacturing limitations, specifically enforcing a minimum overhang angle of 45° to minimize the need for internal support structures.
+## Approach
 
-- <b>Structural Targets:</b> The optimization objective was volume minimization while strictly capping maximum displacement at 200 µm under load.
+<ol class="steps">
+  <li><span class="label">01</span><h3>Design space</h3><p>One eighth of the head (one insert seat), patterned back to the full part.</p></li>
+  <li><span class="label">02</span><h3>Optimise</h3><p>SIMP topology optimisation in nTop, minimising volume with displacement capped at 200 &micro;m.</p></li>
+  <li><span class="label">03</span><h3>Constrain</h3><p>45&deg; minimum overhang to limit supports.</p></li>
+  <li><span class="label">04</span><h3>Load case</h3><p>Cutting forces on the inserts with a 1.5 safety factor: 13,500 N.</p></li>
+  <li><span class="label">05</span><h3>Compare</h3><p>Static FEA of the original and optimised heads.</p></li>
+</ol>
 
-- <b>Result:</b> The final topology achieved a 10% weight reduction compared to the original solid part.
-Finite Element Analysis (FEA) & Validation A critical aspect of my work was proving that a lighter, "hollowed" tool could withstand the harsh environment of metal cutting.
+## Result
 
-- <b>Load Case:</b> We simulated the cutting forces exerted on the inserts while milling a steel block. Incorporating a safety factor of 1.5, the validation load was set to 13,500 N applied to the insert mounting faces.
+The optimised head is 10% lighter and also stiffer: 151 &micro;m maximum displacement against 160 &micro;m for the original. The work was presented as a poster at the HiRev conference and published in <a href="https://doi.org/10.3390/met15070729">Metals</a>.
 
-- <b>Comparative Analysis:</b> I performed static structural simulations on both the original subtractive design and our new additive design.
+<p class="case__links"><a class="btn-line" href="https://doi.org/10.3390/met15070729">Read the paper</a> <a class="btn-line" href="/publications/">Publications</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
-- <b>Performance Gain:</b> The analysis revealed a counter-intuitive improvement: despite being 10% lighter, the topologically optimized head exhibited less displacement (increased stiffness). The original head showed a maximum displacement of 160 µm, while our optimized design reduced this to 151 µm.
-
-3. Key Takeaways
-
-- <b>Design for Additive Manufacturing (DfAM):</b> Successfully balanced mass reduction with strict manufacturing constraints (overhangs and powder removal) to ensure the part was printable.
-
-- <b>Performance Enhancement:</b> Proved that mass reduction does not require a compromise in stiffness; the optimized geometry outperformed the solid legacy part in structural rigidity.
-
-- <b>Industry-Academia Success:</b> The project bridged theoretical optimization with practical industrial application, culminating in a poster presentation at the HiRev Conference and a peer-reviewed publication in [MDPI Metals](https://doi.org/10.3390/met15070729).
-
-[< Back to Portfolio](/)
+</div>

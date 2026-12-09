@@ -1,66 +1,53 @@
 ---
 layout: splash
-title: "HyProSim: Hybrid Rocket Engine Propulsion Simulation, an Engineering Tool"
+title: "HyProSim: Hybrid Rocket Engine Simulator"
 permalink: /pages/project-hyprosim/
-toc: true
-toc_label: "Role Overview"
-mathjax: true
+toc: false
+mathjax: false
 ---
 
-**Project:** HyProSim | **Tools:** Leadership, Python, Coolprop, RocketCEA  | **Authors:** Ilídio Costa, Rafael Lino & Pedro Gameiro
+<div class="case" markdown="1">
 
-## 1. Introduction
+<p class="label">Project &nbsp;/&nbsp; Porto Space Team &nbsp;/&nbsp; Python</p>
 
-Founded HyProSim to solve a critical resource bottleneck for the  [Porto Space Team's](https://www.portospaceteam.pt/en): the high cost and risk of physical testing for hybrid rocket engines. I designed the initial architecture and physics core for this modular engineering tool, which is now capable of predicting engine performance with high accuracy against experimental data.
+# HyProSim
 
-HyProSim arose from project INVICTUS, which encompasses the development of a high-performance hybrid-propulsion rocket with a apogee of 3 km aimed at participating in the European Rocketry Challenge (EuRoC). In 2024, Porto Space Team marde history as the first Portuguese student-led team to produce and validate a hybrid rocket engine and first to compete in Euroc with a Portuguese hybrid chemical engine.
+<p class="case__lead">A Python simulator for hybrid rocket engines, built to cut the cost and risk of hot-fire testing.</p>
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/hyprosim.png" alt="HyProSim logo" style="max-width: 25%; height: auto;">
+<div class="stats">
+  <div><strong>Best Poster</strong><span>1st Space Education Summit</span></div>
+  <div><strong>3</strong><span>modules: tank, injector, chamber</span></div>
+  <div><strong>N<sub>2</sub>O</strong><span>oxidiser physics</span></div>
+  <div><strong>Python</strong><span>RocketCEA, CoolProp</span></div>
 </div>
 
-Hybrid rocket engines are of significant relevance to the future of space exploration, particularly for Portugal. This technology offers a compelling combination of safety and controllability, making it ideal for launching small satellites, a rapidly expanding market segment. Furthermore, hybrid engines present a more sustainable alternative, aligning with Portugal’s environmental objectives. Currently there's efforts to publish a stable version of the project.
+<img class="case__photo" src="/assets/images/advisor/advisor-hyprosim.png" alt="HyProSim" loading="lazy">
+<p class="case__note">Authors: Ilídio Costa, Rafael Lino and Pedro Gameiro. Now managed by Rafael Lino. Born from <a href="/pages/project-invictus/">INVICTUS</a>, the team's first hybrid rocket.</p>
 
-## 2. Technical Experience
+## Why a simulator
 
-As the initial architect, I built the simulation's core modular infrastructure and programmed the fundamental fluid dynamic modules.
+<ul class="chips">
+  <li><b>Cost:</b> every hot-fire test burns hardware and budget</li>
+  <li><b>Risk:</b> hybrid engines with nitrous oxide are hard to test safely</li>
+  <li><b>Learning:</b> static-test data was only useful if it could be explained and reused</li>
+</ul>
 
-- Modular Design: Designed a decoupled architecture where specific engine components (Tank, Injector, Chamber) operate as independent modules. This allowed for easier maintenance and enabled the implementation of flexible simulation workflows.
+## Approach
 
-- Oxidizer Tank Physics: Developed the thermodynamic models for Nitrous Oxide (N2O) storage. This included simulating "Auto-Pressurized" systems (reliant on vapor pressure and phase change) and "Externally Pressurized" systems (using inert gas regulation).
+<ol class="steps">
+  <li><span class="label">01</span><h3>Modular design</h3><p>Separate Tank, Injector and Chamber models.</p></li>
+  <li><span class="label">02</span><h3>Tank</h3><p>N<sub>2</sub>O tank physics, self- and externally pressurised.</p></li>
+  <li><span class="label">03</span><h3>Injector</h3><p>HEM and NHNE flow models.</p></li>
+  <li><span class="label">04</span><h3>Chamber</h3><p>Coupled with fuel regression and combustion via RocketCEA and CoolProp.</p></li>
+  <li><span class="label">05</span><h3>Validate</h3><p>Compared against real hot-fire data.</p></li>
+</ol>
 
-- Injector Dynamics: Implemented complex fluid flow models to account for the phase change of oxidizers across the injector plate. This involved coding Homogeneous Equilibrium Models (HEM) and Non-Homogeneous Non-Equilibrium (NHNE) models to accurately predict mass flow rates under varying pressure conditions.
+## Result
 
-- Early Simulations: Coupling every module including fuel grain geometry, fuel regression and combustion (which utilized RocketCEA) to produce the first simulation and validating with experimental data from previous hot fire tests.
+In 2024 the team became the first Portuguese student team to produce and validate a hybrid engine and compete in EuRoC with one. HyProSim won **Best Poster** at the 1st Space Education Summit in Porto.
 
-<div style="text-align: center;">
-  <iframe src="/assets/pdfs/hyprosim_intro.pdf" width="75%" height="600px" style="border: none;">
-  </iframe>
+<iframe class="case__photo" src="/assets/pdfs/1stSpaceEducationSummit.pdf" height="520" style="border:0"></iframe>
+
+<p class="case__links"><a class="btn-line" href="/assets/pdfs/hyprosim_intro.pdf">Introduction (PDF)</a> <a class="btn-line" href="/assets/pdfs/1stSpaceEducationSummit.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
+
 </div>
-
-Transitioning from primary developer to project lead, I managed the roadmap for future improvements, including architectural changes for the code, uniformization of , refinement of physic modules, interface. Curently the Project is manadge by Rafael Lino, pushing the boundering of HyProSim.
-
-- <b>Award-Winning Scientific Poster:</b> The early architecture and simulation results earned the Best Poster Presentation Award at the 1st Space Education Summit.
-
-<div style="text-align: center;">
-  <iframe src="/assets/pdfs/1stSpaceEducationSummit.pdf" width="75%" height="600px" style="border: none;">
-  </iframe>
-</div>
-
-- <b>Validation:</b> The simulator achieved high accuracy, with simulated chamber pressure and thrust curves closely matching experimental data trends.
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/advisor-hyprosim.png" style="max-width: 95%; height: auto;">
-</div>
-
-## 3. Key Takeaways
-
-- <b>Full-Cycle Engineering:</b> Took a complex aerospace problem from theoretical physics equations to a deployed software tool used for real-hardware validation.
-
-- <b>Scalable Architecture:</b> Built a codebase robust enough to be handed off and expanded by a new team of developers, proving the quality of the initial software design.
-
-- <b>Domain Expertise:</b> Gained deep applied knowledge in thermodynamics, two-phase fluid flows, and propulsion system design.
-
-
-
-[< Back to Portfolio](/)

@@ -321,3 +321,4 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .row__logo img.logo-l { display: none; }
 :root[data-theme="light"] .row__logo img.logo-d { display: none; }
 :root[data-theme="light"] .row__logo img.logo-l { display: block; }
+.case__photo { background: #fff; }

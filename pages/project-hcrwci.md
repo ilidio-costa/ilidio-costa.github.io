@@ -2,40 +2,47 @@
 layout: splash
 title: "Local Reinforcement of High-Cr White Cast Iron"
 permalink: /pages/project-hcrwci/
-toc: true
-toc_label: "Project Overview"
+toc: false
 mathjax: false
 ---
 
-**Project:** Characterization of high-Cr white cast iron locally reinforced with Ti-Al-C, Ti-Ni-C and Ti-Ni-B<sub>4</sub>C | **Tools:** In-situ casting reinforcement, SEM/EDS/EBSD, hardness testing | **Authors:** Diogo Mota, Ilídio Costa, Bruno Cunha & Aida B. Moreira (FEUP and LAETA/INEGI) | **Status:** unpublished project report, manuscript format
+<div class="case" markdown="1">
 
-<p><a class="btn-solid" href="/assets/pdfs/papers/hcrwci-local-reinforcement-mota-costa-cunha-moreira.pdf">Read the full report (PDF)</a></p>
+<p class="label">Research report &nbsp;/&nbsp; FEUP &amp; INEGI &nbsp;/&nbsp; unpublished</p>
 
-## 1. Introduction
+# Local reinforcement of high-Cr white cast iron
 
-High-chromium white cast irons (HCrWCI) are the material of choice where parts face abrasion, erosion and erosion-corrosion, because hard M<sub>7</sub>C<sub>3</sub> carbides sit in a ferrous matrix. To push wear resistance further, this work reinforces the cast iron **locally**, only where it is needed, instead of changing the whole casting.
+<p class="case__lead">Hardening a cast iron only where it needs it, by igniting a reaction inside the mould that forms hard TiC and TiB<sub>2</sub> particles.</p>
 
-The reinforcement is made **in situ**: a cold-pressed compact of reactive powders is placed in the mould cavity before the liquid metal is poured. The heat of the melt ignites a self-propagating high-temperature synthesis (SHS) reaction that forms hard ceramic particles (TiC and TiB<sub>2</sub>) inside the casting, bonded to the base metal.
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/hcrwci/process.webp" alt="Process steps: powder selection and weighing, mixing, uniaxial pressing, metal casting, cutting samples" style="max-width: 100%; height: auto;">
+<div class="stats">
+  <div><strong>624 &rarr; 973</strong><span>HV30, base vs best reinforced</span></div>
+  <div><strong>3</strong><span>powder systems tested</span></div>
+  <div><strong>SHS</strong><span>in-situ reaction</span></div>
+  <div><strong>SEM / EBSD</strong><span>characterisation</span></div>
 </div>
 
-*Process route: weigh and mix the powders, press the compact, cast the iron around it, then cut samples by wire EDM.*
+<img class="case__photo" src="/assets/images/hcrwci/process.webp" alt="Process route: weigh, mix, press, cast, cut" loading="lazy">
+<p class="case__note">Authors: Diogo Mota, Ilídio Costa, Bruno Cunha and Aida B. Moreira. A project report in manuscript format; not published or peer reviewed.</p>
 
-## 2. Key concepts
+## The idea
 
-- <b>Local reinforcement:</b> hard particles are formed only in the surface region of the casting, leaving the rest of the casting unchanged.
-- <b>In-situ SHS:</b> the exothermic reaction is triggered by the liquid metal, so TiC and TiB<sub>2</sub> form inside the casting rather than being added as pre-made particles.
-- <b>Three powder systems:</b> Ti-Al-C, Ti-Ni-C and Ti-Ni-B<sub>4</sub>C, chosen to give TiC and TiB<sub>2</sub>, two of the best ferrous-matrix reinforcements thanks to their wettability, hardness and stability.
-- <b>Role of nickel:</b> Ni lowers the combustion temperature, refines TiC and stabilises austenite (γ) instead of martensite (α'), which also changes hardness and bonding.
-- <b>Interface quality:</b> whether the reinforcement bonds to the base metal decides if it is usable, so the interface was characterised as carefully as the bulk.
+<ul class="chips">
+  <li><b>Local:</b> reinforce only the surface region that suffers abrasion and erosion</li>
+  <li><b>In situ:</b> the heat of the liquid metal ignites a self-propagating reaction in a pressed powder compact</li>
+  <li><b>Three systems:</b> Ti-Al-C, Ti-Ni-C and Ti-Ni-B<sub>4</sub>C</li>
+</ul>
 
-## 3. Methods
+## Approach
 
-Samples were ground and polished down to 0.06 µm silica for **SEM**, **EDS** and **EBSD** (Kikuchi patterns identified M<sub>7</sub>C<sub>3</sub>, α', γ, TiC, TiB<sub>2</sub> and (Cr,Fe)<sub>2</sub>B). Hardness was measured by Vickers macro and micro testing (ISO 6507-1) and nano-indentation (ISO 14577-1), and wear resistance by ball cratering (ISO 26424). The base alloy contains 26.8 wt.% Cr and 3.1 wt.% C (ASTM A532 class III, type A).
+<ol class="steps">
+  <li><span class="label">01</span><h3>Compact</h3><p>Weigh, mix and cold-press the reactive powders.</p></li>
+  <li><span class="label">02</span><h3>Cast</h3><p>Pour ASTM A532 class III-A iron (26.8 wt.% Cr) around the compact.</p></li>
+  <li><span class="label">03</span><h3>Microscopy</h3><p>SEM, EDS and EBSD to identify phases and interfaces.</p></li>
+  <li><span class="label">04</span><h3>Hardness</h3><p>Vickers macro and micro, plus nano-indentation.</p></li>
+  <li><span class="label">05</span><h3>Wear</h3><p>Ball cratering (ISO 26424).</p></li>
+</ol>
 
-## 4. Results
+## Results
 
 <div class="figs figs--photos">
   <figure>
@@ -79,13 +86,10 @@ Samples were ground and polished down to 0.06 µm silica for **SEM**, **EDS** an
 | Ti-Ni-C | 973 ± 55 HV30 | γ + TiC + M<sub>7</sub>C<sub>3</sub> | Reaction zone, good bonding |
 | Ti-Ni-B<sub>4</sub>C | 965 ± 65 HV30 | γ + TiC + TiB<sub>2</sub> + (Cr,Fe)<sub>2</sub>B | Reaction zone, good bonding |
 
-## 5. Key Takeaways
+## Takeaways
 
-- <b>All three systems harden the surface:</b> reinforced regions reached about 890 to 970 HV30, against 624 HV30 for the base iron.
-- <b>Nickel improves bonding:</b> the Ni-containing systems formed a reaction zone with few pores, whereas Ti-Al-C had a brittle alumina layer and a lot of porosity at the interface.
-- <b>Microstructure follows chemistry:</b> Ni stabilised austenite, and with B<sub>4</sub>C the eutectic changed to a peritectic path forming (Cr,Fe)<sub>2</sub>B.
-- <b>Next steps:</b> tune the compacting pressure and heat treatments to remove unreinforced layers and make the reinforcement more homogeneous, then test wear and corrosion in service-like conditions.
+Nickel gave a well bonded reaction zone, while Ti-Al-C left a brittle alumina layer and pores. Next steps: tune compaction pressure and heat treatment to remove unreinforced layers, then test wear and corrosion in service-like conditions.
 
-[Read the full report (PDF)](/assets/pdfs/papers/hcrwci-local-reinforcement-mota-costa-cunha-moreira.pdf)
+<p class="case__links"><a class="btn-solid" href="/assets/pdfs/papers/hcrwci-local-reinforcement-mota-costa-cunha-moreira.pdf">Read the full report (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
-[< Back to Portfolio](/)
+</div>

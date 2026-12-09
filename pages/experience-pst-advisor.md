@@ -1,239 +1,87 @@
 ---
 layout: splash
-title: "Advisor & Propulsion Department Leader"
+title: "Porto Space Team: Chemical Department, Propulsion Leader, Advisor"
 permalink: /pages/experience-pst-advisor/
-sidebar:
-  nav: "docs"
-toc: true
-toc_label: "Role Overview"
+toc: false
+mathjax: false
 ---
 
-<div style="text-align: left">
-  <img src="/assets/images/pst-chem-thumb.png" style="height: 120px; width: auto;">
+<div class="case" markdown="1">
+
+<p class="label">Experience &nbsp;/&nbsp; Porto Space Team &nbsp;/&nbsp; Oct 2023 &ndash; Oct 2025</p>
+
+# Porto Space Team: from the fuel grain to leading Propulsion
+
+<p class="case__lead">Two years with the student rocketry team behind the INVICTUS hybrid rockets: first making the fuel, then leading the department that built the engine, then advising the team that followed.</p>
+
+<div class="stats">
+  <div><strong>3</strong><span>roles in the team</span></div>
+  <div><strong>2</strong><span>EuRoC campaigns</span></div>
+  <div><strong>3 km</strong><span>target apogee</span></div>
+  <div><strong>Best Poster</strong><span>1st Space Education Summit</span></div>
 </div>
 
-**Organization:** Porto Space Team | **Role:** Chemical Department Member | **Timeline:** October 2023 - October 2024
+<img class="case__photo" src="/assets/images/advisor/Euroc24.jpg" alt="Porto Space Team holding the INVICTUS rocket and the Portuguese flag on stage at EuRoC 2024" loading="lazy">
+<p class="case__note"><a href="https://www.portospaceteam.pt/en">Porto Space Team</a> is a student association, mainly from FEUP and FCUP, that builds research-grade rockets for the <a href="https://euroc.pt/">European Rocketry Challenge</a>. Projects: <a href="/pages/project-invictus/">INVICTUS</a>, <a href="/pages/project-invictusii/">INVICTUS II</a> and <a href="/pages/project-hyprosim/">HyProSim</a>.</p>
 
-## 1. Introduction
+## 01 &nbsp;Chemical Department member <span class="label">Oct 2023 &ndash; Oct 2024</span>
 
-### Context
+<img class="case__photo" src="/assets/images/advisor/chem-banner.png" alt="Porto Space Team Chemical Department" loading="lazy">
 
-The [Porto Space Team](https://www.portospaceteam.pt/en) is an association made up of university students, from mainly from FEUP (Faculty of Engineering of the University of Porto) and FCUP (Faculty of Sciences of the University of Porto) with the mission is to produce meaningful research, while teaching aspiring engineers to become even better professionals.
+<ul class="chips">
+  <li><b>Fuel grain:</b> researched additives for paraffin-based grains and simulated the grain geometry in Python to predict performance</li>
+  <li><b>Manufacturing:</b> developed the production process for ABS-reinforced fuel grains</li>
+  <li><b>Hot-fire campaign:</b> planned transport, set-up and safety for static tests at a remote site, working with Propulsion</li>
+  <li><b>Field fix at EuRoC:</b> made a tool from two steel bars to open the chamber retaining ring, so assembly met the launch deadline</li>
+</ul>
 
-Participated in the Chemical Department of INVICTUS Project, a self pressured hybrid chemical rocket with a estimateed apogee 3 km, which competed at [Euroc24](https://euroc.pt/). The Chemical Department was responsible for the delevopment of the fuel grain, ignition method and ablative liner.
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/chem-banner.png" alt="Porto Space Team Chemical Department banner" style="max-width: 100%; height: auto;">
+<div class="figs figs--photos">
+  <figure><img src="/assets/images/advisor/grain01.png" alt="Fuel grain" loading="lazy"><figcaption>Fuel grain development.</figcaption></figure>
+  <figure><img src="/assets/images/advisor/grain02.png" alt="Fuel grain" loading="lazy"><figcaption>Grain manufacturing.</figcaption></figure>
 </div>
 
+<video class="case__photo" controls muted playsinline preload="none"><source src="/assets/images/advisor/hotfire-i.mp4" type="video/mp4"></video>
+<p class="case__note">Hot-fire test of the INVICTUS engine.</p>
 
-## 2. Technical Contributions & Research
+## 02 &nbsp;Propulsion Department Leader <span class="label">Oct 2024 &ndash; Oct 2025</span>
 
-My contributions to the Chemical Department focused on translating theoretical propellant research into flight-ready fuel components for the INVICTUS rocket. This work involved optimizing the chemical properties and manufacturing processes of the fuel grain to ensure the system could withstand the high-pressure environment of a 3 km apogee launch.
+The Chemical and Propulsion departments merged, and I led the new department that designed the hybrid engine for INVICTUS II.
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/chem-overview.png" alt="Overview of the Chemical Department contributions to INVICTUS" style="max-width: 90%; height: auto;">
+<ol class="steps">
+  <li><span class="label">01</span><h3>Lead the team</h3><p>Coordinated the engineers, ran weekly sessions and represented Propulsion with the Lead Engineer.</p></li>
+  <li><span class="label">02</span><h3>Recruit</h3><p>Technical case studies and interviews for new members.</p></li>
+  <li><span class="label">03</span><h3>Budget</h3><p>Built and managed the annual budget and sponsor market analysis.</p></li>
+  <li><span class="label">04</span><h3>Model</h3><p>Python tools (Pandas, Matplotlib, CoolProp) for hot-fire and cold-flow data and tank sizing.</p></li>
+  <li><span class="label">05</span><h3>Standardise</h3><p>Technical reports, literature reviews and safety protocols.</p></li>
+</ol>
+
+<div class="figs figs--photos">
+  <figure><img src="/assets/images/advisor/sim_over.png" alt="Simulation overview" loading="lazy"><figcaption>Simulation overview.</figcaption></figure>
+  <figure><img src="/assets/images/advisor/tank_vol.png" alt="Tank volume sizing" loading="lazy"><figcaption>Oxidiser tank sizing.</figcaption></figure>
 </div>
 
-<details>
-  <summary><b>Fuel Grain Development</b>:</summary>
-  <p>
-    Assisted in the formulation and testing of the hybrid rocket fuel for the INVICTUS project. Conducted research on paraffin-based grains additives and optimize the geometry with simulation in python to predict performance. Developted the production process of ABS reinforced reinforced fuel grains.
-  </p>
+<p class="case__links"><a class="btn-line" href="/assets/pdfs/Propulsion_WorkFile_PST.pdf">Propulsion work file (PDF)</a></p>
 
-  <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain01.png" alt="Hybrid rocket fuel grain development, image 1" style="max-width: 75%; height: auto;">
-  </div>
+## 03 &nbsp;Technical advisor
 
-  <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain02.png" alt="Hybrid rocket fuel grain development, image 2" style="max-width: 75%; height: auto;">
-  </div>
+I stepped back to focus on my master's thesis and moved to a technical advisory role, aimed at continuity for INVICTUS II.
 
-  <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/grain03.png" alt="Hybrid rocket fuel grain development, image 3" style="max-width: 75%; height: auto;">
-  </div>
-</details>
+<ul class="chips">
+  <li><b>HyProSim:</b> founded the Python hybrid-engine simulator, which won Best Poster at the 1st Space Education Summit</li>
+  <li><b>Mentoring:</b> supervised a bachelor's dissertation on topology optimisation of the avionics bay support</li>
+  <li><b>Teaching:</b> DfAM and material selection for team members</li>
+  <li><b>Knowledge transfer:</b> documented protocols and past engineering decisions</li>
+</ul>
 
-<details>
-  <summary><b>Collaborative Engineering</b>:</summary>
-  <p>
-    Worked closely with the propulsion team to ensure the chemical properties of the fuel were compatible with the mechanical design of the combustion chamber. One of the most significant engineering challenges was the Hot Fire test campaign. This required rigorous logistical planning, as we had to coordinate the transport of sensitive fuel components and testing equipment to a remote site 30 minutes away. Organizing the setup, safety protocols, and execution at the test site taught me the vital importance of clear communication and preparedness in high-stakes field testing.
-  </p>
-</details>
-
-<details>
-  <summary><b>Problem Solving & Field Engineering</b>:</summary>
-  <p>
-    Engineering in a competition environment often requires immediate, creative solutions to unforeseen problems. During the development phase and at Euroc, I actively identified and resolved critical bottlenecks.
-    A specialized tool required to open the elastic retaining ring securing the combustion chamber was missing during a critical assembly window. I designed and fabricated an improvised tool using two steel bars to successfully open the ring, allowing the team to proceed with the engine assembly and meet our launch deadline.
-  </p>
-</details>
-
-<div style="text-align: center;">
-  <video width="90%" controls>
-    <source src="/assets/images/advisor/hotfire-i.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
+<div class="figs figs--photos">
+  <figure><img src="/assets/images/advisor/advisor-hyprosim.png" alt="HyProSim" loading="lazy"><figcaption>HyProSim.</figcaption></figure>
+  <figure><img src="/assets/images/advisor/adv_bachelor.png" alt="Avionics bay topology optimisation" loading="lazy"><figcaption>Supervised bachelor's project.</figcaption></figure>
 </div>
 
-## 3. Take-aways
+## What I took from it
 
-- <b>Adaptability in High-Pressure Environments</b>: My experience at EuroC taught me that engineering success often depends on the ability to improvise. Fabricating a custom tool from steel bars to solve a critical assembly bottleneck demonstrated that resourcefulness is just as vital as theoretical knowledge when facing tight competition deadlines.
+Improvising safely under a deadline, designing chemistry and hardware together, and simulating before building.
 
-- <b>Cross-Disciplinary Synergy</b>: Working at the intersection of the Chemical and Propulsion departments showed me that systems integration is a two-way street. Ensuring fuel chemistry aligned perfectly with mechanical chamber design required constant communication to balance performance with structural safety.
+<p class="case__links"><a class="btn-line" href="/pages/project-hyprosim/">HyProSim</a> <a class="btn-line" href="/resume/">Back to resume</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
-- <b>Data-Driven Iteration</b>: Utilizing Python simulations to optimize grain geometry proved that predictive modeling is essential for reducing the number of costly physical prototypes. This allowed us to iterate faster and enter the testing phase with higher confidence in our fuel performance.
-
----
-
-<div style="text-align: left">
-  <img src="/assets/images/pst-advisor-thumb.png" style="height: 120px; width: auto;">
 </div>
-
-**Organization:** Porto Space Team | **Role:** Propulsion Department Leader | **Timeline:** October 2024 - October 2025
-
-## 1. Introduction
-
-### Context
-
-Following my time in the Chemical department, I stepped into a leadership role in the new Propulsion department, the fusion of the previeous Propulsion and Chemical Departments, to oversee the development of the hybrid propulsion motor for INVICTUS II, hybrid chemical propulsion rocket with a target 3 km apogee which contited at [Euroc25](https://euroc.pt/).
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/proplead-banner.png" style="max-width: 100%; height: auto;">
-</div>
-
-## 2. Technical Contributions & Research
-
-Leading the newly unified Propulsion department required a balance between organizational restructuring and technical innovation. My focus was on establishing a culture of data-driven decision-making, where every design iteration was validated through custom analytical models. By standardizing our documentation and recruitment processes, I aimed to bridge the gap between high-level project management and the granular fluid dynamics required for a successful hybrid launch.
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/lead_chp2.png" style="max-width: 90%; height: auto;">
-</div>
-
-<details style=" margin-bottom: 10px;">
-  <summary><b>Strategic Management & Team Building</b>:</summary>
-  <ul>
-      <li><strong>Multidisciplinary Team Management:</strong> Coordinated a diverse team of engineers to design and manufacture the hybrid propulsion system.</li>
-      <li><strong>Internal Workflow:</strong> Facilitated weekly department meetings and hands-on work sessions to solve immediate engineering challenges and maintain project momentum. Acted as the primary representative for the Propulsion department in weekly synchronization meetings with the Lead Engineer and other Department Leaders to ensure cross-system compatibility.</li>
-      <li><strong>Recruitment and Development:</strong> Led the comprehensive recruitment process for new department members, developing structured case studies and conducting interviews to assess technical aptitude and cultural fit. This ensured the continuity and expansion of critical engineering expertise.</li>     
-      <li><strong>Annual Budgeting:</strong> Created and managed the department's annual budget, aligning financial resources with the competition cycle (October to October). Conducted detailed market analysis to secure sponsorships and optimize spending for hybrid propulsion development.</li>    
-    </ul>
-</details>
-
-<details style=" margin-bottom: 10px;">
-  <summary><b>Documentation & Analytical Modeling</b>:</summary>
-  <ul>
-      <li><strong>Data-Driven Optimizatio:</strong> Developed custom analytical models in Python (utilizing Pandas, Matplotlib, and Coolprop) to evaluate data from Hot Fire and Cold Flow tests.</li>
-      <div style="text-align: center; margin-bottom: 5px;">
-        <img src="/assets/images/advisor/sim_over.png" style="max-width: 75%; height: auto;">
-      </div>
-      <li><strong>Knowledge Implementation:</strong> Translated complex concepts from fluid dynamics and combustion into actionable workshop materials for team members.</li>
-      <div style="text-align: center; margin-bottom: 5px;">
-        <img src="/assets/images/advisor/tank_vol.png" style="max-width: 75%; height: auto;">
-      </div>      
-      <li><strong>Engineering Standards:</strong> Authored comprehensive technical reports, literature reviews, and safety protocols to standardize manufacturing and testing procedures.</li>
-      <div style="text-align: center;">
-        <iframe src="/assets/pdfs/Propulsion_WorkFile_PST.pdf" width="75%" height="600px">
-        </iframe>
-      </div>      
-    </ul>
-</details>
-
-## 3. Take-aways
-
-- <b>Organizational Leadership & Change Management</b>: Successfully managed the fusion of two engineering departments, creating a unified workflow that integrated chemical propellant research with mechanical propulsion hardware.
-
-- <b>Merit-Based Team Growth</b>: Established a rigorous recruitment framework using technical case studies, ensuring the department was staffed by high-aptitude engineers capable of meeting Euroc's standards.
-
-- <b>Analytical Validation Framework</b>: Implemented a "simulation-first" approach by developing Python-based tools (utilizing Coolprop at this stage) to validate engine performance before committing to physical testing.
-
-- <b>Fiscal Responsibility in R&D</b>: Gained experience in managing annual budgets and sponsor relations, learning to optimize engineering goals within strict financial and market constraints.
-
-- <b>Technical Communication</b>: Developed the ability to translate advanced fluid dynamics and combustion theory into standardized engineering protocols and team-wide training workshops.
-
----
-
-<div style="text-align: left">
-  <img src="/assets/images/pst-advisor-thumb.png" style="height: 120px; width: auto;">
-</div>
-
-**Organization:** Porto Space Team | **Role:** Propulsion Department Leader | **Timeline:** October 2024 - October 2025
-
-## Introduction
-
-Following my tenure as the Propulsion Department Leader, I transitioned into an advisory role to focus on my Mater's dissertaion, ensuring the technical continuity and long-term success of the INVICTUS II project. My focus shifted from direct management to high-level technical oversight, institutional knowledge transfer, and the academic mentorship of junior researchers. By bridging the gap between historical project context and future innovation, I helped the team prepare for the Euroc25.
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/adv-banner.png" style="max-width: 100%; height: auto;">
-</div>
-
-With the progress made with simulation analysis of the static test, i founded Project HyProSim (Hybrid Propulsion Simulator), a Python-based engineering tool designed to model complex multi-physics hybrid engine performance and reduce reliance on costly physical testing. Which won the award of <b>Best Poster Presentation</b> at the 1º Space Education Summit conference in Porto.
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/advisor-hyprosim.png" style="max-width: 100%; height: auto;">
-</div>
-
-
-## 2. Technical Contributions & Research
-
-My focus shifted from direct management to high-level technical oversight, institutional knowledge transfer, and the academic mentorship of junior researchers.
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/adv_chp2.png" style="max-width: 90%; height: auto;">
-</div>
-
-<details>
-  <summary><b>Academic Mentorship</b>:</summary>
-  <p>
-    Supervised a Bachelor’s Dissertation Project focused on the Topological Optimization of the Avionic Bay Support.
-  </p>
-
-  <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/adv_bachelor.png" alt="Bachelor dissertation on topology optimization of the avionics bay support" style="max-width: 75%; height: auto;">
-  </div>
-</details>
-
-<details>
-  <summary><b>DfAM & Material Selection</b>:</summary>
-  <p>
-    Instructed team members on concepts of Design for Additive Manufacturing (DfAM) and rigorous material selection protocols to maximize part performance.
-  </p>
-</details>
-
-<details>
-  <summary><b>Advanced Simulation</b>:</summary>
-  <p>
-    Founded Project HyProSim (Hybrid Propulsion Simulator), developing predictive models for engine hot-fire tests that earned "Best Poster Presentation" at the 1st Space Education Summit.
-  </p>
-
-  <div style="text-align: center; margin-bottom: 5px;">
-    <img src="/assets/images/advisor/hypro.png" alt="HyProSim hybrid propulsion simulator" style="max-width: 75%; height: auto;">
-  </div>
-</details>
-
-<details>
-  <summary><b>Protocol Documentation</b>:</summary>
-  <p>
-    Documented best practice protocols and historical engineering decisions to standardize manufacturing and testing procedures.
-  </p>
-</details>
-
-<div style="text-align: center;">
-  <video width="90%" controls>
-    <source src="/assets/images/advisor/static_test.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</div>
-
-## 3. Take-aways
-
-- <b>Technical Leadership & Mentorship</b>: Developed the ability to translate complex fluid dynamics, combustion theory, and metallurgical principles into actionable training workshops for junior engineers.
-
-- <b>Knowledge Management</b>: Established a framework for facilitating knowledge transfer, ensuring that critical engineering insights from previous iterations were preserved for future team cycles.
-
-- <b>Analytical Validation</b>: Reinforced a "simulation-first" culture by utilizing Python-based tools (including Coolprop and Pandas) to validate engine performance prior to physical testing.
-
-- <b>Interdisciplinary Coordination</b>: Refined the ability to coordinate with multidisciplinary teams, balancing granular technical requirements with high-level project management goals.
-
-
-[< Back to Portfolio](/)
