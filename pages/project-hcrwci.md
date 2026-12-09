@@ -9,7 +9,7 @@ mathjax: false
 
 **Project:** Characterization of high-Cr white cast iron locally reinforced with Ti-Al-C, Ti-Ni-C and Ti-Ni-B<sub>4</sub>C | **Tools:** In-situ casting reinforcement, SEM/EDS/EBSD, hardness testing | **Authors:** Diogo Mota, Ilídio Costa, Bruno Cunha & Aida B. Moreira (FEUP and LAETA/INEGI) | **Status:** unpublished project report, manuscript format
 
-{% comment %}PDF link hidden until the manuscript header (Published / Peer Reviewed / DOI placeholder) is fixed: /assets/pdfs/papers/hcrwci-local-reinforcement-mota-costa-cunha-moreira.pdf{% endcomment %}
+<p><a class="btn-solid" href="/assets/pdfs/papers/hcrwci-local-reinforcement-mota-costa-cunha-moreira.pdf">Read the full report (PDF)</a></p>
 
 ## 1. Introduction
 
@@ -85,5 +85,7 @@ Samples were ground and polished down to 0.06 µm silica for **SEM**, **EDS** an
 - <b>Nickel improves bonding:</b> the Ni-containing systems formed a reaction zone with few pores, whereas Ti-Al-C had a brittle alumina layer and a lot of porosity at the interface.
 - <b>Microstructure follows chemistry:</b> Ni stabilised austenite, and with B<sub>4</sub>C the eutectic changed to a peritectic path forming (Cr,Fe)<sub>2</sub>B.
 - <b>Next steps:</b> tune the compacting pressure and heat treatments to remove unreinforced layers and make the reinforcement more homogeneous, then test wear and corrosion in service-like conditions.
+
+[Read the full report (PDF)](/assets/pdfs/papers/hcrwci-local-reinforcement-mota-costa-cunha-moreira.pdf)
 
 [< Back to Portfolio](/)
