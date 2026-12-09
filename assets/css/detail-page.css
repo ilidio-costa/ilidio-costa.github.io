@@ -1,0 +1,26 @@
+/* Shared layout for the experience and project detail pages in /pages/.
+   Loaded by _includes/head/custom.html when the page sets `detail_page: true`
+   (set for every file in pages/ through the defaults in _config.yml). */
+
+/* 1. Full-width content: break the theme's default narrow column. */
+.page__content {
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-right: 0 !important;
+  float: none !important;
+  margin-right: 0 !important;
+}
+
+/* 2. Widen the parent container to 95% of the screen. */
+.page__inner-wrap {
+  width: 95% !important;
+  max-width: 95% !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 3. Justified paragraphs for a clean, academic look. */
+p {
+  text-align: justify;
+  text-justify: inter-word;
+}

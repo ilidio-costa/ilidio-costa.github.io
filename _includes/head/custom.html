@@ -1,0 +1,17 @@
+<!-- start custom head snippets -->
+<script>
+  /* Apply the saved theme before first paint to avoid a flash. */
+  (function () {
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{% if page.detail_page %}
+<link rel="stylesheet" href="{{ '/assets/css/detail-page.css' | relative_url }}">
+{% endif %}
+{% if page.mathjax and content contains '\(' or page.mathjax and content contains '\[' %}
+<!-- MathJax: only loaded on pages whose rendered content contains math. -->
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+{% endif %}
+<script defer src="{{ '/assets/js/theme-toggle.js' | relative_url }}"></script>
+<!-- end custom head snippets -->

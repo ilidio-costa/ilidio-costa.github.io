@@ -1,0 +1,55 @@
+---
+layout: splash
+title: "Projects"
+permalink: /projects/
+author_profile: false
+toc: false
+
+projects:
+  - title: "Predictive Modeling of L-PBF Processing Maps"
+    meta: "Personal project"
+    excerpt: "Low computational cost simulation of processing maps for laser powder bed fusion."
+    url: "/pages/project-PMoLPBFPM/"
+    image: /assets/images/Logo_LPBF.png
+    tags: ["L-PBF", "Python", "Simulation"]
+  - title: "INVICTUS II"
+    meta: "Porto Space Team"
+    excerpt: "Hybrid chemical sounding rocket, externally pressurised via a pressure vessel."
+    url: "/pages/project-invictusii/"
+    image: /assets/images/invictusii_thumb.webp
+    tags: ["Propulsion", "Hybrid rocket"]
+  - title: "HyProSim"
+    meta: "Porto Space Team"
+    excerpt: "Hybrid rocket engine propulsion simulation, an engineering design tool."
+    url: "/pages/project-hyprosim/"
+    image: /assets/images/hyprosim.webp
+    tags: ["Propulsion", "Python", "Simulation"]
+  - title: "Topology Optimization of a Milling Cutter Head for AM"
+    meta: "FEUP research project with Palbit"
+    excerpt: "Redesigning a milling cutter head for additive manufacturing using topology optimisation."
+    url: "/pages/project-palbit/"
+    image: /assets/images/feup-thumb.png
+    tags: ["TopOpt", "L-PBF", "FEA"]
+  - title: "Prima Sharp 150"
+    meta: "Academic project"
+    excerpt: "Setting up a laser powder bed fusion system."
+    url: "/pages/project-prima/"
+    image: /assets/images/prima/printsharp150.png
+    tags: ["L-PBF", "Machine setup"]
+  - title: "INVICTUS I"
+    meta: "Porto Space Team"
+    excerpt: "Hybrid chemical sounding rocket, self-pressurised."
+    url: "/pages/project-invictus/"
+    image: /assets/images/invictus_thumb.webp
+    tags: ["Propulsion", "Hybrid rocket"]
+---
+
+<header class="pagehead">
+  <p class="label">03 &nbsp;/&nbsp; Projects</p>
+  <h1>Projects</h1>
+  <p class="pagehead__sub">Case studies from research, student rocketry and personal work. Professional roles are on the <a href="/resume/">resume</a>.</p>
+</header>
+
+<section class="block">
+  {% include card-grid.html items=page.projects %}
+</section>
