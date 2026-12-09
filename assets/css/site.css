@@ -240,3 +240,13 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .page__content a.pill--pdf:hover { color: var(--accent-ink); opacity: .85; }
 .pagehead .btn-line { margin-right: .5rem; }
 @media (max-width: 760px) { .row--current { margin-left: 0; padding-left: .8rem; } }
+
+/* ---------- Mobile spacing: tighter vertical rhythm ---------- */
+@media (max-width: 760px) {
+  .block { padding-top: 2.4rem; padding-bottom: 0; }
+  .caps { margin-bottom: 0; }
+  .split { margin-top: 2.4rem; }
+  .split__text { padding: 2rem 1.25rem; }
+  .cta { padding-top: 3.5rem !important; padding-bottom: 3.5rem; }
+  .pagehead { padding-top: 2.5rem; }
+}
