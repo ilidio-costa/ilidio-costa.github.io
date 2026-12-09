@@ -300,3 +300,18 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 @media (max-width: 760px) { .steps { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); } }
 .steps li { padding: 1rem .9rem 1.2rem; }
 .steps h3 { font-size: .98rem; }
+
+/* ---------- Organisation logos on experience rows ---------- */
+.rows--logos .row { grid-template-columns: 10rem 1fr 11rem; align-items: start; }
+.row__logo { display: flex; justify-content: flex-end; align-items: center; min-height: 2.6rem; }
+.row__logo img { width: 100%; max-width: 11rem; height: auto; max-height: 3.2rem; object-fit: contain; background: #fff; padding: .45rem .6rem; border-radius: 3px; }
+.logo-ph { display: block; width: 100%; max-width: 11rem; text-align: center; font: .62rem/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); border: 1px dashed var(--line); padding: .7rem .6rem; border-radius: 3px; }
+@media (max-width: 760px) {
+  .rows--logos .row { grid-template-columns: 1fr; }
+  .row__logo { justify-content: flex-start; order: -1; margin-bottom: .4rem; }
+  .row__logo img, .logo-ph { max-width: 9.5rem; }
+}
+.case__photo--sm { margin-top: .8rem; }
+.case figcaption { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
+.hero .label--role { color: #fff; font-size: .82rem; }
+.hero .label--role::before { content: ""; display: inline-block; width: .55rem; height: .55rem; background: var(--accent); border-radius: 50%; margin-right: .7rem; }

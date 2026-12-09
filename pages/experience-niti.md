@@ -25,6 +25,15 @@ mathjax: false
 
 <p class="case__note">A collaboration between FEUP and <a href="https://www.catec.aero/">CATEC</a>, Spain's aerospace technology centre. Supervised by <a href="https://orcid.org/0000-0002-5295-5648">Prof. Elsa W. Sequeiros</a> and co-supervised by <a href="https://orcid.org/0000-0002-9327-9092">Prof. Jorge Lino</a>. The detailed results are protected and cannot be fully shared.</p>
 
+## Presented at the EPMA Summer School
+
+The thesis was later presented as "Case Study 1 | NiTi by PBF-LB" at the EPMA Summer School, with co-authors Jorge Lino, Mario Escudero Rodríguez, Álvaro Castro, Álvaro Montes and Elsa W. Sequeiros.
+
+<figure>
+  <img class="case__photo case__photo--sm" src="/assets/images/niti/summer-school.webp" alt="Title slide of the thesis presentation at the EPMA Summer School: Case Study 1, NiTi by PBF-LB" loading="lazy">
+  <figcaption>Opening slide at the EPMA Summer School.</figcaption>
+</figure>
+
 ## Why NiTi, and why it is hard
 
 NiTi can recover its shape and flex like a spring (superelasticity). That makes it valuable for aerospace actuators and morphing structures, and for stents and patient-specific implants. L-PBF can print its complex shapes, but the process brings three problems:

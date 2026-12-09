@@ -13,7 +13,7 @@ page_class: home
   </video>
   <div class="hero__shade"></div>
   <div class="hero__inner">
-    <p class="label">Additive Manufacturing Engineer &nbsp;/&nbsp; Metallurgy &nbsp;/&nbsp; Materials</p>
+    <p class="label label--role">MAIT Additive Manufacturing Intern &nbsp;at&nbsp; The Exploration Company</p>
     <h1>Ilídio Costa</h1>
     <p class="hero__lead">I develop metal additive manufacturing processes, from L-PBF parameter optimisation to powder and part characterisation, linking process, microstructure and performance.</p>
     <p class="hero__actions">
