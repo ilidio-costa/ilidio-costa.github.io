@@ -1,28 +1,34 @@
 # Shared by Home and Resume. Newest first.
-# Optional: url (detail page), current: true (highlighted on Home)
-- role: "Additive Manufacturing Intern"
+# Optional: url (detail page), current: true (highlighted), logo (image in assets/images/logos/)
+# or logo_dark + logo_light (transparent logos for dark / light theme), or logo_text (text placeholder)
+- role: "MAIT Additive Manufacturing Intern"
   org: "The Exploration Company"
-  dept: "MAIT"
   dates: "Present"
-  summary: "Additive manufacturing internship in the MAIT department at a space company."
+  summary: "Additive manufacturing internship at a space company."
   current: true
+  logo_dark: /assets/images/logos/exploration-company-white.webp
+  logo_light: /assets/images/logos/exploration-company-black.webp
 - role: "Research AM Engineer"
   org: "FEUP & CATEC"
   dates: "Feb 2025 – Oct 2025"
   summary: "Master's thesis: Parameter Optimisation for Laser Powder Bed Fusion of NiTi."
   url: "/pages/experience-niti/"
+  logo: /assets/images/logos/feup-catec.webp
 - role: "Engineering Journey & Leadership Progression"
   org: "Porto Space Team"
   dates: "Oct 2023 – Present"
   summary: "Aerospace engineering, from chemical research to hybrid propulsion leadership."
   url: "/pages/experience-pst-advisor/"
+  logo: /assets/images/logos/porto-space-team.webp
 - role: "Student Researcher"
   org: "MatΣR"
   dates: "Aug 2023 – Aug 2024"
   summary: "Battery and energy storage research."
   url: "/pages/experience-mater/"
+  logo: /assets/images/logos/mater.webp
 - role: "Material Engineer Intern"
   org: "Addcreative"
   dates: "Feb 2023 – Oct 2023"
   summary: "Powder characterisation for large-scale PBF-LB."
   url: "/pages/experience-addcreative/"
+  logo: /assets/images/logos/addcreative.webp

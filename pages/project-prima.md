@@ -1,64 +1,54 @@
 ---
 layout: splash
-title: "Topological Optimization of Milling Head"
+title: "Commissioning the Prima Sharp 150 L-PBF Machine"
 permalink: /pages/project-prima/
-toc: true
-toc_label: "Role Overview"
-mathjax: true
+toc: false
+mathjax: false
 ---
 
-**Project:** Prima Sharp 150 System Integration | **Tools:** L-PBF, Materialise Magics | **Authors:** Ilídio Costa, Prof. José Costa
+<div class="case" markdown="1">
 
-## 1. Introduction
+<p class="label">Project &nbsp;/&nbsp; FEUP &nbsp;/&nbsp; Additive manufacturing lab</p>
 
-This project involved the end-to-end set up of a Laser Powder Bed Fusion (L-PBF) Prima Sharp 150 system within a research environment. The primary objective was to transition the equipment from installation to a high-precision production state, ensuring that all mechanical and software parameters were optimized for the fabrication of metal alloys.
+# Commissioning the Prima Sharp 150
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/prima/printsharp150.png" style="max-width: 50%; height: auto;">
+<p class="case__lead">Setting up a laser powder bed fusion machine in a research environment, from first power-on to printing complex geometries.</p>
+
+<div class="stats">
+  <div><strong>L-PBF</strong><span>Prima Sharp 150</span></div>
+  <div><strong>100&ndash;500 &micro;m</strong><span>first layers protocol</span></div>
+  <div><strong>End to end</strong><span>set-up and first prints</span></div>
 </div>
 
-## 2. Technical Experience
+<img class="case__photo" src="/assets/images/prima/printsharp150.png" alt="Prima Sharp 150 L-PBF machine" loading="lazy">
+<p class="case__note">Done with Prof. José Costa.</p>
 
-### Hardware Commissioning and System Calibration
+## The challenge
 
-My primary responsibility was the physical integration of the machine's internal components. This included the precise leveling of the build substrate and the calibration of the recoater mechanism to ensure uniform powder distribution. I monitored oxygen levels and inert gas flow to ensure material integrity during the fusion process. Additianlly I prepared the file in Materialise Magics
+<ul class="chips">
+  <li><b>Adhesion:</b> the first layers decide whether a build survives</li>
+  <li><b>Atmosphere:</b> oxygen and inert gas must be monitored</li>
+  <li><b>Complexity:</b> moving from simple blocks to real geometries</li>
+</ul>
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/prima/oh_prima.webp" style="max-width: 95%; height: auto;">
+## Approach
+
+<ol class="steps">
+  <li><span class="label">01</span><h3>Hardware</h3><p>Substrate levelling and recoater calibration.</p></li>
+  <li><span class="label">02</span><h3>Atmosphere</h3><p>Oxygen and inert gas monitoring.</p></li>
+  <li><span class="label">03</span><h3>Preparation</h3><p>Build preparation in Magics.</p></li>
+  <li><span class="label">04</span><h3>First layers</h3><p>An adhesion protocol for the first 100&ndash;500 &micro;m.</p></li>
+  <li><span class="label">05</span><h3>Scale up</h3><p>Progressively more complex geometries.</p></li>
+</ol>
+
+<div class="figs figs--photos">
+  <figure><img src="/assets/images/prima/oh_prima.webp" alt="Prima machine" loading="lazy"><figcaption>The machine in the lab.</figcaption></figure>
+  <figure><img src="/assets/images/prima/examples.webp" alt="Printed examples" loading="lazy"><figcaption>Printed examples.</figcaption></figure>
 </div>
 
-### Process Validation and First-Layer Analysis
+<video class="case__photo" controls muted playsinline preload="none"><source src="/assets/images/prima/printing.mp4" type="video/mp4"></video>
+<p class="case__note">A build in progress.</p>
 
-A critical phase of the project focused on Initial Layer Adhesion. I established a rigorous verification protocol to inspect the first 100–500 microns of the build. By analyzing melt pool stability and track uniformity at the interface between the substrate and the part, I was able to mitigate the risks of delamination and thermal warping early in the process cycle.
+<p class="case__links"><a class="btn-line" href="/projects/">All projects</a></p>
 
-<div style="text-align: center;">
-  <video width="90%" controls style="text-align: center; margin-bottom: 20px;">
-    <source src="/assets/images/prima/printing.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
 </div>
-
-### Scaling to Complex Geometries
-
-Upon achieving process stability with standard calibration specimens, full components were fabricated with increasing complexities.
-
-<div style="text-align: center;">
-  <video width="40%" controls style="text-align: center; margin-bottom: 20px;">
-    <source src="/assets/images/prima/lifting.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</div>
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/prima/examples.webp" style="max-width: 75%; height: auto;">
-</div>
-
-## 3. Takeaways
-
-- <b>Systematic Troubleshooting:</b> Developed a high-level proficiency in identifying and resolving hardware-software discrepancies that affect part density and surface finish.
-
-- <b>Precision Methodology:</b> Cultivated a disciplined approach to machine setup, recognizing that the reliability of a 20-hour build is contingent upon the accuracy of the first 20 minutes of preparation.
-
-- <b>Operational Autonomy:</b> Gained the technical expertise required to manage the full lifecycle of a metal additive manufacturing build, from STL repair and support generation to post-process recovery.
-
-[< Back to Portfolio](/)

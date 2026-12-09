@@ -1,54 +1,45 @@
 ---
 layout: splash
-title: "Predictive Modeling of L-PBF Processing Maps"
+title: "lpbf_map: Processing Maps for Laser Powder Bed Fusion"
 permalink: /pages/project-PMoLPBFPM/
-toc: true
-toc_label: "Project Overview"
-mathjax: true
+toc: false
+mathjax: false
 ---
 
-**Project:** lpbf_map, Predictive Modeling of L-PBF Processing Maps | **Tools:** Python, NumPy, Matplotlib, pytest, PyPI | **Authors:** Ilídio Costa
+<div class="case" markdown="1">
 
-## 1. Introduction
+<p class="label">Open-source project &nbsp;/&nbsp; Python &nbsp;/&nbsp; PyPI</p>
 
-Finding good processing parameters for Laser Powder Bed Fusion (L-PBF) usually takes long and costly experimental campaigns. This personal project, now published as the open-source Python library [lpbf_map](https://github.com/ilidio-costa/lpbf_map) ([PyPI](https://pypi.org/project/lpbf-map/)), predicts melt pool geometry from analytical thermal models and uses established defect criteria to map which combinations of laser power, scan speed and beam size give dense parts and which lead to balling, lack of fusion or keyhole porosity.
+# lpbf_map
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/Logo_LPBF.png" alt="lpbf_map logo" style="max-width: 25%; height: auto;">
+<p class="case__lead">A Python library that predicts melt pool geometry and maps which laser power, scan speed and beam size print dense parts, in seconds on a laptop.</p>
+
+<div class="stats">
+  <div><strong>3</strong><span>defect types mapped</span></div>
+  <div><strong>4</strong><span>built-in alloys</span></div>
+  <div><strong>7</strong><span>example notebooks</span></div>
+  <div><strong>pip</strong><span>install lpbf-map</span></div>
 </div>
 
-The aim is a low computational cost tool: a full processing map is evaluated in seconds on a laptop, so it can narrow down the parameter window before the first print instead of replacing experiments.
+<img class="case__photo case__photo--sm" src="/assets/images/lpbf/ti64_printability_map.webp" alt="Printability map for Ti-6Al-4V" loading="lazy">
 
-## 2. Physics
+## Why
 
-### Melt pool models
+<ul class="chips">
+  <li><b>Cost:</b> parameter development normally needs long experimental campaigns</li>
+  <li><b>Speed:</b> analytical models give a starting window before the first print</li>
+  <li><b>Defects:</b> balling, lack of fusion and keyholing set the limits of the process window</li>
+</ul>
 
-- <b>Conduction mode (Eagar-Tsai):</b> A travelling Gaussian heat source on a semi-infinite substrate predicts the melt pool width $$W$$ and length $$L$$.
-- <b>Keyhole mode (Gladush-Smurov):</b> Treats the laser as a cylindrical heat source to predict the depth $$D$$ at high intensities.
-- <b>Dimensionless scaling (Rubenchik):</b> Normalizes the problem so that melt pool dimensions follow from universal functions of the normalized enthalpy $$B$$.
+## How it works
 
-### Defect criteria
-
-| Defect | Model | Defect condition |
-| :--- | :--- | :--- |
-| Balling | Plateau-Rayleigh | $$L/W \ge 2.3$$ |
-| Balling | Yadroitsev stability | $$\pi W / L \le \sqrt{2/3}$$ |
-| Lack of fusion | Geometric overlap | $$(h/W)^2 + t/D \ge 1$$ |
-| Lack of fusion | Depth-to-layer ratio | $$D \le t \cdot \text{threshold}$$ |
-| Keyholing | Geometric ratio | $$W/D < \text{threshold}$$ |
-| Keyholing | King normalized enthalpy | $$\dfrac{A P}{\pi \rho C_p T_m \sqrt{\alpha v a^3}} > \dfrac{\pi T_b}{T_m}$$ |
-| Keyholing | Gan universal | $$\dfrac{A P}{(T_m - T_{amb}) \pi \rho C_p \sqrt{\alpha v a^3}} > 6$$ |
-
-Here $$P$$ is laser power, $$v$$ scan speed, $$a$$ beam radius, $$h$$ hatch spacing, $$t$$ layer thickness, $$A$$ absorptivity, and $$\rho$$, $$C_p$$, $$\alpha$$, $$T_m$$, $$T_b$$ the material's density, specific heat, thermal diffusivity, melting and boiling temperatures.
-
-## 3. Software Design
-
-The library uses composition over inheritance: independent objects are passed into a central physics engine, and each defect criterion is a self-contained plugin.
-
-- <b>Material:</b> Thermophysical properties, loaded from a packaged JSON database (Al6061, MoNbTaW, NiTi, Ti-6Al-4V) or from a custom dictionary.
-- <b>ProcessParameters:</b> Machine settings, accepting single values or NumPy grids so a whole map is evaluated in one vectorized call.
-- <b>MeltPool:</b> Runs the thermal solvers and exposes length, width and depth in SI units, plus thermal cross-section plots.
-- <b>PrintabilitySpace and DefectSuite:</b> Apply the chosen defect criteria in priority order to classify every point of the grid as safe or defective, and plot 2D maps and 3D safe-zone evolution.
+<ol class="steps">
+  <li><span class="label">01</span><h3>Material</h3><p>Properties from a JSON database (Al6061, MoNbTaW, NiTi, Ti-6Al-4V) or custom.</p></li>
+  <li><span class="label">02</span><h3>Melt pool</h3><p>Eagar-Tsai conduction, Gladush-Smurov keyhole and Rubenchik scaling models.</p></li>
+  <li><span class="label">03</span><h3>Defect criteria</h3><p>Plateau-Rayleigh, geometric overlap, King and Gan keyhole criteria as plugins.</p></li>
+  <li><span class="label">04</span><h3>Vectorised grid</h3><p>Whole maps in one NumPy call.</p></li>
+  <li><span class="label">05</span><h3>Plot</h3><p>2D maps and 3D safe-zone evolution.</p></li>
+</ol>
 
 ```python
 from lpbf_map import Material, ProcessParameters, MeltPool
@@ -59,11 +50,9 @@ pool = MeltPool(material=material, parameters=params)
 print(f"Width: {pool.width * 1e6:.1f} µm | Depth: {pool.depth * 1e6:.1f} µm")
 ```
 
-The project ships with a pytest suite, seven example Jupyter notebooks, and is installable with `pip install lpbf-map`.
+## Results for Ti-6Al-4V
 
-## 4. Results
-
-Every figure below is generated by the library itself from the example notebooks, here for Ti-6Al-4V. Click a figure to open it full size.
+Generated by the library from its example notebooks. Click a figure to enlarge.
 
 <div class="figs">
   <figure>
@@ -92,12 +81,6 @@ Every figure below is generated by the library itself from the example notebooks
   </figure>
 </div>
 
-## 5. Key Takeaways
+<p class="case__links"><a class="btn-line" href="https://github.com/ilidio-costa/lpbf_map">GitHub</a> <a class="btn-line" href="https://pypi.org/project/lpbf-map/">PyPI</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
-- <b>From physics to a usable tool:</b> Turned literature models of melt pool behaviour into a tested, documented and published Python package.
-- <b>Extensible design:</b> The plugin structure lets new defect criteria or materials be added without touching the physics core.
-- <b>Cheaper parameter development:</b> Analytical maps give a starting window for L-PBF parameter studies before any powder is spent.
-
-[See the code on GitHub](https://github.com/ilidio-costa/lpbf_map)
-
-[< Back to Portfolio](/)
+</div>

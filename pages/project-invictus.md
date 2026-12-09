@@ -1,67 +1,51 @@
 ---
 layout: splash
-title: "INVICTUS"
+title: "INVICTUS: Hybrid Sounding Rocket"
 permalink: /pages/project-invictus/
-toc: true
-toc_label: "Project Overview"
-mathjax: true
+toc: false
+mathjax: false
 ---
 
-<!-- DRAFT: sentences marked "CONFIRM" below are guesses that need checking before publishing. -->
+<div class="case" markdown="1">
 
-**Project:** INVICTUS | **Skills:** Problem Solving, Propellant Development, Hybrid Propulsion, Python, Field Testing | **Authors:** Porto Space Team | **Timeline:** October 2023 - October 2024
+<p class="label">Project &nbsp;/&nbsp; Porto Space Team &nbsp;/&nbsp; Oct 2023 &ndash; Oct 2024</p>
 
-## 1. Introduction
+# INVICTUS
 
-INVICTUS is the first project of [Porto Space Team's](https://www.portospaceteam.pt/en) sounding rocket development programme, aimed at participating in the European Rocketry Challenge ([EuRoC24](https://euroc.pt/)). The goal was to design, build, and launch a high-performance hybrid-propulsion rocket for the 3 km apogee category of the competition. The propulsion system is a hybrid chemical rocket engine with a self-pressurized nitrous oxide (N<sub>2</sub>O) oxidizer tank and a paraffin-based solid fuel grain.
+<p class="case__lead">Porto Space Team's first hybrid-propulsion rocket, built for the 3 km category of EuRoC 2024.</p>
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/invictus_thumb.webp" alt="Project INVICTUS mission patch" style="max-width: 25%; height: auto;">
+<div class="stats">
+  <div><strong>3 km</strong><span>target apogee</span></div>
+  <div><strong>Hybrid</strong><span>N<sub>2</sub>O and paraffin</span></div>
+  <div><strong>EuRoC24</strong><span>Constância, Portugal</span></div>
+  <div><strong>1st</strong><span>Portuguese student hybrid at EuRoC</span></div>
 </div>
 
-In 2024, Porto Space Team became the first Portuguese student-led team to produce and validate a hybrid rocket engine, and the first to compete at EuRoC with a Portuguese hybrid chemical engine.
+<img class="case__photo" src="/assets/images/advisor/Euroc24.webp" alt="Porto Space Team with the INVICTUS rocket at EuRoC 2024" loading="lazy">
 
-## 2. The Vehicle
+## How it works
 
-- <b>Hybrid propulsion:</b> A liquid oxidizer (N<sub>2</sub>O) is fed onto a solid fuel grain inside the combustion chamber. Hybrids combine much of the controllability of liquid engines with the simplicity and safety of solid motors, since the fuel and oxidizer are stored separately and in different phases.
-- <b>Self-pressurized oxidizer tank:</b> The tank relies on the vapor pressure of nitrous oxide to feed the injector, which avoids a separate pressurant system at the cost of a tank pressure that drops as the oxidizer is consumed.
-- <b>Fuel grain, ignition and liner:</b> Developed by the Chemical Department, which was responsible for the fuel grain formulation, the ignition method and the ablative liner that protects the combustion chamber walls.
+<ul class="chips">
+  <li><b>Hybrid engine:</b> liquid oxidiser fed onto a solid fuel grain, giving some of the control of liquids with the simplicity of solids</li>
+  <li><b>Self-pressurised tank:</b> nitrous oxide vapour pressure feeds the injector, with no pressurant system</li>
+  <li><b>Chemical Department:</b> fuel grain formulation, ignition and ablative liner</li>
+</ul>
 
-<!-- CONFIRM: add vehicle numbers if you want them public (length, diameter, lift-off mass, total impulse, burn time). -->
+## My part
 
-## 3. My Role: Chemical Department
+<ol class="steps">
+  <li><span class="label">01</span><h3>Fuel grain</h3><p>Paraffin additive research and Python geometry simulation.</p></li>
+  <li><span class="label">02</span><h3>Manufacturing</h3><p>Production process for ABS-reinforced grains.</p></li>
+  <li><span class="label">03</span><h3>Hot fire</h3><p>Logistics, safety and execution of static tests.</p></li>
+  <li><span class="label">04</span><h3>Field fix</h3><p>An improvised steel tool to open the chamber ring at EuRoC.</p></li>
+</ol>
 
-I joined the project as a member of the Chemical Department ([see full role](/pages/experience-pst-advisor/)), working on turning propellant research into flight-ready fuel components.
+<img class="case__photo" src="/assets/images/advisor/grain01.png" alt="Paraffin-based fuel grain developed for INVICTUS" loading="lazy">
 
-- <b>Fuel grain development:</b> Researched additives for paraffin-based fuel grains, optimized the grain geometry with Python simulations to predict performance, and developed the production process for ABS-reinforced fuel grains.
-- <b>Hot fire test campaign:</b> Worked with the Propulsion Department to make the fuel chemistry compatible with the combustion chamber design, and helped plan the transport, setup, safety protocols and execution of the static fire tests at a remote site.
-- <b>Field engineering at EuRoC:</b> When the tool needed to open the retaining ring of the combustion chamber was missing during a critical assembly window, I designed and made an improvised tool from two steel bars so the team could assemble the engine and meet the launch deadline.
+## Legacy
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/grain01.png" alt="Paraffin-based hybrid rocket fuel grain developed for INVICTUS" style="max-width: 75%; height: auto;">
+The static-fire data led to <a href="/pages/project-hyprosim/">HyProSim</a>, and the design continued in <a href="/pages/project-invictusii/">INVICTUS II</a>.
+
+<p class="case__links"><a class="btn-line" href="https://www.portospaceteam.pt/en/projects/invictus">Team website</a> <a class="btn-line" href="/pages/experience-pst-advisor/">My role</a> <a class="btn-line" href="/projects/">All projects</a></p>
+
 </div>
-
-## 4. EuRoC24
-
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/advisor/Euroc24.webp" alt="Porto Space Team holding the INVICTUS rocket and the Portuguese flag on stage at EuRoC 2024" style="max-width: 90%; height: auto;">
-</div>
-
-Porto Space Team competed at EuRoC24 in Constância, Portugal, with INVICTUS. <!-- CONFIRM: location, and the flight outcome (launched? apogee reached? recovery?) and any award or ranking. -->
-
-## 5. Legacy
-
-INVICTUS laid the groundwork for the team's later work:
-
-- The analysis of its static fire data led to [HyProSim](/pages/project-hyprosim/), a Python simulator for hybrid rocket engines.
-- Its successor, [INVICTUS II](/pages/project-invictusii/), kept the hybrid architecture and moved to an externally pressurized oxidizer tank.
-
-## 6. Key Takeaways
-
-- <b>Resourcefulness under pressure:</b> Competition deadlines reward the ability to improvise safely when something goes wrong in the field.
-- <b>Systems integration:</b> Fuel chemistry and chamber mechanics have to be designed together, which takes constant communication between departments.
-- <b>Simulation before hardware:</b> Python models of grain geometry cut down the number of physical prototypes needed before testing.
-
-[Official website](https://www.portospaceteam.pt/en/projects/invictus)
-
-[< Back to Portfolio](/)
