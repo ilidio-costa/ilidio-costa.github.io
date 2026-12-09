@@ -265,3 +265,13 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .tile__sub { color: var(--muted); font-size: .9rem; }
 .tile::after { content: "\2192"; position: absolute; right: 1.2rem; top: 1.2rem; color: var(--accent); transition: transform .2s; }
 .tile:hover::after { transform: translateX(4px); }
+
+/* ---------- Figure galleries on case-study pages ---------- */
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
+.figs figure { margin: 0; background: var(--panel); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.figs figure.figs__wide { grid-column: 1 / -1; }
+.figs a { display: block; background: #fff; }
+.figs img { display: block; width: 100%; height: auto; }
+.figs figcaption { padding: .8rem 1rem 1rem; font-size: .88rem; color: var(--muted); text-align: left; }
+.figs figcaption b { color: var(--ink); }
+.figs--photos img { aspect-ratio: 4 / 3; object-fit: cover; }
