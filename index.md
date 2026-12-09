@@ -33,7 +33,7 @@ featured:
     <h1>Ilídio Costa</h1>
     <p class="hero__lead">I develop metal additive manufacturing processes, from L-PBF parameter optimisation to powder and part characterisation, linking process, microstructure and performance.</p>
     <p class="hero__actions">
-      <a class="btn-solid" href="/projects/">View projects</a>
+      <a class="btn-solid" href="/publications/">Publications</a>
       <a class="btn-line" href="/resume/">Resume</a>
     </p>
   </div>
@@ -46,7 +46,31 @@ featured:
 </nav>
 
 <section class="block">
-  <p class="label label--idx">01 &nbsp;Focus areas</p>
+  <div class="block__head">
+    <p class="label label--idx">01 &nbsp;Experience</p>
+    <a class="arrowlink" href="/resume/">Full resume</a>
+  </div>
+  {% include exp-list.html %}
+</section>
+
+<section class="block">
+  <div class="block__head">
+    <p class="label label--idx">02 &nbsp;Publications</p>
+    <a class="arrowlink" href="/publications/">All publications</a>
+  </div>
+  {% include pub-list.html limit=3 %}
+</section>
+
+<section class="block">
+  <div class="block__head">
+    <p class="label label--idx">03 &nbsp;Selected research</p>
+    <a class="arrowlink" href="/projects/">All projects</a>
+  </div>
+  {% include card-grid.html items=page.featured %}
+</section>
+
+<section class="block">
+  <p class="label label--idx">04 &nbsp;Research interests</p>
   <div class="caps">
     <div class="cap">
       <span class="cap__n">A</span>
@@ -66,18 +90,10 @@ featured:
   </div>
 </section>
 
-<section class="block">
-  <div class="block__head">
-    <p class="label label--idx">02 &nbsp;Selected work</p>
-    <a class="arrowlink" href="/projects/">All projects</a>
-  </div>
-  {% include card-grid.html items=page.featured %}
-</section>
-
 <section class="split">
   <img class="split__media" src="/assets/video/printed-parts.webp" alt="Metal test parts printed by laser powder bed fusion: stepped blocks and lattice structures" loading="lazy">
   <div class="split__text">
-    <p class="label label--idx">03 &nbsp;In the lab</p>
+    <p class="label label--idx">05 &nbsp;In the lab</p>
     <h2>From powder to part</h2>
     <p>Setting up and running an L-PBF machine, printing test geometries and characterising the results.</p>
     <a class="arrowlink" href="/pages/project-prima/">Prima Sharp 150 case study</a>

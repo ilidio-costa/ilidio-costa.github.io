@@ -45,7 +45,7 @@ projects:
 ---
 
 <header class="pagehead">
-  <p class="label">03 &nbsp;/&nbsp; Projects</p>
+  <p class="label">04 &nbsp;/&nbsp; Projects</p>
   <h1>Projects</h1>
   <p class="pagehead__sub">Case studies from research, student rocketry and personal work. Professional roles are on the <a href="/resume/">resume</a>.</p>
 </header>

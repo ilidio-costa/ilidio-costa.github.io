@@ -7,7 +7,7 @@ toc: false
 ---
 
 <header class="pagehead">
-  <p class="label">04 &nbsp;/&nbsp; Contact</p>
+  <p class="label">05 &nbsp;/&nbsp; Contact</p>
   <h1>Contact</h1>
   <p class="pagehead__sub">Ready to build? The quickest way to reach me is by email or LinkedIn.</p>
 </header>
