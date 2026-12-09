@@ -1,0 +1,13 @@
+{% comment %} Experience rows from site.data.experience. Usage: {% include exp-list.html %} {% endcomment %}
+<ol class="rows">
+{% for job in site.data.experience %}
+  <li class="row{% if job.current %} row--current{% endif %}">
+    <span class="row__when label">{{ job.dates }}</span>
+    <div class="row__main">
+      <h3>{% if job.url %}<a href="{{ job.url }}">{{ job.role }}</a>{% else %}{{ job.role }}{% endif %}</h3>
+      <p class="row__org">{{ job.org }}{% if job.dept %} &middot; {{ job.dept }}{% endif %}</p>
+      <p>{{ job.summary }}</p>
+    </div>
+  </li>
+{% endfor %}
+</ol>

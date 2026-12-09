@@ -1,5 +1,7 @@
 # Top navigation bar (Minimal Mistakes masthead)
 main:
+  - title: "Publications"
+    url: /publications/
   - title: "Resume"
     url: /resume/
   - title: "Projects"

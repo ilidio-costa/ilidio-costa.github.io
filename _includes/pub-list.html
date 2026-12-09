@@ -1,0 +1,23 @@
+{% comment %}
+  Publication rows. Usage: {% include pub-list.html limit=3 %}   (limit optional)
+  Reads site.data.publications. Shows a PDF link when an entry has `pdf`.
+{% endcomment %}
+<ol class="rows">
+{% assign pubs = site.data.publications %}
+{% if include.limit %}{% assign pubs = pubs | slice: 0, include.limit %}{% endif %}
+{% for p in pubs %}
+  {% assign authors = p.authors | replace: "Ilídio Brito Costa", "<strong>Ilídio Brito Costa</strong>" | replace: "Ilídio B. Costa", "<strong>Ilídio B. Costa</strong>" | replace: "Ilídio Costa", "<strong>Ilídio Costa</strong>" %}
+  <li class="row">
+    <span class="row__when label">{{ p.date }}</span>
+    <div class="row__main">
+      <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+      <p class="row__org">{{ p.venue }} &middot; {{ p.type }}</p>
+      <p class="row__authors">{{ authors }}</p>
+      <p class="row__links">
+        <a class="pill" href="{{ p.url }}">DOI</a>
+        {% if p.pdf %}<a class="pill pill--pdf" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+      </p>
+    </div>
+  </li>
+{% endfor %}
+</ol>

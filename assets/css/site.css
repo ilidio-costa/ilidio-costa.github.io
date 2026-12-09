@@ -228,3 +228,15 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .page__content .cta p { text-align: center; }
 .page__content .pagehead p, .page__content .block p { text-align: left; }
 .page__content .block .cap p { text-align: left; }
+
+/* ---------- Experience / publication extras ---------- */
+.row--current { background: linear-gradient(to right, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%); border-left: 2px solid var(--accent); padding-left: 1.1rem; margin-left: -1.1rem; }
+.row--current .row__when::after { content: " \25CF"; color: var(--accent); }
+.row__authors strong { color: var(--ink); font-weight: 600; }
+.row__links { margin: .4rem 0 0 !important; display: flex; gap: .5rem; }
+.page__content a.pill { font: .68rem var(--mono); letter-spacing: .14em; text-transform: uppercase; padding: .25rem .65rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); }
+.page__content a.pill:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.page__content a.pill--pdf { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.page__content a.pill--pdf:hover { color: var(--accent-ink); opacity: .85; }
+.pagehead .btn-line { margin-right: .5rem; }
+@media (max-width: 760px) { .row--current { margin-left: 0; padding-left: .8rem; } }
