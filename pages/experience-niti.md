@@ -2,121 +2,55 @@
 layout: splash
 title: "Parameter Optimisation for Laser Powder Bed Fusion of NiTi"
 permalink: /pages/experience-niti/
-toc: true
-toc_label: "Role Overview"
-mathjax: true
+toc: false
+mathjax: false
 ---
 
-<div style="text-align: left">
-  <img src="/assets/images/niti-thumb.webp" style="height: 120px; width: auto;">
+<div class="case" markdown="1">
+
+<p class="label">Master's thesis &nbsp;/&nbsp; FEUP &amp; CATEC &nbsp;/&nbsp; Feb &ndash; Oct 2025</p>
+
+# Parameter Optimisation for L-PBF of NiTi
+
+<p class="case__lead">Finding the laser settings that print the shape-memory alloy NiTi almost fully dense, and checking what that does to its composition and microstructure.</p>
+
+<div class="stats">
+  <div><strong>&gt;99.9%</strong><span>relative density reached</span></div>
+  <div><strong>18 / 20</strong><span>final thesis grade</span></div>
+  <div><strong>L-PBF</strong><span>laser powder bed fusion</span></div>
+  <div><strong>NiTi</strong><span>shape-memory alloy</span></div>
 </div>
 
-**Organization:** FEUP & CATEC | **Role:** Research AM Engineer | **Timeline:** February 2025 - October 2025
+<img class="case__photo" src="/assets/images/niti/presenting.jpg" alt="Ilídio Costa defending the dissertation" loading="lazy">
 
+<p class="case__note">A collaboration between FEUP and <a href="https://www.catec.aero/">CATEC</a>, Spain's aerospace technology centre. Supervised by <a href="https://orcid.org/0000-0002-5295-5648">Prof. Elsa W. Sequeiros</a> and co-supervised by <a href="https://orcid.org/0000-0002-9327-9092">Prof. Jorge Lino</a>. The detailed results are protected and cannot be fully shared.</p>
 
+## Why NiTi, and why it is hard
 
-{: .notice--danger}
-**Restricted Access:** This work contains protected results and thus cannot be fully shared.
+NiTi can recover its shape and flex like a spring (superelasticity). That makes it valuable for aerospace actuators and morphing structures, and for stents and patient-specific implants. L-PBF can print its complex shapes, but the process brings three problems:
 
+<ul class="chips">
+  <li><b>Composition:</b> nickel evaporates under the laser, shifting transformation temperatures</li>
+  <li><b>Defects:</b> pores and cracks that cause fatigue failure</li>
+  <li><b>Phases:</b> non-equilibrium cooling makes the as-built phase hard to control</li>
+</ul>
 
-## 1. Introduction
+## Approach
 
-### Context
+<ol class="steps">
+  <li><span class="label">01</span><h3>Powder</h3><p>SEM and EDS, particle-size statistics with a Python pipeline, internal porosity by optical microscopy.</p></li>
+  <li><span class="label">02</span><h3>Design of experiments</h3><p>Taguchi orthogonal arrays over laser power and scan speed.</p></li>
+  <li><span class="label">03</span><h3>Print and measure</h3><p>Density by Archimedes and image analysis, then response-surface models of porosity.</p></li>
+  <li><span class="label">04</span><h3>Microstructure</h3><p>Optical and SEM imaging, EBSD texture, XRD phases, XRF and EDS composition.</p></li>
+  <li><span class="label">05</span><h3>Heat treatment</h3><p>Solution treatment under inert gas, then re-examination of precipitates.</p></li>
+</ol>
 
-Had the oppurtunity to conclude my Master's in Material Engineering with a specialisation in Metallurgy with this work. It is a collaboration with FEUP (Faculdade de Engenharia da Universidade do Porto) and [CATEC](https://www.catec.aero/) (Fundación Andaluza para el Desarrollo Aeroespacial), the largest Spanish technology centre focused on the aerospace and defence industry, supervised by [Prof. Elsa W. Sequeiros](https://orcid.org/0000-0002-5295-5648) and co-supervised by [Prof. Jorge Lino](https://orcid.org/0000-0002-9327-9092). Titled “Parameter Optimisation for Laser Powder Bed Fusion of NiTi”, it obtained a of 18 out of 20 final grade (which is the highest without any scientific publication as stated by internal faculty rules).
+<p>Particle-size analysis code: <a href="https://github.com/ilidio-costa/Particle_Size_Distribution_00">Particle_Size_Distribution_00</a> on GitHub.</p>
 
-<div style="text-align: center; margin-bottom: 20px;">
-  <img src="/assets/images/niti/presenting.jpg" alt="defending the dissertation" style="max-width: 100%; height: auto;">
+## Result
+
+Optimised parameters produced NiTi parts with **relative density above 99.9%**. Removing porosity removes the usual starting point for fatigue failure, which is what makes additively manufactured NiTi credible for aerospace actuators and for implants and stents.
+
+<p class="case__links"><a class="btn-line" href="/resume/">Back to resume</a> <a class="btn-line" href="/projects/">All projects</a></p>
+
 </div>
-
-The transformative potential of additively manufactured Nickel-Titanium (NiTi) is driving innovation across the aerospace and biomedical sectors. In biomedical engineering, Laser Powder Bed Fusion (L-PBF) enables the creation of patient-specific orthopedic implants with porous structures that mimic bone stiffness, alongside superelastic stents and heart valves for minimally invasive procedures. Simultaneously, the aerospace industry leverages NiTi’s high power-to-weight ratio for lightweight actuators used in morphing aircraft wings, satellite deployment mechanisms, and shock-absorption systems. With significant backing from organizations like the European Space Agency, research continues to expand into smart superelastic joints, damping components and elastocaloric cooling systems, highlighting NiTi as a critical material for the next generation of intelligent, high-performance engineering solutions.
-
-### Engineering Challenge
-
-NiTi is a shape memory alloy with exceptional superelasticity and shape memory effects, making it highly desirable for advanced applications. However, its full potential is limited by significant conventional manufacturing difficulties. L-PBF offers a transformative path to produce geometrically complex NiTi parts, but the process itself introduces challenges, including controlling chemical composition, defect formation, and microstructure. This work aims to establish a foundational understanding of these variables by optimising the bulk processing parameters for NiTi.
-
-Manufacturing of NiTi components by L-PBF poses challenges, as expressed by some authors. Despite its potential, the implementation of L-PBF in the context of NiTi components manufacturing faces numerous challenges that must be surmounted to ensure the production of reliable, high-performance components. These challenges are regarded as the primary technical hurdles that current research seeks to address:
-
-<details style=" margin-bottom: 5px;">
-  <summary><b>Compositional Control</b>:</summary>
-  <p>
-    The intense, localised energy from the laser has been shown to cause the preferential evaporation of nickel, which has a higher vapour pressure than titanium. This results in alterations to the Ni/Ti ratio in the final component, which frequently leads to substantial and often unpredictable shifts in the phase transformation temperatures that govern the material’s functional properties.
-  </p>
-</details>
-
-<details style=" margin-bottom: 5px;">
-  <summary><b>Defect Formation</b>:</summary>
-  <p>
-    Like many alloys processed via L-PBF, NiTi is susceptible to defects that can compromise its structural integrity. Porosity, formed by gas entrapment or lack of fusion between powder layers, is a common problem that can cause fatigue failure. High thermal gradients and rapid solidification can lead to solidification cracking, severely degrading the component’s mechanical properties.
-  </p>
-</details>
-
-<details style=" margin-bottom: 5px;">
-  <summary><b>Microstructural & Phase Control</b>:</summary>
-  <p>
-    The highly dynamic and non-equilibrium thermal conditions of L-PBF result in complex microstructures. Therefore, achieving the desired austenitic or martensitic phase composition in the as-built state is challenging.
-  </p>
-</details>
-
-## 2. Technical Experties Utilized
-
-<details style=" margin-bottom: 10px;">
-  <summary><b>Powder Feedstock Characterization</b>:</summary>
-  <p>
-    The research involved a rigorous assessment of Nickel-Titanium (NiTi) powder feedstock to ensure build quality. Key techniques included:
-  </p>
-  <ul>
-      <li><strong>Morphological and Chemical Analysis:</strong> Utilized Scanning Electron Microscopy (SEM) in Backscatter Electron (BSE) mode and Energy-Dispersive X-ray Spectroscopy (EDS) to evaluate powder morphology and detect potential contaminants.</li>
-      <li><strong>Particle Size Distribution (PSD):</strong> Implemented an automated data processing pipeline using image analysis software and Python to characterize particle diameters and distribution statistics (span, skewness, and kurtosis). <a href="https://github.com/ilidio-costa/Particle_Size_Distribution_00">See more</a></li>
-      <li><strong>Internal Porosity:</strong> Conducted cross-sectional analysis via Optical Microscopy (OM), involving resin mounting, precision metallographic polishing, and chemical etching to reveal internal structures.</li>     
-    </ul>
-</details>
-
-
-
-<details style=" margin-bottom: 10px;">
-  <summary><b>Powder Feedstock Characterization</b>:</summary>
-  <p>
-    The research involved a rigorous assessment of Nickel-Titanium (NiTi) powder feedstock to ensure build quality. Key techniques included:
-  </p>
-  <ul>
-      <li><strong>Experimental Design:</strong> Employed Taguchi orthogonal arrays to systematically explore the impact of laser power and scanning speed on part density.</li>
-      <li><strong>Density and Porosity Quantification:</strong> Evaluated build quality through Archimedes' method for bulk density and digital image analysis of polished cross-sections.</li>
-      <li><strong>Mathematical Modeling:</strong> Developed Response Surface Methodology (RSM) models using regression analysis to visualize the relationship between input parameters and porosity outcomes.</li>
-      <li><strong>Microstructure & Phase Analysis:</strong> Monitored elemental composition changes across varying part geometries using X-ray Fluorescence (XRF) and EDS.</li>      
-    </ul>
-</details>
-
-
-<details style=" margin-bottom: 10px;">
-  <summary><b>Microstructure & Phase Analysis</b>:</summary>
-  <p>
-    Advanced characterization was performed to understand the material's structural evolution:
-  </p>
-  <ul>
-      <li><strong>Multi-Scale Imaging:</strong> Used OM and digital microscopy under polarized light to examine melt pools and grain structures, alongside high-resolution SEM for precipitate detection.</li>
-      <li><strong>Crystallographic Texture:</strong> Performed Electron Backscatter Diffraction (EBSD) to generate orientation imaging maps and pole figures, facilitating a deep understanding of material texture.</li>
-      <li><strong>Phase Identification:</strong> Conducted X-ray Diffraction (XRD) in transmission mode, utilizing computational databases and API-driven diffraction theory (pymatgen) to verify phase indexation.</li>     
-    </ul>
-</details>
-
-
-<details style=" margin-bottom: 10px;">
-  <summary><b>Thermal Post-Processing</b>:</summary>
-  <p>
-    To refine material properties, controlled thermal treatments were applied:
-  </p>
-  <ul>
-      <li><strong>Heat Treatment:</strong> Executed solubilization treatments in a vertical furnace under inert gas flow to ensure environmental control.</li>
-      <li><strong>Post-Treatment Validation:</strong> Re-examined the samples through metallographic preparation and SEM/EDS to assess the effect of thermal history on precipitates and microstructure.</li>    
-    </ul>
-</details>
-
-## 3. Take aways
-
-The successful optimization of L-PBF parameters culminated in the production of NiTi components reaching a relative density of > 99.9%. This achievement represents a critical milestone in regards to defect formation and structural integrity. By virtually eliminating porosity, which is often the precursor to fatigue failure in additive-manufacured alloys, this work demonstrates that L-PBF can produce NiTi parts with the mechanical reliability required for high-stakes environments.
-
-Achieving such high density through systematic methodologies like Taguchi orthogonal arrays and Response Surface Methodology ensures that the material's unique superelastic and shape memory properties can be fully realized without the interference of internal voids. For the aerospace industry, this paves the way for reliable, lightweight actuators and morphing structures. In the biomedical field, it ensures that patient-specific implants and cardiovascular stents possess the fatigue resistance necessary for long-term integration within the human body. Ultimately, this research validates a robust pathway for transitioning NiTi from a difficult-to-manufacture alloy into a cornerstone of next-generation, high-performance engineering solutions.
-
-
-[< Back to Portfolio](/)

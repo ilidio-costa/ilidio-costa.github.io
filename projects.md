@@ -31,7 +31,7 @@ projects:
     image: /assets/images/feup-thumb.png
     tags: ["TopOpt", "L-PBF", "FEA"]
   - title: "Local Reinforcement of High-Cr White Cast Iron"
-    meta: "Research article · FEUP"
+    meta: "Research report · FEUP"
     excerpt: "In-situ TiC and TiB2 reinforcement of a wear-resistant cast iron, characterised by SEM, EBSD and hardness testing."
     url: "/pages/project-hcrwci/"
     image: /assets/images/hcrwci/thumb.webp

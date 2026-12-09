@@ -275,3 +275,28 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .figs figcaption { padding: .8rem 1rem 1rem; font-size: .88rem; color: var(--muted); text-align: left; }
 .figs figcaption b { color: var(--ink); }
 .figs--photos img { aspect-ratio: 4 / 3; object-fit: cover; }
+
+/* ---------- Short visual case-study layout (.case) ---------- */
+.case { max-width: 52rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+.case h1 { font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.03em; line-height: 1.08; margin: .2rem 0 1rem; }
+.case h2 { font-size: 1.35rem; letter-spacing: -.01em; margin: 2.6rem 0 .8rem; border: 0; padding: 0; }
+.case__lead { font-size: 1.2rem; color: var(--muted); }
+.case__photo { display: block; width: 100%; height: auto; margin: 1.5rem 0 .6rem; border: 1px solid var(--line); }
+.case__note { font-size: .9rem; color: var(--muted); }
+.case__links { margin-top: 2.5rem; }
+.case .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 1.8rem 0; }
+.case .stats div { background: var(--panel); padding: 1.1rem 1.2rem; }
+.case .stats strong { display: block; font-size: 1.7rem; letter-spacing: -.02em; color: var(--accent); }
+.case .stats span { font: .7rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.case ul.chips { flex-direction: column; gap: .5rem; }
+.case ul.chips li { border-radius: 4px; font: inherit; font-size: .95rem; padding: .7rem 1rem; background: var(--panel); }
+.case ul.chips li b { color: var(--accent); }
+.steps { list-style: none; margin: 1rem 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; counter-reset: s; }
+.steps li { background: var(--panel); border: 1px solid var(--line); padding: 1.1rem 1.2rem 1.3rem; margin: 0; }
+.steps .label { color: var(--accent); margin-bottom: .5rem; }
+.steps h3 { font-size: 1.05rem; margin: 0 0 .3rem; }
+.steps p { color: var(--muted); font-size: .9rem; margin: 0; }
+
+@media (max-width: 760px) { .steps { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); } }
+.steps li { padding: 1rem .9rem 1.2rem; }
+.steps h3 { font-size: .98rem; }
