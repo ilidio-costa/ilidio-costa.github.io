@@ -8,7 +8,7 @@ mathjax: false
 
 <div class="case" markdown="1">
 
-<p class="label">Research paper &nbsp;/&nbsp; FEUP &amp; Hypermetal &nbsp;/&nbsp; Euro PM2025</p>
+<p class="label">Preprint &nbsp;/&nbsp; FEUP &amp; Hypermetal &nbsp;/&nbsp; Euro PM2025 poster</p>
 
 # Inconel 718 by L-PBF: from powder to mechanical properties
 
@@ -22,7 +22,7 @@ mathjax: false
 </div>
 
 <img class="case__photo" src="/assets/images/in718-powder.webp" alt="SEM of the Inconel 718 powder: near-spherical particles, a hollow particle and a surface nitride" loading="lazy">
-<p class="case__note">Authors: Ilídio B. Costa, Diogo Mota, Mariana Maia, Afonso Nogueira, José M. Costa and Elsa W. Sequeiros, from FEUP, Hypermetal and LAETA/INEGI. Euro PM2025 Congress.</p>
+<p class="case__note">Authors: Ilídio B. Costa, Diogo Mota, Mariana Maia, Afonso Nogueira, José M. Costa and Elsa W. Sequeiros, from FEUP, Hypermetal and LAETA/INEGI. Euro PM2025 Congress. The paper was later withdrawn from the proceedings; this is the preprint.</p>
 
 ## The question
 
@@ -74,11 +74,11 @@ Heat treatment raised yield strength by 101% and ultimate strength by 50%, at th
 
 ## Poster
 
-Presented as a poster at the Euro PM2025 Congress.
+Presented as a poster at the Euro PM2025 Congress. The paper is not part of the proceedings.
 
 <a href="/assets/pdfs/posters/europm2025-in718-lpbf-poster.pdf"><img class="case__photo" style="max-width:34rem;margin-left:auto;margin-right:auto" src="/assets/images/poster-in718-lpbf.webp" alt="Euro PM2025 poster: Characterization of Inconel 718 powder and specimens produced by L-PBF in different orientations" loading="lazy"></a>
 <p class="case__note">Tap the poster to open the PDF.</p>
 
-<p class="case__links"><a class="btn-solid" href="/assets/pdfs/papers/in718-lpbf-orientations-costa-et-al.pdf">Read the paper (PDF)</a> <a class="btn-line" href="/assets/pdfs/posters/europm2025-in718-lpbf-poster.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
+<p class="case__links"><a class="btn-solid" href="/assets/pdfs/papers/in718-lpbf-orientations-costa-et-al.pdf">Read the preprint (PDF)</a> <a class="btn-line" href="/assets/pdfs/posters/europm2025-in718-lpbf-poster.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
 </div>
