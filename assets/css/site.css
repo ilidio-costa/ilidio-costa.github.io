@@ -324,9 +324,22 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 :root[data-theme="light"] .row__logo img.logo-l { display: block; }
 .case__photo { background: #fff; }
 
-/* Headshot beside the name in the hero */
-.hero__id { display: flex; align-items: center; gap: 1.4rem; }
+/* Headshot with an orbital HUD ring in the hero */
+.hero__id { display: flex; align-items: center; gap: 1.6rem; margin-bottom: 1rem; }
 .hero__id h1 { margin-bottom: .4rem; }
-.hero__photo { width: 104px; height: 104px; object-fit: cover; border-radius: 50%; border: 2px solid var(--accent); flex: none; }
-@media (max-width: 640px) { .hero__id { flex-direction: column; align-items: flex-start; gap: .9rem; } .hero__photo { width: 84px; height: 84px; } }
-.hero__id { margin-bottom: 1rem; }
+.hero__orbit { --s: 140px; position: relative; flex: none; width: var(--s); height: var(--s); display: grid; place-items: center; border-radius: 50%;
+  background: radial-gradient(circle, rgba(5,7,12,.82) 55%, rgba(5,7,12,0) 72%); }
+/* tick-mark ring */
+.hero__orbit::before { content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(255,255,255,.65) 0 1deg, transparent 1deg 6deg);
+  -webkit-mask: radial-gradient(circle, transparent 0 calc(50% - 6px), #000 calc(50% - 6px) calc(50% - 1px), transparent calc(50% - 1px));
+          mask: radial-gradient(circle, transparent 0 calc(50% - 6px), #000 calc(50% - 6px) calc(50% - 1px), transparent calc(50% - 1px));
+  animation: orbit-spin 60s linear infinite; }
+/* orbiting accent dot on a thin ring */
+.hero__orbit::after { content: ""; position: absolute; inset: 9px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28);
+  background: radial-gradient(circle at 50% 0, var(--accent) 0 3.5px, transparent 4.5px); animation: orbit-spin 14s linear infinite; }
+.hero__photo { position: relative; z-index: 1; width: calc(var(--s) - 28px); height: calc(var(--s) - 28px); object-fit: cover; border-radius: 50%;
+  border: 2px solid var(--accent); box-shadow: 0 0 0 4px rgba(5,7,12,.7), 0 0 28px rgba(255,106,43,.45); filter: contrast(1.1) saturate(1.05) brightness(1.04); }
+@keyframes orbit-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .hero__orbit::before, .hero__orbit::after { animation: none; } }
+@media (max-width: 640px) { .hero__id { flex-direction: column; align-items: flex-start; gap: 1rem; } .hero__orbit { --s: 124px; } }

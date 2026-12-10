@@ -14,7 +14,7 @@ page_class: home
   <div class="hero__shade"></div>
   <div class="hero__inner">
     <div class="hero__id">
-      <img class="hero__photo" src="/assets/images/headshot.webp" alt="Ilídio Costa" width="104" height="104">
+      <span class="hero__orbit"><img class="hero__photo" src="/assets/images/headshot.webp" alt="Ilídio Costa" width="104" height="104"></span>
       <div>
         <p class="label label--role">MAIT Additive Manufacturing Intern &nbsp;at&nbsp; The Exploration Company</p>
         <h1>Ilídio Costa</h1>
