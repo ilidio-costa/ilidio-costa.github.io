@@ -10,7 +10,7 @@ projects:
     meta: "Personal project"
     excerpt: "Low computational cost simulation of processing maps for laser powder bed fusion."
     url: "/pages/project-PMoLPBFPM/"
-    image: /assets/images/Logo_LPBF.png
+    image: /assets/images/logo-lpbf-map.webp
     tags: ["L-PBF", "Python", "Simulation"]
   - title: "NiTi XRD Rietveld Refinement Pipeline"
     meta: "Personal project"
