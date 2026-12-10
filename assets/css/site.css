@@ -360,3 +360,6 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 }
 @keyframes laser-flicker { 0%,100% { transform: scale(1); opacity: 1; } 40% { transform: scale(1.35); opacity: .85; } 70% { transform: scale(.9); } }
 @media (prefers-reduced-motion: reduce) { .hero__laser { animation: none; } .hero__laser::before { animation: none; } .hero__laser i { display: none; } .hero__laser::after { display: none; } .hero__orbit .hero__photo { animation: none; } }
+
+/* hide theme heading permalink anchors (otherwise "Permalink" leaks into titles) */
+.header-link,.page__content .header-link{display:none!important}

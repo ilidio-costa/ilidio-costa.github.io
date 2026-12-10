@@ -44,40 +44,109 @@ mathjax: false
 
 ## Results
 
+Images by condition. Hardness profiles are HV2 micro-indentation traverses across the reinforced region.
+
+### Base metal
+
+The unreinforced iron: 624 ± 26 HV30.
+
 <div class="figs figs--photos">
   <figure>
-    <a href="/assets/images/hcrwci/base-microstructure.webp"><img src="/assets/images/hcrwci/base-microstructure.webp" alt="Microstructure of the base high-Cr white cast iron" loading="lazy"></a>
-    <figcaption><b>Base metal.</b> Microstructure of the unreinforced HCrWCI.</figcaption>
+    <a href="/assets/images/hcrwci/base-metal-phases.webp"><img src="/assets/images/hcrwci/base-metal-phases.webp" alt="Optical micrograph of the base metal with phases labelled" loading="lazy"></a>
+    <figcaption><b>Phases.</b> Austenite (γ), primary and eutectic M<sub>7</sub>C<sub>3</sub> carbides and martensite (α').</figcaption>
   </figure>
   <figure>
-    <a href="/assets/images/hcrwci/tial-c-interface.webp"><img src="/assets/images/hcrwci/tial-c-interface.webp" alt="Interface between the Ti-Al-C reinforcement and the base metal, showing a brittle layer and porosity" loading="lazy"></a>
-    <figcaption><b>Ti-Al-C interface.</b> Pores, cracks and a brittle alumina (Al<sub>2</sub>O<sub>3</sub>) layer between reinforcement and base metal.</figcaption>
+    <a href="/assets/images/hcrwci/base-microstructure.webp"><img src="/assets/images/hcrwci/base-microstructure.webp" alt="Microstructure of the base high-Cr white cast iron" loading="lazy"></a>
+    <figcaption><b>Microstructure.</b> Unreinforced HCrWCI.</figcaption>
+  </figure>
+</div>
+
+### Ti-Al-C
+
+Hardest-to-bond system: a brittle alumina layer and porosity at the interface.
+
+<div class="figs figs--photos">
+  <figure>
+    <a href="/assets/images/hcrwci/tial-c-interface.webp"><img src="/assets/images/hcrwci/tial-c-interface.webp" alt="Ti-Al-C interface" loading="lazy"></a>
+    <figcaption><b>Interface.</b> Pores, cracks and an Al<sub>2</sub>O<sub>3</sub> layer between reinforcement and base metal.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tial-c-interface-eds.webp"><img src="/assets/images/hcrwci/tial-c-interface-eds.webp" alt="BSE image and EDS spectrum of the Ti-Al-C interface" loading="lazy"></a>
+    <figcaption><b>Interface EDS.</b> Spectrum confirming the Al- and O-rich layer.</figcaption>
   </figure>
   <figure>
     <a href="/assets/images/hcrwci/tial-c-reinforcement.webp"><img src="/assets/images/hcrwci/tial-c-reinforcement.webp" alt="Ti-Al-C reinforced region" loading="lazy"></a>
-    <figcaption><b>Ti-Al-C reinforcement.</b> TiC particles and M<sub>7</sub>C<sub>3</sub> carbides in a martensitic (α') matrix.</figcaption>
+    <figcaption><b>Reinforcement.</b> TiC and M<sub>7</sub>C<sub>3</sub> in a martensitic (α') matrix.</figcaption>
   </figure>
   <figure>
-    <a href="/assets/images/hcrwci/tini-c-layers.webp"><img src="/assets/images/hcrwci/tini-c-layers.webp" alt="Unreinforced layers running parallel to the surface in the Ti-Ni-C sample" loading="lazy"></a>
-    <figcaption><b>Ti-Ni-C layers.</b> Unreinforced layers parallel to the surface, likely from compact cracking or uneven compaction pressure.</figcaption>
+    <a href="/assets/images/hcrwci/tial-c-sem-ebsd.webp"><img src="/assets/images/hcrwci/tial-c-sem-ebsd.webp" alt="SEM and EBSD phase identification, Ti-Al-C" loading="lazy"></a>
+    <figcaption><b>SEM and EBSD.</b> TiC, Al<sub>2</sub>O<sub>3</sub>, M<sub>7</sub>C<sub>3</sub> and α' identified by diffraction patterns.</figcaption>
   </figure>
-  <figure>
-    <a href="/assets/images/hcrwci/tini-c-interface.webp"><img src="/assets/images/hcrwci/tini-c-interface.webp" alt="Interface between the Ti-Ni-C reinforcement and the base metal" loading="lazy"></a>
-    <figcaption><b>Ti-Ni-C interface.</b> A reaction zone with few pores, giving good bonding.</figcaption>
-  </figure>
-  <figure>
-    <a href="/assets/images/hcrwci/tini-c-reinforcement.webp"><img src="/assets/images/hcrwci/tini-c-reinforcement.webp" alt="Ti-Ni-C reinforced region with clustered TiC particles" loading="lazy"></a>
-    <figcaption><b>Ti-Ni-C reinforcement.</b> TiC particles cluster into a "sponge-like" structure in an austenitic (γ) matrix.</figcaption>
-  </figure>
-  <figure>
-    <a href="/assets/images/hcrwci/tini-b4c-reinforcement.webp"><img src="/assets/images/hcrwci/tini-b4c-reinforcement.webp" alt="Ti-Ni-B4C reinforced region" loading="lazy"></a>
-    <figcaption><b>Ti-Ni-B<sub>4</sub>C reinforcement.</b> Round regions of base metal lined with TiC and TiB<sub>2</sub> particles.</figcaption>
-  </figure>
-  <figure>
-    <a href="/assets/images/hcrwci/tini-b4c-bse.webp"><img src="/assets/images/hcrwci/tini-b4c-bse.webp" alt="Back-scattered electron image of angular TiB2 and TiC formations filled with (Cr,Fe)2B" loading="lazy"></a>
-    <figcaption><b>Ti-Ni-B<sub>4</sub>C detail.</b> Angular formations lined with TiB<sub>2</sub> then TiC, filled mainly with (Cr,Fe)<sub>2</sub>B.</figcaption>
+  <figure class="figs__wide">
+    <a href="/assets/images/hcrwci/tial-c-hardness.webp"><img src="/assets/images/hcrwci/tial-c-hardness.webp" alt="Hardness profile across the Ti-Al-C reinforcement" loading="lazy"></a>
+    <figcaption><b>Hardness profile.</b> HV2 indentations across the reinforced region.</figcaption>
   </figure>
 </div>
+
+### Ti-Ni-C
+
+Well bonded reaction zone with few pores.
+
+<div class="figs figs--photos">
+  <figure>
+    <a href="/assets/images/hcrwci/tini-c-layers.webp"><img src="/assets/images/hcrwci/tini-c-layers.webp" alt="Unreinforced layers in the Ti-Ni-C sample" loading="lazy"></a>
+    <figcaption><b>Layers.</b> Unreinforced layers parallel to the surface, likely from compact cracking or uneven compaction.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tini-c-interface.webp"><img src="/assets/images/hcrwci/tini-c-interface.webp" alt="Ti-Ni-C interface" loading="lazy"></a>
+    <figcaption><b>Interface.</b> Reaction zone with good bonding.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tini-c-reinforcement.webp"><img src="/assets/images/hcrwci/tini-c-reinforcement.webp" alt="Ti-Ni-C reinforced region" loading="lazy"></a>
+    <figcaption><b>Reinforcement.</b> Clustered, sponge-like TiC in an austenitic (γ) matrix.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tini-c-sem-ebsd.webp"><img src="/assets/images/hcrwci/tini-c-sem-ebsd.webp" alt="SEM and EBSD phase identification, Ti-Ni-C" loading="lazy"></a>
+    <figcaption><b>SEM and EBSD.</b> M<sub>7</sub>C<sub>3</sub>, γ and TiC.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tini-c-eds-maps.webp"><img src="/assets/images/hcrwci/tini-c-eds-maps.webp" alt="EDS element maps, Ti-Ni-C" loading="lazy"></a>
+    <figcaption><b>EDS maps.</b> Cr, Fe, Ni, Si and Ti distribution.</figcaption>
+  </figure>
+  <figure class="figs__wide">
+    <a href="/assets/images/hcrwci/tini-c-hardness.webp"><img src="/assets/images/hcrwci/tini-c-hardness.webp" alt="Hardness profile across the Ti-Ni-C reinforcement" loading="lazy"></a>
+    <figcaption><b>Hardness profile.</b> HV2 indentations across the reinforced region.</figcaption>
+  </figure>
+</div>
+
+### Ti-Ni-B<sub>4</sub>C
+
+TiB<sub>2</sub> and TiC particles around (Cr,Fe)<sub>2</sub>B regions.
+
+<div class="figs figs--photos">
+  <figure>
+    <a href="/assets/images/hcrwci/tini-b4c-reinforcement.webp"><img src="/assets/images/hcrwci/tini-b4c-reinforcement.webp" alt="Ti-Ni-B4C reinforced region" loading="lazy"></a>
+    <figcaption><b>Reinforcement.</b> Round regions of base metal lined with TiC and TiB<sub>2</sub>.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tini-b4c-bse.webp"><img src="/assets/images/hcrwci/tini-b4c-bse.webp" alt="BSE image of TiB2 and TiC formations" loading="lazy"></a>
+    <figcaption><b>Detail.</b> Angular formations lined with TiB<sub>2</sub> then TiC, filled mainly with (Cr,Fe)<sub>2</sub>B.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tini-b4c-sem-ebsd.webp"><img src="/assets/images/hcrwci/tini-b4c-sem-ebsd.webp" alt="SEM and EBSD phase identification, Ti-Ni-B4C" loading="lazy"></a>
+    <figcaption><b>SEM and EBSD.</b> TiB<sub>2</sub>, TiC, γ and (Cr,Fe)<sub>2</sub>B.</figcaption>
+  </figure>
+  <figure>
+    <a href="/assets/images/hcrwci/tini-b4c-eds-maps.webp"><img src="/assets/images/hcrwci/tini-b4c-eds-maps.webp" alt="EDS element maps, Ti-Ni-B4C" loading="lazy"></a>
+    <figcaption><b>EDS maps.</b> Ti, Fe, Ni, Cr, C and Si distribution.</figcaption>
+  </figure>
+  <figure class="figs__wide">
+    <a href="/assets/images/hcrwci/tini-b4c-hardness.webp"><img src="/assets/images/hcrwci/tini-b4c-hardness.webp" alt="Hardness profile across the Ti-Ni-B4C reinforcement" loading="lazy"></a>
+    <figcaption><b>Hardness profile.</b> HV2 indentations across the reinforced region.</figcaption>
+  </figure>
+</div>
+
+### Summary
 
 | Condition | Hardness of reinforced region | Matrix and phases | Interface |
 | :--- | :--- | :--- | :--- |
