@@ -20,9 +20,9 @@ projects:
     tags: ["XRD", "NiTi", "Python"]
   - title: "Anodisation Process Simulator"
     meta: "Personal project"
-    excerpt: "Python model of oxide growth and current decay during aluminium anodising."
+    excerpt: "Sulphuric anodising of Al 6082-T6 at 0 °C, with a Python model of oxide growth and current decay."
     url: "/pages/project-anodisation-sim/"
-    image: /assets/images/anodisation-sim.webp
+    image: /assets/images/anodisation-samples.webp
     tags: ["Python", "Electrochemistry", "Simulation"]
   - title: "INVICTUS II"
     meta: "Porto Space Team"
