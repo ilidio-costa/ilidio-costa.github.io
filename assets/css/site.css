@@ -339,7 +339,7 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 .hero__orbit::after { content: ""; position: absolute; inset: 9px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28);
   background: radial-gradient(circle at 50% 0, var(--accent) 0 3.5px, transparent 4.5px); animation: orbit-spin 14s linear infinite; }
 .hero__photo { position: relative; z-index: 1; width: calc(var(--s) - 28px); height: calc(var(--s) - 28px); object-fit: cover; border-radius: 50%;
-  border: 2px solid var(--accent); box-shadow: 0 0 0 4px rgba(5,7,12,.7), 0 0 28px rgba(255,106,43,.45); filter: contrast(1.1) saturate(1.05) brightness(1.04); }
+  border: 2px solid var(--accent); box-shadow: 0 0 0 4px rgba(5,7,12,.7), 0 0 28px rgba(255,106,43,.45); }
 @keyframes orbit-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .hero__orbit::before, .hero__orbit::after { animation: none; } }
 @media (max-width: 640px) { .hero__id { flex-direction: column; align-items: flex-start; gap: 1rem; } .hero__orbit { --s: 124px; } }
