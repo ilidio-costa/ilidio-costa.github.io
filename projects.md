@@ -36,6 +36,11 @@ projects:
     url: "/pages/project-palbit/"
     image: /assets/images/feup-thumb.png
     tags: ["TopOpt", "L-PBF", "FEA"]
+  - title: "Inconel 718 by L-PBF in Different Orientations"
+    meta: "Research project · FEUP"
+    excerpt: "Characterisation of Inconel 718 powder and L-PBF specimens built in different orientations."
+    url: "/pages/project-in718-lpbf/"
+    tags: ["Inconel 718", "L-PBF", "Characterisation"]
   - title: "Local Reinforcement of High-Cr White Cast Iron"
     meta: "Research report · FEUP"
     excerpt: "In-situ TiC and TiB2 reinforcement of a wear-resistant cast iron, characterised by SEM, EBSD and hardness testing."
