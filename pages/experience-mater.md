@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>Energy</strong><span>materials research</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/mater/mater_banner.png" alt="MatΣR research group members at FEUP" loading="lazy">
+<img class="case__photo" src="/assets/images/mater/mater_banner.png" alt="MatΣR research group members at FEUP">
 
 <p class="case__note"><b>Restricted access.</b> Most of the work is under a non-disclosure agreement, so only the public contribution is shown here.</p>
 

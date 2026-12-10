@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>1st</strong><span>Portuguese student hybrid at EuRoC</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/advisor/Euroc24.jpg" alt="Porto Space Team with the INVICTUS rocket at EuRoC 2024" loading="lazy">
+<img class="case__photo" src="/assets/images/advisor/Euroc24.jpg" alt="Porto Space Team with the INVICTUS rocket at EuRoC 2024">
 
 ## How it works
 

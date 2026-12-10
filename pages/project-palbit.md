@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>45&deg;</strong><span>min overhang angle</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/palbit/palbit_banner.png" alt="Topology optimised milling head" loading="lazy">
+<img class="case__photo" src="/assets/images/palbit/palbit_banner.png" alt="Topology optimised milling head">
 <p class="case__note">With Palbit S.A. Authors: Ilídio Brito Costa, Bruno Rafael Cunha, João Marouvo, Daniel Figueiredo, Bruno Miguel Guimarães, Manuel Fernando Vieira and José Manuel Costa. I carried out the structural redesign in nTop.</p>
 
 ## The challenge

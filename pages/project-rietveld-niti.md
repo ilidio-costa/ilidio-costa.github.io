@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>PDF</strong><span>automated reports</span></div>
 </div>
 
-<img class="case__photo" style="max-width:16rem" src="/assets/images/rietveld-logo.webp" alt="Rietveld refinement pipeline logo" loading="lazy">
+<img class="case__photo" style="max-width:16rem" src="/assets/images/rietveld-logo.webp" alt="Rietveld refinement pipeline logo">
 <p class="case__note">Built alongside my work on <a href="/pages/experience-niti/">L-PBF of NiTi</a>. Pipeline code only; thesis data is not included.</p>
 
 ## The challenge

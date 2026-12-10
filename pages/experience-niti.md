@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>NiTi</strong><span>shape-memory alloy</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/niti/presenting.jpg" alt="Ilídio Costa defending the dissertation" loading="lazy">
+<img class="case__photo" src="/assets/images/niti/presenting.jpg" alt="Ilídio Costa defending the dissertation">
 
 <p class="case__note">A collaboration between FEUP and <a href="https://www.catec.aero/">CATEC</a>, Spain's aerospace technology centre. Supervised by <a href="https://orcid.org/0000-0002-5295-5648">Prof. Elsa W. Sequeiros</a> and co-supervised by <a href="https://orcid.org/0000-0002-9327-9092">Prof. Jorge Lino</a>. The detailed results are protected and cannot be fully shared.</p>
 

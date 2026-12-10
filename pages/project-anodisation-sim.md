@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>4</strong><span>anodising times: 10, 40, 150, 300 min</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/anodisation-process.webp" alt="Process: Al 6082-T6 samples, pickling, anodisation, sealing, then photo, SEM and thickness analysis" loading="lazy">
+<img class="case__photo" src="/assets/images/anodisation-process.webp" alt="Process: Al 6082-T6 samples, pickling, anodisation, sealing, then photo, SEM and thickness analysis">
 <p class="case__note">Full process and results overview. The detailed report is still to come.</p>
 
 ## Process

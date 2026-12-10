@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>Python</strong><span>simulation-first design</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/advisor/sim_over.png" alt="Python simulation of the hybrid engine test data" loading="lazy">
+<img class="case__photo" src="/assets/images/advisor/sim_over.png" alt="Python simulation of the hybrid engine test data">
 
 ## What changed from INVICTUS
 

@@ -20,7 +20,7 @@ mathjax: false
   <div><strong>End to end</strong><span>set-up and first prints</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/prima/printsharp150.png" alt="Prima Sharp 150 L-PBF machine" loading="lazy">
+<img class="case__photo" src="/assets/images/prima/printsharp150.png" alt="Prima Sharp 150 L-PBF machine">
 <p class="case__note">Done with Prof. José Costa.</p>
 
 ## The challenge
