@@ -13,8 +13,13 @@ page_class: home
   </video>
   <div class="hero__shade"></div>
   <div class="hero__inner">
-    <p class="label label--role">MAIT Additive Manufacturing Intern &nbsp;at&nbsp; The Exploration Company</p>
-    <h1>Ilídio Costa</h1>
+    <div class="hero__id">
+      <img class="hero__photo" src="/assets/images/headshot.webp" alt="Ilídio Costa" width="104" height="104">
+      <div>
+        <p class="label label--role">MAIT Additive Manufacturing Intern &nbsp;at&nbsp; The Exploration Company</p>
+        <h1>Ilídio Costa</h1>
+      </div>
+    </div>
     <p class="hero__lead">I develop metal additive manufacturing processes, from L-PBF parameter optimisation to powder and part characterisation, linking process, microstructure and performance.</p>
     <p class="hero__actions">
       <a class="btn-solid" href="/publications/">Publications</a>

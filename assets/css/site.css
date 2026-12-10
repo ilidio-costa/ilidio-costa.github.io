@@ -323,3 +323,10 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 :root[data-theme="light"] .row__logo img.logo-d { display: none; }
 :root[data-theme="light"] .row__logo img.logo-l { display: block; }
 .case__photo { background: #fff; }
+
+/* Headshot beside the name in the hero */
+.hero__id { display: flex; align-items: center; gap: 1.4rem; }
+.hero__id h1 { margin-bottom: .4rem; }
+.hero__photo { width: 104px; height: 104px; object-fit: cover; border-radius: 50%; border: 2px solid var(--accent); flex: none; }
+@media (max-width: 640px) { .hero__id { flex-direction: column; align-items: flex-start; gap: .9rem; } .hero__photo { width: 84px; height: 84px; } }
+.hero__id { margin-bottom: 1rem; }
