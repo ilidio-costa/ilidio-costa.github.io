@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>SEM / EBSD</strong><span>characterisation</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/hcrwci/process.webp" alt="Process route: weigh, mix, press, cast, cut" loading="lazy">
+<img class="case__photo" src="/assets/images/hcrwci/process.webp" alt="Process route: weigh, mix, press, cast, cut">
 <p class="case__note">Authors: Diogo Mota, Ilídio Costa, Bruno Cunha and Aida B. Moreira. A project report in manuscript format; not published or peer reviewed.</p>
 
 ## The idea

@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>Python</strong><span>RocketCEA, CoolProp</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/advisor/advisor-hyprosim.webp" alt="HyProSim" loading="lazy">
+<img class="case__photo" src="/assets/images/advisor/advisor-hyprosim.webp" alt="HyProSim">
 <p class="case__note">Authors: Ilídio Costa, Rafael Lino and Pedro Gameiro. Now managed by Rafael Lino. Born from <a href="/pages/project-invictus/">INVICTUS</a>, the team's first hybrid rocket.</p>
 
 ## Why a simulator
@@ -44,10 +44,14 @@ mathjax: false
 
 ## Result
 
+The framework is described in a paper for the 5th Symposium on Space Educational Activities (Munich, April 2026, <a href="https://doi.org/10.14459/2026md1857588">DOI</a>): three libraries (HyProp, HyThermo, HyLosses) for thermodynamic properties, Gibbs-minimisation chamber equilibrium and feed-line pressure losses.
+
+
 In 2024 the team became the first Portuguese student team to produce and validate a hybrid engine and compete in EuRoC with one. HyProSim won **Best Poster** at the 1st Space Education Summit in Porto.
 
-<iframe class="case__photo" src="/assets/pdfs/1stSpaceEducationSummit.pdf" height="520" style="border:0"></iframe>
+<a href="/assets/pdfs/1stSpaceEducationSummit.pdf"><img class="case__photo" style="max-width:34rem;margin-left:auto;margin-right:auto" src="/assets/images/hyprosim-poster.webp" alt="HyProSim poster, Best Poster at the 1st Space Education Summit" loading="lazy"></a>
+<p class="case__note">The award-winning poster. Tap to open the PDF.</p>
 
-<p class="case__links"><a class="btn-line" href="/assets/pdfs/hyprosim_intro.pdf">Introduction (PDF)</a> <a class="btn-line" href="/assets/pdfs/1stSpaceEducationSummit.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
+<p class="case__links"><a class="btn-solid" href="/assets/pdfs/papers/hyprosim-lino-costa-gameiro-ssea2026.pdf">Paper (PDF)</a> <a class="btn-line" href="/assets/pdfs/hyprosim_intro.pdf">Introduction (PDF)</a> <a class="btn-line" href="/assets/pdfs/1stSpaceEducationSummit.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
 </div>

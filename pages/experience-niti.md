@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>NiTi</strong><span>shape-memory alloy</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/niti/presenting.jpg" alt="Ilídio Costa defending the dissertation" loading="lazy">
+<img class="case__photo" src="/assets/images/niti/presenting.jpg" alt="Ilídio Costa defending the dissertation">
 
 <p class="case__note">A collaboration between FEUP and <a href="https://www.catec.aero/">CATEC</a>, Spain's aerospace technology centre. Supervised by <a href="https://orcid.org/0000-0002-5295-5648">Prof. Elsa W. Sequeiros</a> and co-supervised by <a href="https://orcid.org/0000-0002-9327-9092">Prof. Jorge Lino</a>. The detailed results are protected and cannot be fully shared.</p>
 
@@ -54,7 +54,7 @@ NiTi can recover its shape and flex like a spring (superelasticity). That makes 
   <li><span class="label">05</span><h3>Heat treatment</h3><p>Solution treatment under inert gas, then re-examination of precipitates.</p></li>
 </ol>
 
-<p>Particle-size analysis code: <a href="https://github.com/ilidio-costa/Particle_Size_Distribution_00">Particle_Size_Distribution_00</a> on GitHub.</p>
+<p>Related code: the <a href="/pages/project-rietveld-niti/">NiTi XRD Rietveld refinement pipeline</a>; particle-size analysis code: <a href="https://github.com/ilidio-costa/Particle_Size_Distribution_00">Particle_Size_Distribution_00</a> on GitHub.</p>
 
 ## Result
 

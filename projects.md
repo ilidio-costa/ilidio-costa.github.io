@@ -12,6 +12,18 @@ projects:
     url: "/pages/project-PMoLPBFPM/"
     image: /assets/images/Logo_LPBF.png
     tags: ["L-PBF", "Python", "Simulation"]
+  - title: "NiTi XRD Rietveld Refinement Pipeline"
+    meta: "Personal project"
+    excerpt: "Automated Python Rietveld refinement of B2 and B19' phases in NiTi, with a GUI and PDF reports."
+    url: "/pages/project-rietveld-niti/"
+    image: /assets/images/rietveld-logo.webp
+    tags: ["XRD", "NiTi", "Python"]
+  - title: "Anodisation Process Simulator"
+    meta: "Personal project"
+    excerpt: "Sulphuric anodising of Al 6082-T6 at 0 °C, with a Python model of oxide growth and current decay."
+    url: "/pages/project-anodisation-sim/"
+    image: /assets/images/anodisation-samples.webp
+    tags: ["Python", "Electrochemistry", "Simulation"]
   - title: "INVICTUS II"
     meta: "Porto Space Team"
     excerpt: "Hybrid chemical sounding rocket, externally pressurised via a pressure vessel."
@@ -30,6 +42,11 @@ projects:
     url: "/pages/project-palbit/"
     image: /assets/images/feup-thumb.png
     tags: ["TopOpt", "L-PBF", "FEA"]
+  - title: "Inconel 718 by L-PBF in Different Orientations"
+    meta: "Research project · FEUP"
+    excerpt: "Characterisation of Inconel 718 powder and L-PBF specimens built in different orientations."
+    url: "/pages/project-in718-lpbf/"
+    tags: ["Inconel 718", "L-PBF", "Characterisation"]
   - title: "Local Reinforcement of High-Cr White Cast Iron"
     meta: "Research report · FEUP"
     excerpt: "In-situ TiC and TiB2 reinforcement of a wear-resistant cast iron, characterised by SEM, EBSD and hardness testing."

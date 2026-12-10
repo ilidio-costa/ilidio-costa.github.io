@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>Best Poster</strong><span>1st Space Education Summit</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/advisor/Euroc24.webp" alt="Porto Space Team holding the INVICTUS rocket and the Portuguese flag on stage at EuRoC 2024" loading="lazy">
+<img class="case__photo" src="/assets/images/advisor/Euroc24.webp" alt="Porto Space Team holding the INVICTUS rocket and the Portuguese flag on stage at EuRoC 2024">
 <p class="case__note"><a href="https://www.portospaceteam.pt/en">Porto Space Team</a> is a student association, mainly from FEUP and FCUP, that builds research-grade rockets for the <a href="https://euroc.pt/">European Rocketry Challenge</a>. Projects: <a href="/pages/project-invictus/">INVICTUS</a>, <a href="/pages/project-invictusii/">INVICTUS II</a> and <a href="/pages/project-hyprosim/">HyProSim</a>.</p>
 
 ## 01 &nbsp;Chemical Department member <span class="label">Oct 2023 &ndash; Oct 2024</span>
