@@ -18,6 +18,12 @@ projects:
     url: "/pages/project-rietveld-niti/"
     image: /assets/images/rietveld-logo.webp
     tags: ["XRD", "NiTi", "Python"]
+  - title: "Anodisation Process Simulator"
+    meta: "Personal project"
+    excerpt: "Python model of oxide growth and current decay during aluminium anodising."
+    url: "/pages/project-anodisation-sim/"
+    image: /assets/images/anodisation-sim.webp
+    tags: ["Python", "Electrochemistry", "Simulation"]
   - title: "INVICTUS II"
     meta: "Porto Space Team"
     excerpt: "Hybrid chemical sounding rocket, externally pressurised via a pressure vessel."
