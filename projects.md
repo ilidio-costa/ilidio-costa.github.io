@@ -18,9 +18,9 @@ projects:
     url: "/pages/project-rietveld-niti/"
     image: /assets/images/rietveld-logo.webp
     tags: ["XRD", "NiTi", "Python"]
-  - title: "Anodisation Process Simulator"
-    meta: "Personal project"
-    excerpt: "Sulphuric anodising of Al 6082-T6 at 0 °C, with a Python model of oxide growth and current decay."
+  - title: "Hard Anodisation of Al 6082-T6"
+    meta: "University project · FEUP"
+    excerpt: "Hard anodising Al 6082-T6 to protect a rocket combustion chamber: ~85 µm coatings, plus a Python growth model."
     url: "/pages/project-anodisation-sim/"
     image: /assets/images/anodisation-samples.webp
     tags: ["Python", "Electrochemistry", "Simulation"]
