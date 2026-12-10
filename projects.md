@@ -44,8 +44,9 @@ projects:
     tags: ["TopOpt", "L-PBF", "FEA"]
   - title: "Inconel 718 by L-PBF in Different Orientations"
     meta: "Research project · FEUP"
-    excerpt: "Characterisation of Inconel 718 powder and L-PBF specimens built in different orientations."
+    excerpt: "Inconel 718 powder and L-PBF builds, as built and heat treated: 1286 MPa ultimate strength."
     url: "/pages/project-in718-lpbf/"
+    image: /assets/images/in718-powder.webp
     tags: ["Inconel 718", "L-PBF", "Characterisation"]
   - title: "Local Reinforcement of High-Cr White Cast Iron"
     meta: "Research report · FEUP"
