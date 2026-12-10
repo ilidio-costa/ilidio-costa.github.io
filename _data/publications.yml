@@ -20,6 +20,7 @@
   type: "Conference paper"
   date: "Sep 2025"
   url: "https://doi.org/10.59499/ep256767779"
+  poster: "/assets/pdfs/posters/europm2025-in718-ldde-heat-treatment-poster.pdf"
 - title: "Topology Optimization of a Milling Cutter Head for Additive Manufacturing"
   authors: "Ilídio Brito Costa, Bruno Rafael Cunha, João Marouvo, Daniel Figueiredo, Bruno Miguel Guimarães, Manuel Fernando Vieira & José Manuel Costa"
   venue: "Metals"

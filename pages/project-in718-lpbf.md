@@ -72,6 +72,13 @@ mathjax: false
 
 Heat treatment raised yield strength by 101% and ultimate strength by 50%, at the cost of 47% of the elongation. Hardness anisotropy between the two directions grew from 3.6% to about 6%. Inclusions (titanium niobium nitride, aluminium titanium oxide) and a few lack-of-fusion pores were found, and a build stoppage left no porosity or extra roughness at the affected area.
 
-<p class="case__links"><a class="btn-solid" href="/assets/pdfs/papers/in718-lpbf-orientations-costa-et-al.pdf">Read the paper (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
+## Poster
+
+Presented as a poster at the Euro PM2025 Congress.
+
+<a href="/assets/pdfs/posters/europm2025-in718-lpbf-poster.pdf"><img class="case__photo" style="max-width:34rem;margin-left:auto;margin-right:auto" src="/assets/images/poster-in718-lpbf.webp" alt="Euro PM2025 poster: Characterization of Inconel 718 powder and specimens produced by L-PBF in different orientations" loading="lazy"></a>
+<p class="case__note">Tap the poster to open the PDF.</p>
+
+<p class="case__links"><a class="btn-solid" href="/assets/pdfs/papers/in718-lpbf-orientations-costa-et-al.pdf">Read the paper (PDF)</a> <a class="btn-line" href="/assets/pdfs/posters/europm2025-in718-lpbf-poster.pdf">Poster (PDF)</a> <a class="btn-line" href="/projects/">All projects</a></p>
 
 </div>
