@@ -14,7 +14,7 @@ page_class: home
   <div class="hero__shade"></div>
   <div class="hero__inner">
     <div class="hero__id">
-      <span class="hero__orbit"><img class="hero__photo" src="/assets/images/headshot-3.webp" alt="Ilídio Costa" width="104" height="104"></span>
+      <span class="hero__orbit"><img class="hero__photo" src="/assets/images/headshot-3.webp" alt="Ilídio Costa" width="104" height="104"><span class="hero__sparks" aria-hidden="true"><i style="--a:-95deg;--d:74px;--dl:2.6s;--du:2.24s"></i><i style="--a:-72deg;--d:75px;--dl:1.36s;--du:2.24s"></i><i style="--a:-52deg;--d:58px;--dl:0.55s;--du:1.86s"></i><i style="--a:-35deg;--d:86px;--dl:1.84s;--du:1.5s"></i><i style="--a:-18deg;--d:74px;--dl:0.91s;--du:1.4s"></i><i style="--a:-4deg;--d:90px;--dl:1.9s;--du:1.95s"></i><i style="--a:10deg;--d:71px;--dl:2.89s;--du:2.02s"></i><i style="--a:26deg;--d:85px;--dl:1.95s;--du:1.99s"></i><i style="--a:44deg;--d:79px;--dl:0.19s;--du:1.34s"></i><i style="--a:62deg;--d:61px;--dl:1.8s;--du:2.16s"></i><i style="--a:84deg;--d:66px;--dl:1.32s;--du:2.23s"></i><i style="--a:-115deg;--d:79px;--dl:0.7s;--du:1.62s"></i><i style="--a:110deg;--d:46px;--dl:1.99s;--du:1.8s"></i><i style="--a:-140deg;--d:63px;--dl:1.22s;--du:1.91s"></i><i style="--a:135deg;--d:51px;--dl:2.12s;--du:1.65s"></i></span></span>
       <div>
         <p class="label label--role">MAIT Additive Manufacturing Intern &nbsp;at&nbsp; The Exploration Company</p>
         <h1>Ilídio Costa</h1>
