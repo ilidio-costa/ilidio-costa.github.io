@@ -48,6 +48,12 @@ projects:
     url: "/pages/project-in718-lpbf/"
     image: /assets/images/in718-powder.webp
     tags: ["Inconel 718", "L-PBF", "Characterisation"]
+  - title: "Weld Joint Analysis of Super Duplex S32750"
+    meta: "University project · FEUP"
+    excerpt: "Multi-pass SMAW + SAW joint analysed for bead sequence, microstructure and hardness."
+    url: "/pages/project-welding-s32750/"
+    image: /assets/images/weld-macro.webp
+    tags: ["Welding", "Duplex steel", "Microscopy"]
   - title: "Local Reinforcement of High-Cr White Cast Iron"
     meta: "Research report · FEUP"
     excerpt: "In-situ TiC and TiB2 reinforcement of a wear-resistant cast iron, characterised by SEM, EBSD and hardness testing."
