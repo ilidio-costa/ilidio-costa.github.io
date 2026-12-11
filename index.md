@@ -2,6 +2,7 @@
 layout: splash
 title: "Home"
 author_profile: false
+description: "Ilídio Costa, materials engineer and additive manufacturing intern at The Exploration Company. Metal L-PBF process development, characterisation and publications."
 toc: false
 page_class: home
 

@@ -11,7 +11,7 @@
       <h3>{{ item.title }}</h3>
       <p>{{ item.excerpt }}</p>
       {% if item.tags %}<ul class="chips chips--sm">{% for t in item.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
-      <span class="arrowlink">View case study</span>
+      <span class="arrowlink">View case study<span class="visually-hidden">: {{ item.title }}</span></span>
     </div>
   </a>
 {% endfor %}
