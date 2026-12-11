@@ -8,7 +8,7 @@ mathjax: false
 
 <div class="case" markdown="1">
 
-<p class="label">Bachelor's dissertation &nbsp;/&nbsp; Adira Addcreative &nbsp;/&nbsp; Feb &ndash; Oct 2023</p>
+<p class="label">Bachelor's dissertation &nbsp;/&nbsp; Adira Addcreative &nbsp;/&nbsp; Feb &ndash; Jul 2023</p>
 
 # Powder characterisation for large-format L-PBF
 

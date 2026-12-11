@@ -5,6 +5,10 @@
   org: "The Exploration Company"
   dates: "Sep 2026 – Present"
   summary: "Additive manufacturing internship at a space company."
+  bullets:
+    - "Metal additive manufacturing for space hardware within the MAIT department"
+    - "Improving compliance with NASA standards"
+    - "Support for qualification and documentation"
   current: true
   logo_dark: /assets/images/logos/exploration-company-white.webp
   logo_light: /assets/images/logos/exploration-company-black.webp
@@ -31,7 +35,7 @@
   logo_light: /assets/images/logos/mater-color.webp
 - role: "Materials Engineer Intern"
   org: "Addcreative"
-  dates: "Feb 2023 – Oct 2023"
+  dates: "Feb 2023 – Jul 2023"
   summary: "Powder characterisation for large-scale PBF-LB."
   url: "/pages/experience-addcreative/"
   logo_dark: /assets/images/logos/addcreative-white.webp
