@@ -3,7 +3,7 @@
 # or logo_dark + logo_light (transparent logos for dark / light theme), or logo_text (text placeholder)
 - role: "MAIT Additive Manufacturing Intern"
   org: "The Exploration Company"
-  dates: "Present"
+  dates: "Sep 2026 – Present"
   summary: "Additive manufacturing internship at a space company."
   current: true
   logo_dark: /assets/images/logos/exploration-company-white.webp
