@@ -16,6 +16,7 @@
       <p class="row__links">
         {% if p.url %}<a class="pill" href="{{ p.url }}">DOI</a>{% endif %}
         {% if p.pdf %}<a class="pill pill--pdf" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+        {% if p.poster %}<a class="pill" href="{{ p.poster | relative_url }}">Poster</a>{% endif %}
       </p>
     </div>
   </li>

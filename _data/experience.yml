@@ -1,9 +1,9 @@
 # Shared by Home and Resume. Newest first.
-# Optional: url (detail page), current: true (highlighted), logo (image in assets/images/logos/)
+# Optional: bullets (list of short points), url (detail page), current: true (highlighted), logo (image in assets/images/logos/)
 # or logo_dark + logo_light (transparent logos for dark / light theme), or logo_text (text placeholder)
 - role: "MAIT Additive Manufacturing Intern"
   org: "The Exploration Company"
-  dates: "Present"
+  dates: "Sep 2026 – Present"
   summary: "Additive manufacturing internship at a space company."
   current: true
   logo_dark: /assets/images/logos/exploration-company-white.webp
@@ -15,10 +15,10 @@
   url: "/pages/experience-niti/"
   logo_dark: /assets/images/logos/feup-catec-white.webp
   logo_light: /assets/images/logos/feup-catec-color.webp
-- role: "Engineering Journey & Leadership Progression"
+- role: "Propulsion Department Leader"
   org: "Porto Space Team"
-  dates: "Oct 2023 – Present"
-  summary: "Aerospace engineering, from chemical research to hybrid propulsion leadership."
+  dates: "Oct 2023 – Jul 2026"
+  summary: "Chemical Department member (Oct 2023 – Oct 2024), Propulsion Department Leader (Oct 2024 – Oct 2025), then technical advisor (Oct 2025 – Jul 2026) for the student hybrid-rocket team."
   url: "/pages/experience-pst-advisor/"
   logo_dark: /assets/images/logos/porto-space-team-white.webp
   logo_light: /assets/images/logos/porto-space-team-color.webp
@@ -29,7 +29,7 @@
   url: "/pages/experience-mater/"
   logo_dark: /assets/images/logos/mater-white.webp
   logo_light: /assets/images/logos/mater-color.webp
-- role: "Material Engineer Intern"
+- role: "Materials Engineer Intern"
   org: "Addcreative"
   dates: "Feb 2023 – Oct 2023"
   summary: "Powder characterisation for large-scale PBF-LB."

@@ -3,6 +3,7 @@ layout: splash
 title: "Contact"
 permalink: /contact/
 author_profile: false
+description: "Contact Ilídio Costa by email, LinkedIn or GitHub."
 toc: false
 ---
 

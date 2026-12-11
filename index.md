@@ -2,6 +2,7 @@
 layout: splash
 title: "Home"
 author_profile: false
+description: "Ilídio Costa, materials engineer and additive manufacturing intern at The Exploration Company. Metal L-PBF process development, characterisation and publications."
 toc: false
 page_class: home
 
@@ -13,8 +14,13 @@ page_class: home
   </video>
   <div class="hero__shade"></div>
   <div class="hero__inner">
-    <p class="label label--role">MAIT Additive Manufacturing Intern &nbsp;at&nbsp; The Exploration Company</p>
-    <h1>Ilídio Costa</h1>
+    <div class="hero__id">
+      <span class="hero__orbit"><img class="hero__photo" src="/assets/images/headshot-3.webp" alt="Ilídio Costa" width="104" height="104"><span class="hero__laser" aria-hidden="true" style="--sp:9s;--ph:0s"><i style="--x:-9px;--dl:0s"></i><i style="--x:-16px;--dl:0.2s"></i><i style="--x:-5px;--dl:0.38s"></i><i style="--x:12px;--dl:0.1s"></i><i style="--x:-12px;--dl:0.52s"></i><i style="--x:7px;--dl:0.3s"></i></span></span>
+      <div>
+        <p class="label label--role">MAIT Additive Manufacturing Intern &nbsp;at&nbsp; The Exploration Company</p>
+        <h1>Ilídio Costa</h1>
+      </div>
+    </div>
     <p class="hero__lead">I develop metal additive manufacturing processes, from L-PBF parameter optimisation to powder and part characterisation, linking process, microstructure and performance.</p>
     <p class="hero__actions">
       <a class="btn-solid" href="/publications/">Publications</a>

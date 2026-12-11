@@ -8,7 +8,7 @@ mathjax: false
 
 <div class="case" markdown="1">
 
-<p class="label">Experience &nbsp;/&nbsp; Porto Space Team &nbsp;/&nbsp; Oct 2023 &ndash; Oct 2025</p>
+<p class="label">Experience &nbsp;/&nbsp; Porto Space Team &nbsp;/&nbsp; Oct 2023 &ndash; Jul 2026</p>
 
 # Porto Space Team: from the fuel grain to leading Propulsion
 
@@ -62,7 +62,7 @@ The Chemical and Propulsion departments merged, and I led the new department tha
 
 <p class="case__links"><a class="btn-line" href="/assets/pdfs/Propulsion_WorkFile_PST.pdf">Propulsion work file (PDF)</a></p>
 
-## 03 &nbsp;Technical advisor
+## 03 &nbsp;Technical advisor <span class="label">Oct 2025 &ndash; Jul 2026</span>
 
 I stepped back to focus on my master's thesis and moved to a technical advisory role, aimed at continuity for INVICTUS II.
 

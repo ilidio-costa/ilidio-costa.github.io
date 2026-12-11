@@ -3,6 +3,7 @@ layout: splash
 title: "Publications"
 permalink: /publications/
 author_profile: false
+description: "Journal articles and conference papers by Ilídio Costa on L-PBF, L-DED, topology optimisation, hybrid propulsion and energy materials, with open-access PDFs."
 toc: false
 ---
 

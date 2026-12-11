@@ -3,6 +3,7 @@ layout: splash
 title: "Resume"
 permalink: /resume/
 author_profile: false
+description: "Experience, publications, education and skills of Ilídio Costa, MSc Materials Engineering (FEUP), focused on metal additive manufacturing."
 toc: false
 
 
@@ -15,7 +16,7 @@ education:
       - "<strong>Focus:</strong> Metallurgy, Thermodynamics, and AM Process Development."
   - degree: "Powder Metallurgy Summer School"
     where: "EPMA, Sweden"
-    when: "June 2025"
+    when: "Jun 2025"
     points:
       - "Intensive 5-day training on Sintering, MIM, and HIP technologies."
   - degree: "BSc Materials Engineering"

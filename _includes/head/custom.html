@@ -5,7 +5,7 @@
     try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
   })();
 </script>
-<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% if page.detail_page %}
 <link rel="stylesheet" href="{{ '/assets/css/detail-page.css' | relative_url }}">
 {% endif %}

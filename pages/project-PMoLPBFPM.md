@@ -21,6 +21,8 @@ mathjax: false
   <div><strong>pip</strong><span>install lpbf-map</span></div>
 </div>
 
+<img class="case__photo" style="max-width:14rem;background:transparent;border:0" src="/assets/images/logo-lpbf-map.webp" alt="lpbf-map logo" >
+
 <img class="case__photo case__photo--sm" src="/assets/images/lpbf/ti64_printability_map.webp" alt="Printability map for Ti-6Al-4V" loading="lazy">
 
 ## Why

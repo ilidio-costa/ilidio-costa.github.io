@@ -323,3 +323,49 @@ a:hover .arrowlink::after, a.arrowlink:hover::after { margin-left: .35rem; }
 :root[data-theme="light"] .row__logo img.logo-d { display: none; }
 :root[data-theme="light"] .row__logo img.logo-l { display: block; }
 .case__photo { background: #fff; }
+
+/* Headshot with an orbital HUD ring in the hero */
+.hero__id { display: flex; align-items: center; gap: 1.6rem; margin-bottom: 1rem; }
+.hero__id h1 { margin-bottom: .4rem; }
+.hero__orbit { --s: 140px; position: relative; flex: none; width: var(--s); height: var(--s); display: grid; place-items: center; border-radius: 50%;
+  background: radial-gradient(circle, rgba(5,7,12,.82) 55%, rgba(5,7,12,0) 72%); }
+/* thin inner ring that the laser spots travel on */
+.hero__orbit::after { content: ""; position: absolute; inset: 9px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); }
+.hero__photo { position: relative; z-index: 1; width: calc(var(--s) - 28px); height: calc(var(--s) - 28px); object-fit: cover; border-radius: 50%;
+  border: 2px solid var(--accent); box-shadow: 0 0 0 4px rgba(5,7,12,.7), 0 0 28px rgba(255,106,43,.45); }
+@keyframes orbit-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {  }
+@media (max-width: 640px) { .hero__id { flex-direction: column; align-items: flex-start; gap: 1rem; } .hero__orbit { --s: 124px; } }
+
+/* Laser spots travelling along the ring, throwing spatter like the L-PBF melt pool */
+.hero__laser { position: absolute; inset: 9px; border-radius: 50%; z-index: 2; pointer-events: none;
+  animation: orbit-spin var(--sp) linear var(--ph) infinite; }
+.hero__laser::before { content: ""; position: absolute; left: 50%; top: 0; width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%;
+  background: radial-gradient(circle, #fff 0 45%, #ffd27a 70%, rgba(255,106,43,0) 100%);
+  box-shadow: 0 0 6px 2px rgba(255,190,90,.95), 0 0 16px 5px rgba(255,106,43,.5);
+  animation: laser-flicker .9s ease-in-out infinite; }
+/* glowing trail behind the spot */
+.hero__laser::after { content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0 285deg, rgba(255,170,70,.0) 285deg, rgba(255,215,130,.85) 360deg);
+  -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 2px), #000 calc(100% - .5px), transparent 100%);
+          mask: radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 2px), #000 calc(100% - .5px), transparent 100%); }
+.hero__laser i { position: absolute; left: 50%; top: 0; width: 2px; height: 10px; margin: -5px 0 0 -1px; border-radius: 2px; opacity: 0;
+  background: linear-gradient(to top, rgba(255,106,43,0), #ffd27a 60%, #fff);
+  box-shadow: 0 0 5px 1px rgba(255,170,70,.9);
+  animation: spatter .75s ease-out var(--dl) infinite; }
+@keyframes spatter {
+  0%   { opacity: 0; transform: translate(0, 0) rotate(0deg) scaleY(.5); }
+  12%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--x), -30px) rotate(calc(var(--x) * 2.2)) scaleY(1); }
+}
+@keyframes laser-flicker { 0%,100% { transform: scale(1); opacity: 1; } 40% { transform: scale(1.35); opacity: .85; } 70% { transform: scale(.9); } }
+@media (prefers-reduced-motion: reduce) { .hero__laser { animation: none; } .hero__laser::before { animation: none; } .hero__laser i { display: none; } .hero__laser::after { display: none; } .hero__orbit .hero__photo { animation: none; } }
+
+/* hide theme heading permalink anchors (otherwise "Permalink" leaks into titles) */
+.header-link,.page__content .header-link{display:none!important}
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.row__bullets { margin: .4rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+.cards__group { margin: 2.4rem 0 .2rem; }
+.cards__group:first-child { margin-top: 0; }
+.cards__intro { color: var(--muted); margin: 0 0 .4rem; }
