@@ -41,19 +41,19 @@ groups:
         meta: "Team project · Porto Space Team · 2024–25"
         excerpt: "Hybrid chemical sounding rocket, externally pressurised via a pressure vessel."
         url: "/pages/project-invictusii/"
-        image: /assets/images/invictusii_thumb.png
+        image: /assets/images/invictusii_thumb.webp
         tags: [Propulsion, Hybrid rocket]
       - title: "HyProSim"
         meta: "Team project · Porto Space Team"
         excerpt: "Hybrid rocket engine propulsion simulation, an engineering design tool."
         url: "/pages/project-hyprosim/"
-        image: /assets/images/hyprosim.png
+        image: /assets/images/hyprosim.webp
         tags: [Propulsion, Python, Simulation]
       - title: "INVICTUS I"
         meta: "Team project · Porto Space Team · 2023–24"
         excerpt: "Hybrid chemical sounding rocket, self-pressurised."
         url: "/pages/project-invictus/"
-        image: /assets/images/invictus_thumb.png
+        image: /assets/images/invictus_thumb.webp
         tags: [Propulsion, Hybrid rocket]
   - name: "Metallurgy and materials"
     intro: "Casting, welding, coatings and phase analysis."
