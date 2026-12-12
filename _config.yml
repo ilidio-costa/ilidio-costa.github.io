@@ -28,6 +28,9 @@ kramdown:
 # -----------------------
 # 4. DEFAULTS (Automated Settings)
 # -----------------------
+include:
+  - _pages
+
 defaults:
   - scope:
       path: ""

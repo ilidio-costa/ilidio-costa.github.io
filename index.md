@@ -37,6 +37,15 @@ page_class: home
 
 <section class="block">
   <div class="block__head">
+    <p class="label label--idx">Research &amp; Direction</p>
+    <a class="arrowlink" href="/research/">Read more</a>
+  </div>
+  <p>I am looking for hard, development-stage problems that maximise learning, in industry or academia. My core is metal additive manufacturing for aerospace, linking process, microstructure and performance.</p>
+  <p>Themes: L-PBF process optimisation, high-temperature alloys such as Inconel 718, and simulation-driven design.</p>
+</section>
+
+<section class="block">
+  <div class="block__head">
     <p class="label label--idx">Experience</p>
     <a class="arrowlink" href="/resume/">Full resume</a>
   </div>
