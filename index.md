@@ -24,6 +24,7 @@ page_class: home
     <p class="hero__lead">I develop metal additive manufacturing processes, from L-PBF parameter optimisation to powder and part characterisation, linking process, microstructure and performance.</p>
     <p class="hero__actions">
       <a class="btn-solid" href="/publications/">Publications</a>
+      <a class="btn-line" href="/research/">Research &amp; Direction</a>
       <a class="btn-line" href="/resume/">Resume</a>
     </p>
   </div>
@@ -42,6 +43,7 @@ page_class: home
   </div>
   <p>I am looking for hard, development-stage problems that maximise learning, in industry or academia. My core is metal additive manufacturing for aerospace, linking process, microstructure and performance.</p>
   <p>Themes: L-PBF process optimisation, high-temperature alloys such as Inconel 718, and simulation-driven design.</p>
+  <p><a class="btn-solid" href="/research/">Read Research &amp; Direction</a></p>
 </section>
 
 <section class="block">
@@ -56,8 +58,9 @@ page_class: home
   <p class="label label--idx">Explore</p>
   <div class="tiles">
     <a class="tile" href="/publications/"><span class="label">01</span><strong>Publications</strong><span class="tile__sub">Papers and conference articles</span></a>
-    <a class="tile" href="/projects/"><span class="label">02</span><strong>Projects</strong><span class="tile__sub">Research and engineering case studies</span></a>
-    <a class="tile" href="/resume/"><span class="label">03</span><strong>Resume</strong><span class="tile__sub">Education, skills and CV</span></a>
-    <a class="tile" href="/contact/"><span class="label">04</span><strong>Contact</strong><span class="tile__sub">Get in touch</span></a>
+    <a class="tile" href="/research/"><span class="label">02</span><strong>Research &amp; Direction</strong><span class="tile__sub">Themes and where I am heading</span></a>
+    <a class="tile" href="/projects/"><span class="label">03</span><strong>Projects</strong><span class="tile__sub">Research and engineering case studies</span></a>
+    <a class="tile" href="/resume/"><span class="label">04</span><strong>Resume</strong><span class="tile__sub">Education, skills and CV</span></a>
+    <a class="tile" href="/contact/"><span class="label">05</span><strong>Contact</strong><span class="tile__sub">Get in touch</span></a>
   </div>
 </section>
