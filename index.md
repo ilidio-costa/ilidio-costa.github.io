@@ -41,7 +41,7 @@ page_class: home
     <p class="label label--idx">Research &amp; Direction</p>
     <a class="arrowlink" href="/research/">Read more</a>
   </div>
-  <p>I am looking for hard, development-stage problems that maximise learning, in industry or academia. My core is metal additive manufacturing for aerospace, linking process, microstructure and performance.</p>
+  <p>I'm drawn to hard, development-stage problems that maximise learning, in industry or academia. My core is metal additive manufacturing for aerospace, linking process, microstructure and performance.</p>
   <p>Themes: L-PBF process optimisation, high-temperature alloys such as Inconel 718, and simulation-driven design.</p>
   <p><a class="btn-solid" href="/research/">Read Research &amp; Direction</a></p>
 </section>
