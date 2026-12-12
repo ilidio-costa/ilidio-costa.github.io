@@ -14,7 +14,7 @@ toc: false
 
 # Research &amp; Direction
 
-Early in my career I want hard, development-stage problems that maximise what I learn: optimising a process under real constraints, or working out something new, in industry or in academia. My technical core is metal additive manufacturing for aerospace, and the thread through my work is how process, microstructure and performance connect.
+Early in my career I'm drawn to hard, development-stage problems that maximise what I learn: optimising a process under real constraints, or working out something new, in industry or in academia. My technical core is metal additive manufacturing for aerospace, and the thread through my work is how process, microstructure and performance connect.
 
 ## Research themes
 
@@ -36,7 +36,7 @@ My way of working comes from the [Porto Space Team](/pages/experience-pst-adviso
 
 ## Where I'm heading
 
-I want to do R&D in metal additive manufacturing for aerospace. I am open to an applied or industrial PhD, or to an R&D engineering role, wherever the problems are hard and the learning is steep.
+I'm drawn to R&D in metal additive manufacturing for aerospace: taking a process from first trials to a route I can explain through its microstructure and performance. Whether in industry or in academia, what matters to me is hard problems at the development stage, where there is something new to work out.
 
 <p class="case__links"><a class="btn-solid" href="/contact/">Contact me</a> <a class="btn-line" href="/assets/pdfs/CV_Ilidio_Costa.pdf">CV (PDF)</a></p>
 
