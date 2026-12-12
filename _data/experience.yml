@@ -5,10 +5,7 @@
   org: "The Exploration Company"
   dates: "Sep 2026 – Present"
   summary: "Additive manufacturing internship at a space company."
-  bullets:
-    - "Metal additive manufacturing for space hardware within the MAIT department"
-    - "Improving compliance with NASA standards"
-    - "Support for qualification and documentation"
+  url: "/pages/experience-exploration-company/"
   current: true
   logo_dark: /assets/images/logos/exploration-company-white.webp
   logo_light: /assets/images/logos/exploration-company-black.webp
