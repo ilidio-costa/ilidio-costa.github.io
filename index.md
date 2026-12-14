@@ -43,7 +43,6 @@ page_class: home
   </div>
   <p>I'm drawn to hard, development-stage problems that maximise learning, in industry or academia. My core is metal additive manufacturing for aerospace, linking process, microstructure and performance.</p>
   <p>Themes: L-PBF process optimisation, high-temperature alloys such as Inconel 718, and simulation-driven design.</p>
-  <p><a class="btn-solid" href="/research/">Read Research &amp; Direction</a></p>
 </section>
 
 <section class="block">
