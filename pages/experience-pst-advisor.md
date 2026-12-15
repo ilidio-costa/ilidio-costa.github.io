@@ -21,12 +21,12 @@ mathjax: false
   <div><strong>Best Poster</strong><span>1st Space Education Summit</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/advisor/Euroc24.jpg" alt="Porto Space Team holding the INVICTUS rocket and the Portuguese flag on stage at EuRoC 2024">
+<img class="case__photo" src="/assets/images/advisor/Euroc24.webp" alt="Porto Space Team holding the INVICTUS rocket and the Portuguese flag on stage at EuRoC 2024">
 <p class="case__note"><a href="https://www.portospaceteam.pt/en">Porto Space Team</a> is a student association, mainly from FEUP and FCUP, that builds research-grade rockets for the <a href="https://euroc.pt/">European Rocketry Challenge</a>. Projects: <a href="/pages/project-invictus/">INVICTUS</a>, <a href="/pages/project-invictusii/">INVICTUS II</a> and <a href="/pages/project-hyprosim/">HyProSim</a>.</p>
 
 ## 01 &nbsp;Chemical Department member <span class="label">Oct 2023 &ndash; Oct 2024</span>
 
-<img class="case__photo" src="/assets/images/advisor/chem-banner.png" alt="Porto Space Team Chemical Department" loading="lazy">
+<img class="case__photo" src="/assets/images/advisor/chem-banner.webp" alt="Porto Space Team Chemical Department" loading="lazy">
 
 <ul class="chips">
   <li><b>Fuel grain:</b> researched additives for paraffin-based grains and simulated the grain geometry in Python to predict performance</li>
@@ -37,7 +37,7 @@ mathjax: false
 
 <div class="figs figs--photos">
   <figure><img src="/assets/images/advisor/grain01.png" alt="Fuel grain" loading="lazy"><figcaption>Fuel grain development.</figcaption></figure>
-  <figure><img src="/assets/images/advisor/grain02.png" alt="Fuel grain" loading="lazy"><figcaption>Grain manufacturing.</figcaption></figure>
+  <figure><img src="/assets/images/advisor/grain02.webp" alt="Fuel grain" loading="lazy"><figcaption>Grain manufacturing.</figcaption></figure>
 </div>
 
 <video class="case__photo" controls muted playsinline preload="none"><source src="/assets/images/advisor/hotfire-i.mp4" type="video/mp4"></video>
@@ -74,8 +74,8 @@ I stepped back to focus on my master's thesis and moved to a technical advisory 
 </ul>
 
 <div class="figs figs--photos">
-  <figure><img src="/assets/images/advisor/advisor-hyprosim.png" alt="HyProSim" loading="lazy"><figcaption>HyProSim.</figcaption></figure>
-  <figure><img src="/assets/images/advisor/adv_bachelor.png" alt="Avionics bay topology optimisation" loading="lazy"><figcaption>Supervised bachelor's project.</figcaption></figure>
+  <figure><img src="/assets/images/advisor/advisor-hyprosim.webp" alt="HyProSim" loading="lazy"><figcaption>HyProSim.</figcaption></figure>
+  <figure><img src="/assets/images/advisor/adv_bachelor.webp" alt="Avionics bay topology optimisation" loading="lazy"><figcaption>Supervised bachelor's project.</figcaption></figure>
 </div>
 
 ## What I took from it

@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>L-PBF</strong><span>industrial scale</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/adira/add_banner.png" alt="Adira Addcreative large-format L-PBF">
+<img class="case__photo" src="/assets/images/adira/add_banner.webp" alt="Adira Addcreative large-format L-PBF">
 <p class="case__note">Work done at Adira Addcreative, whose Addcreator machine prints large parts using Tiled Laser Melting. The company was later acquired by SLM Solutions.</p>
 
 ## The problem

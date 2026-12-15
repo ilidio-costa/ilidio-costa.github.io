@@ -21,7 +21,7 @@ mathjax: false
   <div><strong>Python</strong><span>RocketCEA, CoolProp</span></div>
 </div>
 
-<img class="case__photo" src="/assets/images/advisor/advisor-hyprosim.png" alt="HyProSim">
+<img class="case__photo" src="/assets/images/advisor/advisor-hyprosim.webp" alt="HyProSim">
 <p class="case__note">Authors: Ilídio Costa, Rafael Lino and Pedro Gameiro. Now managed by Rafael Lino. Born from <a href="/pages/project-invictus/">INVICTUS</a>, the team's first hybrid rocket.</p>
 
 ## Why a simulator

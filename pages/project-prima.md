@@ -42,8 +42,8 @@ mathjax: false
 </ol>
 
 <div class="figs figs--photos">
-  <figure><img src="/assets/images/prima/oh_prima.png" alt="Prima machine" loading="lazy"><figcaption>The machine in the lab.</figcaption></figure>
-  <figure><img src="/assets/images/prima/examples.jpg" alt="Printed examples" loading="lazy"><figcaption>Printed examples.</figcaption></figure>
+  <figure><img src="/assets/images/prima/oh_prima.webp" alt="Prima machine" loading="lazy"><figcaption>The machine in the lab.</figcaption></figure>
+  <figure><img src="/assets/images/prima/examples.webp" alt="Printed examples" loading="lazy"><figcaption>Printed examples.</figcaption></figure>
 </div>
 
 <video class="case__photo" controls muted playsinline preload="none"><source src="/assets/images/prima/printing.mp4" type="video/mp4"></video>
