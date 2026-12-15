@@ -18,8 +18,7 @@ mathjax: false
 
 <ul class="chips">
   <li>Metal additive manufacturing for space hardware within the MAIT department</li>
-  <li>Improving compliance with NASA standards</li>
-  <li>Support for qualification and documentation</li>
+  <li>Process and part qualification support</li>
 </ul>
 
 <p class="case__note">Details of the work are not shared here.</p>
